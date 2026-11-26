@@ -19,13 +19,16 @@
     <meta name="twitter:description" content="Bolo caseiro preparado com mandioca ralada, leite, a&#231;&#250;car, ovos e coco. Tem uma textura &#250;mida e macia, com o sabor caracter&#237;stico da mandioca e do coco." />
     <meta name="twitter:image" content="https://devhenzo.github.io/Bora-na-cozinha/assets/images/receitas/bolo-de-mandioca.webp" />
     <link rel="canonical" href="https://devhenzo.github.io/Bora-na-cozinha/receitas/bolo-de-mandioca/" />
-
     <title>Bolo de mandioca | Bora na Cozinha!</title>
+
+    <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/icons/ico.ico" /> <!-- Ícone do site -->
+    <!-- CSS Links -->
     <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body class="recipe-page" data-static-recipe-page>
-    <!-- HEADER -->
+<!-- HEADER -->
     <header class="site-header" id="top">
       <div class="container header-inner">
         <a class="brand" href="index.html" aria-label="Voltar para a página inicial">
@@ -34,7 +37,7 @@
         </a>
 
         <nav class="site-nav" aria-label="Navegação principal">
-          <form class="header-search header-search--desktop" role="search" aria-label="Pesquisar receitas" action="index.html#featured" method="get" data-recipe-search-form>
+          <form class="header-search header-search--desktop" role="search" aria-label="Pesquisar receitas e produtos" action="index.html#featured" method="get" data-recipe-search-form>
             <div class="recipe-search__controls">
               <svg class="recipe-search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <circle cx="11" cy="11" r="7"></circle>
@@ -44,8 +47,8 @@
                 class="recipe-search__input"
                 type="search"
                 name="q"
-                placeholder="Buscar receitas..."
-                aria-label="Buscar receitas"
+                placeholder="Buscar receitas ou produtos..."
+                aria-label="Buscar receitas ou produtos"
                 autocomplete="off"
                 data-recipe-search-input
               />
@@ -57,6 +60,7 @@
           <a class="nav-link" href="index.html#categories">Categorias</a>
           <a class="nav-link" href="index.html#quick">Rápidas</a>
           <a class="nav-link" href="index.html#journal">Editorial</a>
+          <a class="nav-link" href="utensilios.html">Loja</a>
         </nav>
 
         <a class="btn btn-primary header-cta" href="index.html#featured">Explorar receitas</a>
@@ -75,7 +79,7 @@
         </button>
       </div>
       <div class="header-search-panel" id="mobile-recipe-search" data-mobile-search-panel hidden>
-        <form class="header-search header-search--mobile" role="search" aria-label="Pesquisar receitas" action="index.html#featured" method="get" data-recipe-search-form>
+        <form class="header-search header-search--mobile" role="search" aria-label="Pesquisar receitas e produtos" action="index.html#featured" method="get" data-recipe-search-form>
           <div class="recipe-search__controls">
             <svg class="recipe-search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <circle cx="11" cy="11" r="7"></circle>
@@ -85,8 +89,8 @@
               class="recipe-search__input"
               type="search"
               name="q"
-              placeholder="Buscar receitas..."
-              aria-label="Buscar receitas"
+              placeholder="Buscar receitas ou produtos..."
+              aria-label="Buscar receitas ou produtos"
               autocomplete="off"
               data-recipe-search-input
             />
@@ -157,8 +161,9 @@
           </section>
 
           <section class="recipe-panel" aria-labelledby="utensils-title" data-utensils-panel>
-            <div class="panel-heading">
+            <div class="panel-heading utensils-panel-heading">
               <h2 id="utensils-title">Utensílios necessários</h2>
+              <a class="btn btn-primary" href="utensilios.html">Comprar na Loja</a>
             </div>
             <div class="utensils-list" data-utensils>            <ul class="utensils-items">
               <li class="utensil-card">
@@ -170,8 +175,12 @@
                 <span>Forma de bolo</span>
               </li>
               <li class="utensil-card">
+                <img class="utensil-card__image" src="assets/images/utensilios/liquidificador.webp" alt="" loading="lazy" decoding="async" aria-hidden="true" />
+                <span>Liquidificador</span>
+              </li>
+              <li class="utensil-card">
                 <span class="utensil-card__image" aria-hidden="true"></span>
-                <span>Forno</span>
+                <span>Copo medidor</span>
               </li>
             </ul></div>
           </section>
@@ -211,7 +220,7 @@
           <div class="recipe-grid recipe-grid--compact" data-related-recipes>          <article class="recipe-card">
             <a href="receitas/bolo-de-cenoura-com-cobertura-de-chocolate/" class="recipe-card__link" aria-label="Abrir receita de Bolo de cenoura com cobertura de chocolate">
               <div class="recipe-card__media">
-                <img src="https://images.pexels.com/photos/37711037/pexels-photo-37711037.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Bolo de cenoura com cobertura de chocolate" loading="lazy" />
+                <img src="assets/images/receitas/bolo-de-cenoura-com-cobertura-de-chocolate.webp" alt="Bolo de cenoura com cobertura de chocolate" loading="lazy" />
               </div>
               <div class="recipe-card__body">
                 <div class="recipe-card__topline"><span class="recipe-card__category">Bolos</span><span class="recipe-card__time">40 min</span></div>
@@ -228,7 +237,7 @@
           <article class="recipe-card">
             <a href="receitas/bolo-de-chocolate/" class="recipe-card__link" aria-label="Abrir receita de Bolo de chocolate">
               <div class="recipe-card__media">
-                <img src="https://images.pexels.com/photos/29538417/pexels-photo-29538417.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Bolo de chocolate" loading="lazy" />
+                <img src="assets/images/receitas/bolo-de-chocolate.webp" alt="Bolo de chocolate" loading="lazy" />
               </div>
               <div class="recipe-card__body">
                 <div class="recipe-card__topline"><span class="recipe-card__category">Bolos</span><span class="recipe-card__time">50 min</span></div>
@@ -245,7 +254,7 @@
           <article class="recipe-card">
             <a href="receitas/bolo-de-fuba/" class="recipe-card__link" aria-label="Abrir receita de Bolo de fub&#225;">
               <div class="recipe-card__media">
-                <img src="assets/images/receitas/bolo-de-fuba.webp" alt="Bolo de fub&#225;" loading="lazy" />
+                <img src="assets/images/receitas/bolo-de-fuba-2.webp" alt="Bolo de fub&#225;" loading="lazy" />
               </div>
               <div class="recipe-card__body">
                 <div class="recipe-card__topline"><span class="recipe-card__category">Bolos</span><span class="recipe-card__time">45 min</span></div>
@@ -283,6 +292,7 @@
             <li><a href="index.html#categories">Categorias</a></li>
             <li><a href="index.html#quick">Rápidas</a></li>
             <li><a href="index.html#journal">Editorial</a></li>
+            <li><a href="utensilios.html">Loja</a></li>
           </ul>
         </div>
 
@@ -320,7 +330,7 @@
     </footer>
 
     <script type="application/ld+json" data-recipe-json-ld>{"@context":"https://schema.org","@type":"Recipe","name":"Bolo de mandioca","description":"Bolo caseiro preparado com mandioca ralada, leite, açúcar, ovos e coco. Tem uma textura úmida e macia, com o sabor característico da mandioca e do coco.","image":"https://devhenzo.github.io/Bora-na-cozinha/receitas/bolo-de-mandioca/assets/images/receitas/bolo-de-mandioca.webp","recipeCategory":"Bolos","recipeYield":"8 porções","recipeIngredient":["1,5 kg de aipim (mandioca) ralado","3 xícaras de chá de leite integral","3 xícaras de chá de açúcar refinado","3 ovos","1 colher de chá de sal","2 colheres de sopa de manteiga sem sal","1 xícara de chá de coco ralado","Manteiga e farinha de trigo para untar a forma"],"recipeInstructions":[{"@type":"HowToStep","position":1,"text":"Preaqueça o forno a 180 °C."},{"@type":"HowToStep","position":2,"text":"Em uma tigela grande, coloque o aipim ralado, o leite, o açúcar, os ovos, o sal, a manteiga e o coco ralado."},{"@type":"HowToStep","position":3,"text":"Misture muito bem todos os ingredientes até formar uma massa uniforme."},{"@type":"HowToStep","position":4,"text":"Transfira a massa para uma forma retangular ou com furo no meio, untada e enfarinhada."},{"@type":"HowToStep","position":5,"text":"Leve ao forno preaquecido a 180 °C por aproximadamente 35 minutos, ou até o bolo estar assado e dourado."},{"@type":"HowToStep","position":6,"text":"Retire do forno e deixe esfriar antes de servir."}],"totalTime":"PT50M","keywords":"Bolo de mandioca, Bolos, Bolos"}</script>
-    <script type="application/json" data-static-recipe-data>{"id":"bolo-de-mandioca","title":"Bolo de mandioca","category":"Bolos","time":"50 min","yield":"8 porções","difficulty":"Fácil","description":"Bolo caseiro preparado com mandioca ralada, leite, açúcar, ovos e coco. Tem uma textura úmida e macia, com o sabor característico da mandioca e do coco.","keywords":["Bolo de mandioca","Bolos"],"tags":["Bolos"],"prepTime":null,"cookTime":null,"cuisine":null,"image":"assets/images/receitas/bolo-de-mandioca.webp","ingredients":["1,5 kg de aipim (mandioca) ralado","3 xícaras de chá de leite integral","3 xícaras de chá de açúcar refinado","3 ovos","1 colher de chá de sal","2 colheres de sopa de manteiga sem sal","1 xícara de chá de coco ralado","Manteiga e farinha de trigo para untar a forma"],"ingredientGroups":[],"utensils":["Tigela","Forma de bolo","Forno"],"instructions":["Preaqueça o forno a 180 °C.","Em uma tigela grande, coloque o aipim ralado, o leite, o açúcar, os ovos, o sal, a manteiga e o coco ralado.","Misture muito bem todos os ingredientes até formar uma massa uniforme.","Transfira a massa para uma forma retangular ou com furo no meio, untada e enfarinhada.","Leve ao forno preaquecido a 180 °C por aproximadamente 35 minutos, ou até o bolo estar assado e dourado.","Retire do forno e deixe esfriar antes de servir."],"preparationGroups":[],"tips":["Utilize mandioca ralada bem fina e escorrida, retirando o excesso de líquido.","Evite abrir o forno antes do tempo indicado para não prejudicar o cozimento.","O coco ralado pode ser ajustado ou omitido, conforme sua preferência."],"quick":false,"totalTime":"PT50M"}</script>
+    <script type="application/json" data-static-recipe-data>{"id":"bolo-de-mandioca","title":"Bolo de mandioca","category":"Bolos","time":"50 min","yield":"8 porções","difficulty":"Fácil","description":"Bolo caseiro preparado com mandioca ralada, leite, açúcar, ovos e coco. Tem uma textura úmida e macia, com o sabor característico da mandioca e do coco.","keywords":["Bolo de mandioca","Bolos"],"tags":["Bolos"],"prepTime":null,"cookTime":null,"cuisine":null,"image":"assets/images/receitas/bolo-de-mandioca.webp","ingredients":["1,5 kg de aipim (mandioca) ralado","3 xícaras de chá de leite integral","3 xícaras de chá de açúcar refinado","3 ovos","1 colher de chá de sal","2 colheres de sopa de manteiga sem sal","1 xícara de chá de coco ralado","Manteiga e farinha de trigo para untar a forma"],"ingredientGroups":[],"utensils":["Tigela","Forma de bolo","Liquidificador","Copo medidor"],"instructions":["Preaqueça o forno a 180 °C.","Em uma tigela grande, coloque o aipim ralado, o leite, o açúcar, os ovos, o sal, a manteiga e o coco ralado.","Misture muito bem todos os ingredientes até formar uma massa uniforme.","Transfira a massa para uma forma retangular ou com furo no meio, untada e enfarinhada.","Leve ao forno preaquecido a 180 °C por aproximadamente 35 minutos, ou até o bolo estar assado e dourado.","Retire do forno e deixe esfriar antes de servir."],"preparationGroups":[],"tips":["Utilize mandioca ralada bem fina e escorrida, retirando o excesso de líquido.","Evite abrir o forno antes do tempo indicado para não prejudicar o cozimento.","O coco ralado pode ser ajustado ou omitido, conforme sua preferência."],"quick":false,"totalTime":"PT50M"}</script>
     <script src="js/script.js"></script>
   </body>
 </html>

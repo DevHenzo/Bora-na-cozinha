@@ -19,13 +19,16 @@
     <meta name="twitter:description" content="Prato t&#237;pico da culin&#225;ria brasileira, preparado com costela bovina cozida lentamente com mandioca e temperos. O resultado &#233; uma refei&#231;&#227;o bem encorpada e cheia de sabor." />
     <meta name="twitter:image" content="https://devhenzo.github.io/Bora-na-cozinha/assets/images/receitas/vaca-atolada.webp" />
     <link rel="canonical" href="https://devhenzo.github.io/Bora-na-cozinha/receitas/vaca-atolada/" />
-
     <title>Vaca atolada | Bora na Cozinha!</title>
+
+    <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/icons/ico.ico" /> <!-- Ícone do site -->
+    <!-- CSS Links -->
     <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body class="recipe-page" data-static-recipe-page>
-    <!-- HEADER -->
+<!-- HEADER -->
     <header class="site-header" id="top">
       <div class="container header-inner">
         <a class="brand" href="index.html" aria-label="Voltar para a página inicial">
@@ -34,7 +37,7 @@
         </a>
 
         <nav class="site-nav" aria-label="Navegação principal">
-          <form class="header-search header-search--desktop" role="search" aria-label="Pesquisar receitas" action="index.html#featured" method="get" data-recipe-search-form>
+          <form class="header-search header-search--desktop" role="search" aria-label="Pesquisar receitas e produtos" action="index.html#featured" method="get" data-recipe-search-form>
             <div class="recipe-search__controls">
               <svg class="recipe-search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <circle cx="11" cy="11" r="7"></circle>
@@ -44,8 +47,8 @@
                 class="recipe-search__input"
                 type="search"
                 name="q"
-                placeholder="Buscar receitas..."
-                aria-label="Buscar receitas"
+                placeholder="Buscar receitas ou produtos..."
+                aria-label="Buscar receitas ou produtos"
                 autocomplete="off"
                 data-recipe-search-input
               />
@@ -57,6 +60,7 @@
           <a class="nav-link" href="index.html#categories">Categorias</a>
           <a class="nav-link" href="index.html#quick">Rápidas</a>
           <a class="nav-link" href="index.html#journal">Editorial</a>
+          <a class="nav-link" href="utensilios.html">Loja</a>
         </nav>
 
         <a class="btn btn-primary header-cta" href="index.html#featured">Explorar receitas</a>
@@ -75,7 +79,7 @@
         </button>
       </div>
       <div class="header-search-panel" id="mobile-recipe-search" data-mobile-search-panel hidden>
-        <form class="header-search header-search--mobile" role="search" aria-label="Pesquisar receitas" action="index.html#featured" method="get" data-recipe-search-form>
+        <form class="header-search header-search--mobile" role="search" aria-label="Pesquisar receitas e produtos" action="index.html#featured" method="get" data-recipe-search-form>
           <div class="recipe-search__controls">
             <svg class="recipe-search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <circle cx="11" cy="11" r="7"></circle>
@@ -85,8 +89,8 @@
               class="recipe-search__input"
               type="search"
               name="q"
-              placeholder="Buscar receitas..."
-              aria-label="Buscar receitas"
+              placeholder="Buscar receitas ou produtos..."
+              aria-label="Buscar receitas ou produtos"
               autocomplete="off"
               data-recipe-search-input
             />
@@ -156,8 +160,9 @@
           </section>
 
           <section class="recipe-panel" aria-labelledby="utensils-title" data-utensils-panel>
-            <div class="panel-heading">
+            <div class="panel-heading utensils-panel-heading">
               <h2 id="utensils-title">Utensílios necessários</h2>
+              <a class="btn btn-primary" href="utensilios.html">Comprar na Loja</a>
             </div>
             <div class="utensils-list" data-utensils>            <ul class="utensils-items">
               <li class="utensil-card">
@@ -218,7 +223,7 @@
           <div class="recipe-grid recipe-grid--compact" data-related-recipes>          <article class="recipe-card">
             <a href="receitas/strogonoff-de-frango/" class="recipe-card__link" aria-label="Abrir receita de Strogonoff de frango">
               <div class="recipe-card__media">
-                <img src="https://images.pexels.com/photos/30700761/pexels-photo-30700761.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Strogonoff de frango" loading="lazy" />
+                <img src="assets/images/receitas/strogonoff-de-frango.webp" alt="Strogonoff de frango" loading="lazy" />
               </div>
               <div class="recipe-card__body">
                 <div class="recipe-card__topline"><span class="recipe-card__category">Carnes</span><span class="recipe-card__time">1 h</span></div>
@@ -233,34 +238,34 @@
             </a>
           </article>
           <article class="recipe-card">
-            <a href="receitas/lasanha-a-bolonhesa/" class="recipe-card__link" aria-label="Abrir receita de Lasanha &#224; bolonhesa">
+            <a href="receitas/hamburguer-caseiro/" class="recipe-card__link" aria-label="Abrir receita de Hamb&#250;rguer caseiro">
               <div class="recipe-card__media">
-                <img src="https://images.pexels.com/photos/31119077/pexels-photo-31119077.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Lasanha &#224; bolonhesa" loading="lazy" />
+                <img src="assets/images/receitas/hamburguer-caseiro.webp" alt="Hamb&#250;rguer caseiro" loading="lazy" />
               </div>
               <div class="recipe-card__body">
-                <div class="recipe-card__topline"><span class="recipe-card__category">Massas</span><span class="recipe-card__time">50 min</span></div>
-                <h3>Lasanha &#224; bolonhesa</h3>
-                <p>Camadas de massa com molho bolonhesa, queijo e molho bechamel, muito saborosa e reconfortante.</p>
+                <div class="recipe-card__topline"><span class="recipe-card__category">Carnes</span><span class="recipe-card__time">30 min</span></div>
+                <h3>Hamb&#250;rguer caseiro</h3>
+                <p>Hamb&#250;rguer caseiro preparado com carne mo&#237;da, creme de cebola, alho e temperos, formando bifes suculentos e saborosos.</p>
                 <div class="recipe-card__meta">
-                  <span>15 por&#231;&#245;es</span>
-                  <span>M&#233;dia</span>
+                  <span>8 por&#231;&#245;es</span>
+                  <span>F&#225;cil</span>
                   <span class="recipe-card__cta" aria-hidden="true">&#8594;</span>
                 </div>
               </div>
             </a>
           </article>
           <article class="recipe-card">
-            <a href="receitas/torta-de-frango/" class="recipe-card__link" aria-label="Abrir receita de Torta de frango">
+            <a href="receitas/carne-de-panela/" class="recipe-card__link" aria-label="Abrir receita de Carne de panela">
               <div class="recipe-card__media">
-                <img src="https://images.pexels.com/photos/39070762/pexels-photo-39070762.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Torta de frango" loading="lazy" />
+                <img src="assets/images/receitas/carne-de-panela.webp" alt="Carne de panela" loading="lazy" />
               </div>
               <div class="recipe-card__body">
-                <div class="recipe-card__topline"><span class="recipe-card__category">Lanche</span><span class="recipe-card__time">40 min</span></div>
-                <h3>Torta de frango</h3>
-                <p>Torta crocante por fora e cremosa por dentro, com recheio de frango bem temperado.</p>
+                <div class="recipe-card__topline"><span class="recipe-card__category">Carnes</span><span class="recipe-card__time">45 min</span></div>
+                <h3>Carne de panela</h3>
+                <p>Carne de ac&#233;m cozida na press&#227;o com vinho tinto, temperos e batatas, resultando em um prato suculento e cheio de sabor.</p>
                 <div class="recipe-card__meta">
-                  <span>15 por&#231;&#245;es</span>
-                  <span>M&#233;dia</span>
+                  <span>6 por&#231;&#245;es</span>
+                  <span>F&#225;cil</span>
                   <span class="recipe-card__cta" aria-hidden="true">&#8594;</span>
                 </div>
               </div>
@@ -290,6 +295,7 @@
             <li><a href="index.html#categories">Categorias</a></li>
             <li><a href="index.html#quick">Rápidas</a></li>
             <li><a href="index.html#journal">Editorial</a></li>
+            <li><a href="utensilios.html">Loja</a></li>
           </ul>
         </div>
 

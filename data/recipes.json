@@ -367,7 +367,7 @@
                             "12 colheres de farinha de trigo"
                         ],
         "utensils":  [
-                         "Bowl (tigela)",
+                         "Bowl",
                          "Espátula",
                          "Forma",
                          "Fouet",
@@ -526,7 +526,7 @@
         "utensils":  [
                          "Faca",
                          "Tábua de corte",
-                         "Panela com cabo",
+                         "Panela",
                          "Colher de pau",
                          "Tigela"
                      ],
@@ -625,7 +625,6 @@
                          "Panela",
                          "Espátula",
                          "Liquidificador",
-                         "Espátula para bolo",
                          "Prato raso",
                          "Forma de bolo"
                      ],
@@ -1697,7 +1696,8 @@
         "utensils":  [
                          "Tigela",
                          "Forma de bolo",
-                         "Forno"
+                         "Liquidificador",
+                         "Copo medidor"
                      ],
         "instructions":  [
                              "Preaqueça o forno a 180 °C.",
@@ -1920,8 +1920,7 @@
         "utensils":  [
                          "Batedeira",
                          "Panelas",
-                         "Bowl",
-                         "Espátula de silicone",
+                         "Tigela",
                          "Travessa de vidro"
                      ],
         "instructions":  [
@@ -2199,7 +2198,7 @@
                          "Vasilha",
                          "Forma",
                          "Colher",
-                         "Pincel culinário"
+                         "Pincel de silicone"
                      ],
         "instructions":  [
                              "No liquidificador, coloque os ovos, o óleo, o sal, o leite morno e um pouco da farinha de trigo.",
@@ -2638,10 +2637,9 @@
                              ],
         "utensils":  [
                          "Batedeira",
-                         "Recipiente para misturar os ingredientes",
+                         "Tigela",
                          "Espátula",
-                         "Assadeira",
-                         "Palito para verificar o cozimento"
+                         "Assadeira"
                      ],
         "instructions":  [
                              "Comece separando as claras das gemas. Reserve as claras para bater em neve.",
@@ -2857,9 +2855,9 @@
         "utensils":  [
                          "Tigela",
                          "Colheres de sopa",
-                         "Panela funda",
+                         "Panela grande",
                          "Escumadeira",
-                         "Papel-toalha"
+                         "Papel toalha"
                      ],
         "instructions":  [
                              "Em uma tigela, coloque o arroz cozido, os ovos batidos, a farinha de trigo e o leite.",
@@ -3252,9 +3250,8 @@
                          "Panela de pressão",
                          "Tigelas",
                          "Colher",
-                         "Bancada para sovar a massa",
                          "Escumadeira",
-                         "Prato ou recipiente para empanar"
+                         "Prato fundo"
                      ],
         "instructions":  [
                              "Em uma panela grande, coloque o caldo de frango, a manteiga e o sal.",
@@ -3319,6 +3316,3018 @@
                      "Evite colocar recheio em excesso para conseguir fechar bem a massa.",
                      "Mantenha a temperatura do óleo próxima de 180 °C para obter uma fritura uniforme.",
                      "O empanamento duplo ajuda a formar uma casquinha mais crocante."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT70M"
+    },
+    {
+        "id":  "empadao-de-frango",
+        "title":  "Empadão de frango",
+        "category":  "Lanche",
+        "time":  "2 h",
+        "yield":  "12 porções",
+        "difficulty":  "Fácil",
+        "description":  "Empadão de frango com massa amanteigada e recheio cremoso de frango desfiado, milho, azeitonas, tomate e cheiro-verde.",
+        "keywords":  [
+                         "Empadão de frango",
+                         "Lanche"
+                     ],
+        "tags":  [
+                     "Lanche"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/empadao-de-frango.webp",
+        "ingredients":  [
+                            "400 g de farinha de trigo",
+                            "200 g de manteiga gelada",
+                            "1 ovo inteiro",
+                            "1 gema de ovo",
+                            "Sal a gosto",
+                            "colheres (sopa) de leite",
+                            "gema de ovo para pincelar",
+                            "1 kg de peito de frango desossado",
+                            "1 cebola média picadinha",
+                            "2 dentes de alho picados e amassados",
+                            "1 tomate sem pele picado",
+                            "1 colher (sopa) de azeite",
+                            "Cheiro-verde picado a gosto",
+                            "1 lata de milho-verde",
+                            "1 lata de molho de tomate",
+                            "1 colher (sopa) cheia de farinha de trigo",
+                            "3 cubos de caldo de galinha",
+                            "Azeitonas picadas a gosto"
+                        ],
+        "ingredientGroups":  [
+                                 {
+                                     "name":  "Massa",
+                                     "ingredients":  [
+                                                         "400 g de farinha de trigo",
+                                                         "200 g de manteiga gelada",
+                                                         "1 ovo inteiro",
+                                                         "1 gema de ovo",
+                                                         "Sal a gosto",
+                                                         "colheres (sopa) de leite",
+                                                         "gema de ovo para pincelar"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Recheio",
+                                     "ingredients":  [
+                                                         "1 kg de peito de frango desossado",
+                                                         "1 cebola média picadinha",
+                                                         "2 dentes de alho picados e amassados",
+                                                         "1 tomate sem pele picado",
+                                                         "1 colher (sopa) de azeite",
+                                                         "Cheiro-verde picado a gosto",
+                                                         "1 lata de milho-verde",
+                                                         "1 lata de molho de tomate",
+                                                         "1 colher (sopa) cheia de farinha de trigo",
+                                                         "3 cubos de caldo de galinha",
+                                                         "Azeitonas picadas a gosto"
+                                                     ]
+                                 }
+                             ],
+        "utensils":  [
+                         "Panela",
+                         "Vasilha",
+                         "Espátula",
+                         "Rolo de massa",
+                         "Assadeira",
+                         "Plastico filme",
+                         "Pincel de silicone"
+                     ],
+        "instructions":  [
+                             "Cozinhe o peito de frango, desfie e reserve.",
+                             "Em uma panela, aqueça o azeite e refogue a cebola até começar a dourar.",
+                             "Acrescente o alho e deixe fritar por mais alguns minutos.",
+                             "Junte o frango desfiado e misture bem.",
+                             "Dissolva os cubos de caldo de galinha em água quente e adicione ao refogado.",
+                             "Acrescente a farinha de trigo, mexendo vigorosamente e sem parar até o recheio ficar cremoso.",
+                             "Coloque o milho-verde, as azeitonas, o cheiro-verde e o tomate picado. Misture tudo e reserve.",
+                             "Em uma vasilha, coloque a farinha de trigo e a manteiga gelada. Misture com as pontas dos dedos até formar uma farofa.",
+                             "Adicione o ovo, a gema, o sal e o leite.",
+                             "Amasse até obter uma massa lisa e uniforme.",
+                             "Envolva a massa em papel-filme e leve à geladeira por aproximadamente 30 minutos.",
+                             "Montagem e finalização",
+                             "Divida a massa em duas partes.",
+                             "Abra uma das partes com um rolo e utilize-a para forrar o fundo e as laterais da assadeira.",
+                             "Distribua o recheio de frango sobre a massa.",
+                             "Abra a outra parte e coloque por cima, cobrindo todo o recheio.",
+                             "Feche as bordas para unir as duas partes da massa.",
+                             "Pincele a superfície com a gema de ovo.",
+                             "Leve ao forno preaquecido a 180 °C por aproximadamente 40 minutos, ou até dourar."
+                         ],
+        "preparationGroups":  [
+                                  {
+                                      "name":  "Recheio",
+                                      "instructions":  [
+                                                           "Cozinhe o peito de frango, desfie e reserve.",
+                                                           "Em uma panela, aqueça o azeite e refogue a cebola até começar a dourar.",
+                                                           "Acrescente o alho e deixe fritar por mais alguns minutos.",
+                                                           "Junte o frango desfiado e misture bem.",
+                                                           "Dissolva os cubos de caldo de galinha em água quente e adicione ao refogado.",
+                                                           "Acrescente a farinha de trigo, mexendo vigorosamente e sem parar até o recheio ficar cremoso.",
+                                                           "Coloque o milho-verde, as azeitonas, o cheiro-verde e o tomate picado. Misture tudo e reserve."
+                                                       ]
+                                  },
+                                  {
+                                      "name":  "Massa",
+                                      "instructions":  [
+                                                           "Em uma vasilha, coloque a farinha de trigo e a manteiga gelada. Misture com as pontas dos dedos até formar uma farofa.",
+                                                           "Adicione o ovo, a gema, o sal e o leite.",
+                                                           "Amasse até obter uma massa lisa e uniforme.",
+                                                           "Envolva a massa em papel-filme e leve à geladeira por aproximadamente 30 minutos.",
+                                                           "Montagem e finalização",
+                                                           "Divida a massa em duas partes.",
+                                                           "Abra uma das partes com um rolo e utilize-a para forrar o fundo e as laterais da assadeira.",
+                                                           "Distribua o recheio de frango sobre a massa.",
+                                                           "Abra a outra parte e coloque por cima, cobrindo todo o recheio.",
+                                                           "Feche as bordas para unir as duas partes da massa.",
+                                                           "Pincele a superfície com a gema de ovo.",
+                                                           "Leve ao forno preaquecido a 180 °C por aproximadamente 40 minutos, ou até dourar."
+                                                       ]
+                                  }
+                              ],
+        "tips":  [
+                     "Espere o recheio esfriar antes de montar o empadão.",
+                     "Utilize a manteiga bem gelada para preparar a massa.",
+                     "Evite trabalhar demais a massa para preservar sua textura.",
+                     "Feche bem as bordas para evitar que o recheio escape durante o forno.",
+                     "Aguarde alguns minutos antes de cortar para facilitar o serviço."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT120M"
+    },
+    {
+        "id":  "bolo-de-pote-de-chocolate-com-leite-ninho-e-morango",
+        "title":  "Bolo de pote de chocolate com leite ninho e morango",
+        "category":  "Sobremesas",
+        "time":  "1 h 30 min",
+        "yield":  "8 potes",
+        "difficulty":  "Média",
+        "description":  "Bolo de pote com camadas de massa de chocolate umedecida, creme de Leite Ninho com morangos frescos e cobertura de brigadeiro cremoso.",
+        "keywords":  [
+                         "Bolo de pote de chocolate com leite ninho e morango",
+                         "Sobremesas"
+                     ],
+        "tags":  [
+                     "Sobremesas"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/bolo-de-pote-de-chocolate-com-leite-ninho-e-morango.webp",
+        "ingredients":  [
+                            "3 ovos inteiros",
+                            "1½ xícara (chá) de açúcar",
+                            "½ xícara (chá) de óleo",
+                            "1 xícara (chá) de leite integral morno",
+                            "½ xícara (chá) de chocolate em pó 50% cacau",
+                            "2 xícaras (chá) de farinha de trigo",
+                            "1 colher (sopa) de fermento em pó",
+                            "xícara (chá) de leite integral",
+                            "2 colheres (sopa) de leite condensado",
+                            "1 lata ou caixinha de leite condensado (395 g)",
+                            "1 caixinha de creme de leite (200 g)",
+                            "4 colheres (sopa) bem cheias de leite em pó",
+                            "1 colher (sopa) de manteiga sem sal",
+                            "100 ml de leite integral",
+                            "2 caixas de morangos frescos (aproximadamente 500 g)",
+                            "1 lata ou caixinha de leite condensado (395 g)",
+                            "1 caixinha de creme de leite (200 g)",
+                            "3 colheres (sopa) de chocolate em pó 50% cacau",
+                            "1 colher (sopa) de manteiga sem sal",
+                            "Raspas de chocolate meio amargo para decorar",
+                            "Morangos cortados em quatro para decorar"
+                        ],
+        "ingredientGroups":  [
+                                 {
+                                     "name":  "Massa",
+                                     "ingredients":  [
+                                                         "3 ovos inteiros",
+                                                         "1½ xícara (chá) de açúcar",
+                                                         "½ xícara (chá) de óleo",
+                                                         "1 xícara (chá) de leite integral morno",
+                                                         "½ xícara (chá) de chocolate em pó 50% cacau",
+                                                         "2 xícaras (chá) de farinha de trigo",
+                                                         "1 colher (sopa) de fermento em pó"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Calda neutra",
+                                     "ingredients":  [
+                                                         "xícara (chá) de leite integral",
+                                                         "2 colheres (sopa) de leite condensado"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Recheio",
+                                     "ingredients":  [
+                                                         "1 lata ou caixinha de leite condensado (395 g)",
+                                                         "1 caixinha de creme de leite (200 g)",
+                                                         "4 colheres (sopa) bem cheias de leite em pó",
+                                                         "1 colher (sopa) de manteiga sem sal",
+                                                         "100 ml de leite integral",
+                                                         "2 caixas de morangos frescos (aproximadamente 500 g)"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Cobertura",
+                                     "ingredients":  [
+                                                         "1 lata ou caixinha de leite condensado (395 g)",
+                                                         "1 caixinha de creme de leite (200 g)",
+                                                         "3 colheres (sopa) de chocolate em pó 50% cacau",
+                                                         "1 colher (sopa) de manteiga sem sal",
+                                                         "Raspas de chocolate meio amargo para decorar",
+                                                         "Morangos cortados em quatro para decorar"
+                                                     ]
+                                 }
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Tigelas",
+                         "Peneira",
+                         "Forma de bolo",
+                         "Panela",
+                         "Colher",
+                         "Prato",
+                         "Plástico filme",
+                         "Papel toalha",
+                         "Faca",
+                         "Tábua de corte",
+                         "Potes"
+                     ],
+        "instructions":  [
+                             "Em uma vasilha, bata os ovos com o açúcar por aproximadamente 2 minutos, até formar um creme claro.",
+                             "Acrescente o óleo e o leite morno, misturando bem.",
+                             "Adicione aos poucos a farinha de trigo e o chocolate em pó peneirados, mexendo até obter uma massa homogênea.",
+                             "Coloque o fermento e misture delicadamente.",
+                             "Despeje a massa em uma forma untada e enfarinhada.",
+                             "Leve ao forno preaquecido a 180 °C por aproximadamente 35 minutos.",
+                             "Depois de assado, espere esfriar completamente e esfarele o bolo com as mãos.",
+                             "Em uma vasilha, misture o leite integral frio com o leite condensado.",
+                             "Mexa até dissolver completamente e reserve.",
+                             "Antes de levar ao fogo, misture o leite em pó com o leite condensado até dissolver.",
+                             "Acrescente o creme de leite, a manteiga e os 100 ml de leite integral.",
+                             "Leve ao fogo baixo, mexendo continuamente até engrossar e atingir uma consistência cremosa, caindo em blocos da colher.",
+                             "Transfira o creme para um prato e cubra com plástico-filme em contato com a superfície. Deixe esfriar completamente.",
+                             "Lave os morangos ainda com os cabinhos, seque muito bem com papel-toalha e só depois retire as folhas.",
+                             "Pique os morangos em cubos médios.",
+                             "Com o creme completamente frio, misture os morangos delicadamente ou reserve-os para intercalar durante a montagem.",
+                             "Em uma panela, coloque o leite condensado, o creme de leite, o chocolate em pó e a manteiga.",
+                             "Leve ao fogo baixo, mexendo sempre até obter um brigadeiro cremoso, brilhante e firme.",
+                             "Transfira para uma vasilha e cubra com plástico-filme em contato com a superfície.",
+                             "Deixe esfriar completamente antes de utilizar.",
+                             "Coloque uma camada de bolo de chocolate esfarelado no fundo de cada pote e aperte levemente.",
+                             "Regue a massa com um pouco da calda neutra.",
+                             "Acrescente uma camada do creme de Leite Ninho. Distribua alguns pedaços de morango junto às laterais dos potes e também no centro, cobrindo com um pouco mais de creme.",
+                             "Faça outra camada de bolo de chocolate e umedeça novamente com a calda.",
+                             "Repita a camada de creme de Leite Ninho com os morangos.",
+                             "Finalize o interior com mais uma camada de bolo esfarelado e umedecido.",
+                             "Cubra a superfície com o brigadeiro cremoso.",
+                             "Decore com morangos cortados em quatro e raspas de chocolate meio amargo."
+                         ],
+        "preparationGroups":  [
+                                  {
+                                      "name":  "Massa",
+                                      "instructions":  [
+                                                           "Em uma vasilha, bata os ovos com o açúcar por aproximadamente 2 minutos, até formar um creme claro.",
+                                                           "Acrescente o óleo e o leite morno, misturando bem.",
+                                                           "Adicione aos poucos a farinha de trigo e o chocolate em pó peneirados, mexendo até obter uma massa homogênea.",
+                                                           "Coloque o fermento e misture delicadamente.",
+                                                           "Despeje a massa em uma forma untada e enfarinhada.",
+                                                           "Leve ao forno preaquecido a 180 °C por aproximadamente 35 minutos.",
+                                                           "Depois de assado, espere esfriar completamente e esfarele o bolo com as mãos."
+                                                       ]
+                                  },
+                                  {
+                                      "name":  "Calda neutra",
+                                      "instructions":  [
+                                                           "Em uma vasilha, misture o leite integral frio com o leite condensado.",
+                                                           "Mexa até dissolver completamente e reserve."
+                                                       ]
+                                  },
+                                  {
+                                      "name":  "Recheio",
+                                      "instructions":  [
+                                                           "Antes de levar ao fogo, misture o leite em pó com o leite condensado até dissolver.",
+                                                           "Acrescente o creme de leite, a manteiga e os 100 ml de leite integral.",
+                                                           "Leve ao fogo baixo, mexendo continuamente até engrossar e atingir uma consistência cremosa, caindo em blocos da colher.",
+                                                           "Transfira o creme para um prato e cubra com plástico-filme em contato com a superfície. Deixe esfriar completamente.",
+                                                           "Lave os morangos ainda com os cabinhos, seque muito bem com papel-toalha e só depois retire as folhas.",
+                                                           "Pique os morangos em cubos médios.",
+                                                           "Com o creme completamente frio, misture os morangos delicadamente ou reserve-os para intercalar durante a montagem."
+                                                       ]
+                                  },
+                                  {
+                                      "name":  "Cobertura",
+                                      "instructions":  [
+                                                           "Em uma panela, coloque o leite condensado, o creme de leite, o chocolate em pó e a manteiga.",
+                                                           "Leve ao fogo baixo, mexendo sempre até obter um brigadeiro cremoso, brilhante e firme.",
+                                                           "Transfira para uma vasilha e cubra com plástico-filme em contato com a superfície.",
+                                                           "Deixe esfriar completamente antes de utilizar."
+                                                       ]
+                                  },
+                                  {
+                                      "name":  "Montagem dos potes",
+                                      "instructions":  [
+                                                           "Coloque uma camada de bolo de chocolate esfarelado no fundo de cada pote e aperte levemente.",
+                                                           "Regue a massa com um pouco da calda neutra.",
+                                                           "Acrescente uma camada do creme de Leite Ninho. Distribua alguns pedaços de morango junto às laterais dos potes e também no centro, cobrindo com um pouco mais de creme.",
+                                                           "Faça outra camada de bolo de chocolate e umedeça novamente com a calda.",
+                                                           "Repita a camada de creme de Leite Ninho com os morangos.",
+                                                           "Finalize o interior com mais uma camada de bolo esfarelado e umedecido.",
+                                                           "Cubra a superfície com o brigadeiro cremoso.",
+                                                           "Decore com morangos cortados em quatro e raspas de chocolate meio amargo."
+                                                       ]
+                                  }
+                              ],
+        "tips":  [
+                     "Seque muito bem os morangos depois de lavar para evitar que soltem água no recheio.",
+                     "Nunca misture os morangos ao creme ainda quente.",
+                     "Espere todos os cremes esfriarem antes de montar os potes.",
+                     "Utilize a calda aos poucos para deixar o bolo úmido sem encharcar.",
+                     "Mantenha os bolos de pote refrigerados até o momento de servir."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT90M"
+    },
+    {
+        "id":  "feijao-tropeiro",
+        "title":  "Feijão tropeiro",
+        "category":  "Almoço e Janta",
+        "time":  "30 min",
+        "yield":  "8 porções",
+        "difficulty":  "Média",
+        "description":  "Feijão tropeiro preparado com bacon, linguiça calabresa, ovos, farinha de mandioca e cheiro-verde, combinando sabores marcantes e diferentes texturas.",
+        "keywords":  [
+                         "Feijão tropeiro",
+                         "Almoço e Janta"
+                     ],
+        "tags":  [
+                     "Almoço e Janta"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/feijao-tropeiro.webp",
+        "ingredients":  [
+                            "150 g de bacon picadinho",
+                            "250 g de linguiça calabresa picadinha",
+                            "1 xícara (café) de azeite",
+                            "2 cebolas picadinhas",
+                            "6 dentes de alho amassados",
+                            "500 g de feijão cozido e escorrido",
+                            "1 cubo de caldo de bacon",
+                            "4 ovos fritos e picadinhos",
+                            "Cheiro-verde a gosto",
+                            "1½ colher de farinha de mandioca crua",
+                            "Sal a gosto",
+                            "Pimenta a gosto"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Panela",
+                         "Colher de pau",
+                         "Faca",
+                         "Tábua de corte"
+                     ],
+        "instructions":  [
+                             "Aqueça o azeite em uma panela e frite o bacon até dourar. Retire e reserve.",
+                             "Na mesma panela, frite a linguiça calabresa até ficar dourada. Reserve junto com o bacon.",
+                             "Aproveitando a gordura da panela, refogue a cebola e o alho.",
+                             "Acrescente o feijão cozido e escorrido e o cubo de caldo de bacon. Misture bem.",
+                             "Volte o bacon e a linguiça para a panela.",
+                             "Adicione a farinha de mandioca e os ovos fritos picados, misturando para incorporar os ingredientes.",
+                             "Acrescente uma boa quantidade de cheiro-verde.",
+                             "Ajuste o sal e a pimenta a gosto. Misture e sirva em seguida."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Escorra bem o feijão antes de adicioná-lo à panela para evitar que o tropeiro fique muito úmido.",
+                     "Frite o bacon e a linguiça separadamente para dourarem por igual.",
+                     "Acrescente a farinha de mandioca aos poucos para controlar a textura.",
+                     "Coloque o cheiro-verde próximo ao final do preparo para preservar o frescor."
+                 ],
+        "quick":  true,
+        "totalTime":  "PT30M"
+    },
+    {
+        "id":  "bolo-de-coco-gelado",
+        "title":  "Bolo de coco gelado",
+        "category":  "Bolos",
+        "time":  "2 h 50 min",
+        "yield":  "20 porções",
+        "difficulty":  "Média",
+        "description":  "Bolo fofinho de massa branca, umedecido com calda de leite condensado e leite de coco e finalizado com coco ralado.",
+        "keywords":  [
+                         "Bolo de coco gelado",
+                         "Bolos"
+                     ],
+        "tags":  [
+                     "Bolos"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/bolo-de-coco-gelado.webp",
+        "ingredients":  [
+                            "3 ovos (claras e gemas separadas)",
+                            "2 colheres (sopa) de margarina",
+                            "2 xícaras de açúcar",
+                            "1 xícara de leite",
+                            "2 xícaras de farinha de trigo",
+                            "1 colher de fermento em pó químico",
+                            "1 lata de leite condensado",
+                            "1 medida da lata de leite condensado de leite",
+                            "1 vidro de leite de coco",
+                            "100 g de coco ralado para polvilhar"
+                        ],
+        "ingredientGroups":  [
+                                 {
+                                     "name":  "Massa",
+                                     "ingredients":  [
+                                                         "3 ovos (claras e gemas separadas)",
+                                                         "2 colheres (sopa) de margarina",
+                                                         "2 xícaras de açúcar",
+                                                         "1 xícara de leite",
+                                                         "2 xícaras de farinha de trigo",
+                                                         "1 colher de fermento em pó químico"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Calda e Cobertura",
+                                     "ingredients":  [
+                                                         "1 lata de leite condensado",
+                                                         "1 medida da lata de leite condensado de leite",
+                                                         "1 vidro de leite de coco",
+                                                         "100 g de coco ralado para polvilhar"
+                                                     ]
+                                 }
+                             ],
+        "utensils":  [
+                         "Batedeira",
+                         "Liquidificador",
+                         "Forma de bolo"
+                     ],
+        "instructions":  [
+                             "Na batedeira, misture o açúcar com a margarina até formar um creme.",
+                             "Acrescente as gemas peneiradas, uma de cada vez, e bata até obter uma mistura clara e fofa.",
+                             "Adicione o leite, a farinha e o fermento peneirados. Desligue a batedeira e incorpore delicadamente as claras em neve.",
+                             "Despeje a massa em uma forma untada e leve ao forno preaquecido por aproximadamente 35 minutos.",
+                             "Para preparar a calda, bata no liquidificador o leite condensado, o leite e o leite de coco.",
+                             "Com o bolo ainda quente, espalhe a calda por toda a superfície.",
+                             "Polvilhe o coco ralado e leve à geladeira por aproximadamente 2 horas antes de servir."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Incorpore as claras em neve delicadamente para preservar a leveza da massa.",
+                     "Espalhe a calda com o bolo ainda quente para que fique bem úmido.",
+                     "Deixe gelar pelo tempo indicado para obter uma textura cremosa e refrescante.",
+                     "Corte em pedaços e embrulhe em papel-alumínio para servir individualmente."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT170M"
+    },
+    {
+        "id":  "biscoito-de-polvilho",
+        "title":  "Biscoito de polvilho",
+        "category":  "Lanche",
+        "time":  "30 min",
+        "yield":  "10 porções",
+        "difficulty":  "Fácil",
+        "description":  "Biscoitos de polvilho azedo preparados com água, óleo e ovo, com textura crocante e formato de argolas.",
+        "keywords":  [
+                         "Biscoito de polvilho",
+                         "Lanche"
+                     ],
+        "tags":  [
+                     "Lanche"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/biscoito-de-polvilho.webp",
+        "ingredients":  [
+                            "2 xícaras (chá) de água (400 ml)",
+                            "½ xícara (chá) de óleo (100 ml)",
+                            "2 xícaras (chá) de polvilho azedo (250 g)",
+                            "1 ovo batido",
+                            "1 colher (chá) de sal"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Panela",
+                         "Vasilha",
+                         "Colher",
+                         "Saco de confeitar",
+                         "Formas"
+                     ],
+        "instructions":  [
+                             "Em uma panela, coloque 1 xícara de água e o óleo. Leve ao fogo alto até levantar fervura.",
+                             "Coloque o polvilho em uma vasilha grande e despeje a mistura quente de água e óleo. Mexa primeiro com uma colher e depois com as mãos, até formar uma farofa.",
+                             "Acrescente o ovo, o sal e o AJI-NO-MOTO®. Misture bem e adicione o restante da água aos poucos, até obter uma massa cremosa e espessa.",
+                             "Transfira a massa para um saco de confeitar e modele argolas em quatro assadeiras grandes, deixando espaço entre os biscoitos.",
+                             "Leve ao forno preaquecido a 200 °C por aproximadamente 25 minutos ou até dourarem.",
+                             "Retire do forno, espere amornar e sirva. Se desejar, guarde em um recipiente hermeticamente fechado."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Faça argolas mais finas para conseguir biscoitos bem crocantes.",
+                     "Se preferir, modele a massa em formato de palitos.",
+                     "A consistência pode variar conforme a marca do polvilho; se necessário, acrescente um pouco mais de água até atingir o ponto indicado.",
+                     "Espere os biscoitos amornarem antes de armazená-los."
+                 ],
+        "quick":  true,
+        "totalTime":  "PT30M"
+    },
+    {
+        "id":  "bobo-de-camarao",
+        "title":  "Bobó de camarão",
+        "category":  "Almoço e Janta",
+        "time":  "30 min",
+        "yield":  "7 porções",
+        "difficulty":  "Fácil",
+        "description":  "Bobó cremoso preparado com camarão, aipim, leite de coco e azeite de dendê, com temperos que realçam o sabor.",
+        "keywords":  [
+                         "Bobó de camarão",
+                         "Almoço e Janta"
+                     ],
+        "tags":  [
+                     "Almoço e Janta"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/bobo-de-camarao.webp",
+        "ingredients":  [
+                            "400 g de aipim cozido",
+                            "1½ xícara (chá) do líquido do cozimento do aipim (300 ml)",
+                            "2 colheres (sopa) de óleo",
+                            "1 cebola média picada",
+                            "2 tomates pequenos, sem pele e sem sementes, picados",
+                            "400 g de camarão cinza médio, limpo",
+                            "2 sachês de tempero",
+                            "2 pitadas de sal",
+                            "½ pimentão verde médio picado",
+                            "2 colheres (sopa) de azeite de dendê",
+                            "100 ml de leite de coco"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Panela grande",
+                         "Faca",
+                         "Tábua de corte",
+                         "Colher"
+                     ],
+        "instructions":  [
+                             "Coloque o aipim no liquidificador e acrescente aos poucos o líquido do cozimento. Bata em velocidade média por aproximadamente 2 minutos, até formar um purê. Reserve.",
+                             "Em uma panela grande, aqueça o óleo em fogo alto e refogue a cebola por cerca de 4 minutos, até começar a dourar.",
+                             "Adicione os tomates e cozinhe por mais 5 minutos, até que estejam desmanchando.",
+                             "Acrescente os camarões, o Tempero SAZÓN® e o sal. Tampe a panela e cozinhe em fogo médio por aproximadamente 5 minutos.",
+                             "Junte o pimentão, o azeite de dendê, o leite de coco e o purê de aipim reservado.",
+                             "Cozinhe por mais 10 minutos, mexendo de vez em quando para evitar que grude no fundo da panela.",
+                             "Retire do fogo e sirva em seguida."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "O aipim também é conhecido como mandioca ou macaxeira, dependendo da região.",
+                     "Acrescente o líquido do cozimento aos poucos para controlar a consistência do purê.",
+                     "Mexa o bobó durante o cozimento final para evitar que grude no fundo da panela."
+                 ],
+        "quick":  true,
+        "totalTime":  "PT30M"
+    },
+    {
+        "id":  "macarrao-a-bolonhesa",
+        "title":  "Macarrão à bolonhesa",
+        "category":  "Massas",
+        "time":  "30 min",
+        "yield":  "6 porções",
+        "difficulty":  "Fácil",
+        "description":  "Macarrão tipo espaguete servido com molho bolonhesa de carne moída, polpa de tomate e queijo parmesão.",
+        "keywords":  [
+                         "Macarrão à bolonhesa",
+                         "Massas"
+                     ],
+        "tags":  [
+                     "Massas"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/macarrao-a-bolonhesa.webp",
+        "ingredients":  [
+                            "1 colher (sopa) de óleo",
+                            "500 g de acém bovino moído",
+                            "1 sachê de tempero sabor carne",
+                            "1 cebola média picada",
+                            "1 caixinha de polpa de tomate (520 g)",
+                            "2 xícaras (chá) da água do cozimento do macarrão (400 ml)",
+                            "1 xícara (chá) de queijo parmesão ralado (100 g)",
+                            "500 g de macarrão tipo espaguete, cozido al dente"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Panela grande",
+                         "Panela",
+                         "Escorredor de macarrão",
+                         "Colher"
+                     ],
+        "instructions":  [
+                             "Em uma panela grande, aqueça o óleo em fogo alto. Acrescente a carne moída e o Caldo SAZÓN®. Refogue por aproximadamente 10 minutos, até que o líquido da carne seque.",
+                             "Adicione a cebola e refogue por mais 4 minutos, até dourar.",
+                             "Junte a polpa de tomate e a água do cozimento do macarrão. Misture e cozinhe em fogo médio, com a panela semitampada, por cerca de 15 minutos, até o molho engrossar levemente.",
+                             "Retire o molho do fogo e despeje sobre o espaguete cozido.",
+                             "Finalize com o queijo parmesão ralado e sirva em seguida."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Cozinhe o espaguete até ficar al dente para manter uma boa textura.",
+                     "Reserve a água do cozimento antes de escorrer o macarrão.",
+                     "Se desejar um molho mais encorpado, deixe cozinhar por alguns minutos adicionais, mexendo ocasionalmente."
+                 ],
+        "quick":  true,
+        "totalTime":  "PT30M"
+    },
+    {
+        "id":  "pao-de-forma-caseiro",
+        "title":  "Pão de forma caseiro",
+        "category":  "Lanche",
+        "time":  "30 min",
+        "yield":  "10 porções",
+        "difficulty":  "Fácil",
+        "description":  "Pão de forma caseiro preparado com leite, ovos, óleo e farinha de trigo, com massa macia e sabor suave.",
+        "keywords":  [
+                         "Pão de forma caseiro",
+                         "Lanche"
+                     ],
+        "tags":  [
+                     "Lanche"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/pao-de-forma-caseiro.webp",
+        "ingredients":  [
+                            "2 xícaras de leite morno",
+                            "2 ovos",
+                            "⅓ de xícara de óleo",
+                            "1 colher (sopa) de açúcar",
+                            "1 colher (café) de sal",
+                            "30 g de fermento biológico",
+                            "4 xícaras de farinha de trigo"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Vasilha",
+                         "Formas",
+                         "Colher"
+                     ],
+        "instructions":  [
+                             "No liquidificador, bata o leite morno, os ovos, o óleo, o açúcar, o sal e o fermento até misturar bem.",
+                             "Transfira a mistura para uma vasilha e acrescente a farinha de trigo, mexendo até formar uma massa homogênea.",
+                             "Unte duas formas de pão e distribua a massa entre elas.",
+                             "Deixe descansar por 20 minutos.",
+                             "Leve ao forno preaquecido a 180 °C por aproximadamente 30 minutos, ou até os pães ficarem assados e dourados."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Utilize o leite morno, mas não quente, para não prejudicar a ação do fermento.",
+                     "Respeite o tempo de descanso para a massa crescer.",
+                     "Espere amornar antes de desenformar para evitar que o pão quebre."
+                 ],
+        "quick":  true,
+        "totalTime":  "PT30M"
+    },
+    {
+        "id":  "rosca-doce",
+        "title":  "Rosca doce",
+        "category":  "Lanche",
+        "time":  "2 h",
+        "yield":  "2 porções",
+        "difficulty":  "Fácil",
+        "description":  "Rosca doce preparada com fermento biológico, leite, ovos e açúcar, com massa macia e cobertura de leite, açúcar e coco ralado.",
+        "keywords":  [
+                         "Rosca doce",
+                         "Lanche"
+                     ],
+        "tags":  [
+                     "Lanche"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/rosca-doce.webp",
+        "ingredients":  [
+                            "25 g de fermento biológico fresco (ou 2 tabletes)",
+                            "2 ovos",
+                            "1 xícara (chá) de açúcar",
+                            "1 xícara (chá) de leite morno",
+                            "½ xícara (chá) de óleo",
+                            "½ xícara (chá) de água morna",
+                            "½ colher (chá) de sal",
+                            "Aproximadamente 1 kg de farinha de trigo",
+                            "½ xícara (chá) de leite",
+                            "½ xícara (chá) de açúcar",
+                            "Coco ralado a gosto",
+                            "Cerejas vermelhas a gosto"
+                        ],
+        "ingredientGroups":  [
+                                 {
+                                     "name":  "Massa",
+                                     "ingredients":  [
+                                                         "25 g de fermento biológico fresco (ou 2 tabletes)",
+                                                         "2 ovos",
+                                                         "1 xícara (chá) de açúcar",
+                                                         "1 xícara (chá) de leite morno",
+                                                         "½ xícara (chá) de óleo",
+                                                         "½ xícara (chá) de água morna",
+                                                         "½ colher (chá) de sal",
+                                                         "Aproximadamente 1 kg de farinha de trigo"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Cobertura",
+                                     "ingredients":  [
+                                                         "½ xícara (chá) de leite",
+                                                         "½ xícara (chá) de açúcar",
+                                                         "Coco ralado a gosto",
+                                                         "Cerejas vermelhas a gosto"
+                                                     ]
+                                 }
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Vasilha",
+                         "Assadeira",
+                         "Colher de silicone"
+                     ],
+        "instructions":  [
+                             "No liquidificador, bata por aproximadamente 5 minutos o fermento, os ovos, o açúcar, o leite morno, o óleo, a água morna e o sal.",
+                             "Despeje a mistura em uma vasilha e acrescente a farinha aos poucos, mexendo até a massa começar a desgrudar das mãos.",
+                             "Sove bem até obter uma massa macia e levemente pegajosa.",
+                             "Cubra a vasilha com um pano e deixe crescer por aproximadamente 45 minutos.",
+                             "Divida a massa e modele as roscas em formato de trança.",
+                             "Deixe descansar novamente até crescer. Para verificar o ponto, coloque uma pequena bolinha de massa em um copo com água. Quando ela subir, estará pronta para assar.",
+                             "Leve ao forno preaquecido a 180 °C e asse até dourar.",
+                             "Misture o leite com o açúcar da cobertura e espalhe sobre as roscas ainda mornas.",
+                             "Finalize com coco ralado por cima e decore com cerejas vermelhas."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Acrescente a farinha aos poucos para evitar que a massa fique pesada.",
+                     "Não deixe a massa endurecer durante a sova; ela deve permanecer macia.",
+                     "Coloque o coco ralado e as cerejas depois de espalhar a cobertura para que fiquem bem distribuídos."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT120M"
+    },
+    {
+        "id":  "bolo-de-banana-com-pao-de-lo",
+        "title":  "Bolo de banana com pão de ló",
+        "category":  "Bolos",
+        "time":  "1 h",
+        "yield":  "12 porções",
+        "difficulty":  "Média",
+        "description":  "Bolo fofinho de massa simples, coberto com bananas fatiadas sobre uma calda de açúcar caramelizado.",
+        "keywords":  [
+                         "Bolo de banana com pão de ló",
+                         "Bolos"
+                     ],
+        "tags":  [
+                     "Bolos"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/bolo-de-banana-com-pao-de-lo.webp",
+        "ingredients":  [
+                            "3ovos (claras e gemas separadas)",
+                            "3 colheres (sopa) de margarina",
+                            "1½ xícara de açúcar",
+                            "1 pitada de sal",
+                            "1 xícara de leite",
+                            "2 xícaras de farinha de trigo",
+                            "1 colher (sopa) rasa de fermento em pó químico",
+                            "1 xícara de açúcar",
+                            "4 a 5 bananas"
+                        ],
+        "ingredientGroups":  [
+                                 {
+                                     "name":  "Massa",
+                                     "ingredients":  [
+                                                         "3ovos (claras e gemas separadas)",
+                                                         "3 colheres (sopa) de margarina",
+                                                         "1½ xícara de açúcar",
+                                                         "1 pitada de sal",
+                                                         "1 xícara de leite",
+                                                         "2 xícaras de farinha de trigo",
+                                                         "1 colher (sopa) rasa de fermento em pó químico"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Cobertura",
+                                     "ingredients":  [
+                                                         "1 xícara de açúcar",
+                                                         "4 a 5 bananas"
+                                                     ]
+                                 }
+                             ],
+        "utensils":  [
+                         "Batedeira",
+                         "Forma",
+                         "Vasilha",
+                         "Faca"
+                     ],
+        "instructions":  [
+                             "Coloque o açúcar diretamente na forma redonda com furo central e leve ao fogo até derreter completamente e formar um caramelo.",
+                             "Corte as bananas em fatias e distribua sobre o caramelo. Reserve.",
+                             "Bata as claras em neve e reserve.",
+                             "Em outra vasilha, bata as gemas com a margarina e o açúcar até formar um creme.",
+                             "Acrescente a farinha de trigo, o leite, o sal e o fermento. Misture até obter uma massa homogênea.",
+                             "Incorpore delicadamente as claras em neve à massa.",
+                             "Despeje a massa na forma preparada com o caramelo e as bananas.",
+                             "Leve ao forno preaquecido a 180 °C por aproximadamente 30 minutos, ou até assar.",
+                             "Desenforme o bolo ainda quente para evitar que o caramelo endureça e grude na forma."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Desenforme o bolo ainda quente, com cuidado, para facilitar a retirada da forma.",
+                     "Distribua as bananas de maneira uniforme sobre o caramelo.",
+                     "Se o caramelo endurecer e prender o bolo, aqueça cuidadosamente o fundo da forma na boca do fogão para derretê-lo novamente."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT60M"
+    },
+    {
+        "id":  "panquecas-de-carne-moida",
+        "title":  "Panquecas de carne moída",
+        "category":  "Almoço e Janta",
+        "time":  "50 min",
+        "yield":  "5 porções",
+        "difficulty":  "Fácil",
+        "description":  "Panquecas macias recheadas com carne moída temperada, cebola, azeitonas e salsa, perfeitas para uma refeição saborosa.",
+        "keywords":  [
+                         "Panquecas de carne moída",
+                         "Almoço e Janta"
+                     ],
+        "tags":  [
+                     "Almoço e Janta"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/panquecas-de-carne-moida.webp",
+        "ingredients":  [
+                            "3 ovos",
+                            "2½ xícaras (chá) de leite (500 ml)",
+                            "2 xícaras (chá) de farinha de trigo (220 g)",
+                            "1 pitada de sal",
+                            "1 colher (sopa) de óleo",
+                            "2 colheres (sopa) de óleo",
+                            "600 g de patinho bovino moído",
+                            "1 sachê de tempero sabor carne",
+                            "1 cebola pequena picada",
+                            "3 colheres (sopa) de azeitonas verdes sem caroço, picadas",
+                            "1 colher (sopa) de farinha de trigo",
+                            "½ xícara (chá) de água (100 ml)",
+                            "1 colher (sopa) de salsa picada"
+                        ],
+        "ingredientGroups":  [
+                                 {
+                                     "name":  "Massa",
+                                     "ingredients":  [
+                                                         "3 ovos",
+                                                         "2½ xícaras (chá) de leite (500 ml)",
+                                                         "2 xícaras (chá) de farinha de trigo (220 g)",
+                                                         "1 pitada de sal",
+                                                         "1 colher (sopa) de óleo"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Recheio",
+                                     "ingredients":  [
+                                                         "2 colheres (sopa) de óleo",
+                                                         "600 g de patinho bovino moído",
+                                                         "1 sachê de tempero sabor carne",
+                                                         "1 cebola pequena picada",
+                                                         "3 colheres (sopa) de azeitonas verdes sem caroço, picadas",
+                                                         "1 colher (sopa) de farinha de trigo",
+                                                         "½ xícara (chá) de água (100 ml)",
+                                                         "1 colher (sopa) de salsa picada"
+                                                     ]
+                                 }
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Frigideira",
+                         "Panela",
+                         "Concha",
+                         "Espátula",
+                         "Vasilha",
+                         "Forma"
+                     ],
+        "instructions":  [
+                             "No liquidificador, coloque os ovos, o leite, a farinha de trigo e o sal. Bata por aproximadamente 2 minutos, até obter uma massa lisa e homogênea.",
+                             "Unte uma frigideira pequena e aqueça em fogo baixo. Coloque uma concha média de massa, espalhando pelo fundo.",
+                             "Deixe cozinhar por cerca de 1 minuto, até as bordas soltarem e o centro firmar. Vire com uma espátula e doure o outro lado por mais 1 minuto.",
+                             "Repita o processo até terminar a massa. Reserve os discos de panqueca aquecidos.",
+                             "Para o recheio, aqueça o óleo em uma panela média e acrescente a carne moída. Refogue por aproximadamente 7 minutos, até secar o líquido e a carne mudar de cor.",
+                             "Adicione a cebola e refogue por mais 3 minutos, até ficar transparente.",
+                             "Acrescente o sachê de tempero sabor carne, as azeitonas e a farinha de trigo. Misture bem.",
+                             "Junte a água e cozinhe em fogo baixo por cerca de 2 minutos, até o recheio começar a engrossar.",
+                             "Finalize com a salsa picada, misture e desligue o fogo.",
+                             "Coloque uma porção do recheio em uma das extremidades de cada disco de massa e enrole.",
+                             "Disponha as panquecas em uma forma e sirva com o molho de sua preferência."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Espalhe a massa em uma camada fina para obter panquecas macias e fáceis de enrolar.",
+                     "Prepare os discos em fogo baixo para evitar que dourem demais.",
+                     "Deixe o recheio amornar um pouco antes de montar as panquecas para facilitar o processo.",
+                     "Sirva com o molho de sua preferência."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT50M"
+    },
+    {
+        "id":  "bolo-de-milho",
+        "title":  "Bolo de milho",
+        "category":  "Bolos",
+        "time":  "50 min",
+        "yield":  "1 porção",
+        "difficulty":  "Fácil",
+        "description":  "Bolo de milho de lata preparado no liquidificador com leite, açúcar e flocão de milho, resultando em uma massa macia, úmida e saborosa.",
+        "keywords":  [
+                         "Bolo de milho",
+                         "Bolos"
+                     ],
+        "tags":  [
+                     "Bolos"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/bolo-de-milho.webp",
+        "ingredients":  [
+                            "1 lata de milho verde, sem o líquido",
+                            "1 lata de leite (use a lata de milho como medida)",
+                            "1 lata de açúcar (use a lata de milho como medida)",
+                            "1 lata de flocão de milho",
+                            "½ lata de óleo de soja",
+                            "3 ovos inteiros",
+                            "1 colher (sopa) de fermento químico em pó",
+                            "Margarina para untar",
+                            "Farinha de trigo para enfarinhar",
+                            "2 colheres (sopa) de coco ralado (opcional)"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Forma de bolo",
+                         "Pincel de silicone",
+                         "Espátula de silicone"
+                     ],
+        "instructions":  [
+                             "Escorra o milho e reserve a lata para utilizar como medida dos outros ingredientes.",
+                             "Unte uma forma com furo central com margarina e polvilhe farinha de trigo.",
+                             "Preaqueça o forno em temperatura média.",
+                             "Coloque no liquidificador o milho escorrido, o leite, o açúcar, o flocão de milho, o óleo e os ovos. Bata até o milho ficar bem triturado e a massa homogênea.",
+                             "Se desejar, acrescente o coco ralado e misture.",
+                             "Adicione o fermento e pulse o liquidificador três vezes, apenas para incorporá-lo.",
+                             "Despeje a massa na forma preparada.",
+                             "Leve ao forno médio e asse por aproximadamente 40 minutos.",
+                             "Faça o teste do palito: se sair limpo, e o bolo estiver levemente dourado, está pronto.",
+                             "Aguarde esfriar completamente antes de desenformar."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Escorra bem o milho antes de utilizá-lo.",
+                     "Use a própria lata do milho para medir os ingredientes.",
+                     "Evite bater demais a massa depois de acrescentar o fermento.",
+                     "O coco ralado é opcional e acrescenta um toque especial ao bolo.",
+                     "Espere o bolo esfriar totalmente para desenformar sem quebrar."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT50M"
+    },
+    {
+        "id":  "massa-de-pastel-de-feira",
+        "title":  "Massa de pastel de feira",
+        "category":  "Lanche",
+        "time":  "40 min",
+        "yield":  "15 porções",
+        "difficulty":  "Fácil",
+        "description":  "Massa de pastel caseira preparada com farinha de trigo, água, óleo e cachaça, ficando fina e crocante depois de frita.",
+        "keywords":  [
+                         "Massa de pastel de feira",
+                         "Lanche"
+                     ],
+        "tags":  [
+                     "Lanche"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/massa-de-pastel-de-feira.webp",
+        "ingredients":  [
+                            "3 xícaras (chá) de farinha de trigo",
+                            "1 xícara (chá) de água morna (ou um pouco mais)",
+                            "3 colheres (sopa) de óleo (soja, milho, girassol ou algodão)",
+                            "1 colher (sopa) de aguardente",
+                            "1 colher (sopa) rasa de sal",
+                            "Farinha de trigo para trabalhar a massa",
+                            "Óleo para fritar"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Vasilha",
+                         "Rolo de massa",
+                         "Frigideira",
+                         "Escumadeira",
+                         "Garfo"
+                     ],
+        "instructions":  [
+                             "Coloque a farinha de trigo em uma vasilha ou sobre uma superfície limpa. Misture o sal e abra um espaço no centro.",
+                             "Adicione nesse espaço o óleo, a aguardente e uma parte da água morna.",
+                             "Misture aos poucos, incorporando a farinha das laterais até formar a massa.",
+                             "Quando a massa começar a ficar firme, acrescente mais água gradualmente, até obter uma consistência macia. Se ficar muito grudenta, adicione um pouco de farinha; se estiver dura, coloque mais água.",
+                             "Transfira a massa para uma superfície enfarinhada e abra com um rolo até ficar bem fina.",
+                             "Corte no formato desejado, coloque o recheio de sua preferência e feche as bordas pressionando com um garfo ou com o verso de uma faca.",
+                             "Aqueça o óleo em uma frigideira funda e frite os pastéis em fogo médio-alto, até dourarem.",
+                             "Retire com uma escumadeira e deixe escorrer em papel absorvente."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Abra a massa o mais fino possível para conseguir pastéis crocantes.",
+                     "Acrescente a água aos poucos para controlar a textura da massa.",
+                     "Não coloque óleo quente demais para fritar; mantenha o fogo médio-alto.",
+                     "Feche bem as bordas para evitar que o recheio escape durante a fritura."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT40M"
+    },
+    {
+        "id":  "esfiha-caseira",
+        "title":  "Esfiha caseira",
+        "category":  "Lanche",
+        "time":  "60 min",
+        "yield":  "10 unidades",
+        "difficulty":  "Fácil",
+        "description":  "Esfiha caseira com massa macia e levemente dourada, recheada com carne moída, tomate, cebola e temperos.",
+        "keywords":  [
+                         "Esfiha caseira",
+                         "Lanche"
+                     ],
+        "tags":  [
+                     "Lanche"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/esfiha-caseira.webp",
+        "ingredients":  [
+                            "1 envelope de fermento biológico seco instantâneo",
+                            "1 colher (chá) de açúcar",
+                            "1 xícara (chá) de leite morno",
+                            "2 colheres (sopa) de manteiga",
+                            "½ colher (sopa) de sal",
+                            "2 ovos",
+                            "500 g de farinha de trigo",
+                            "250 g de carne moída",
+                            "1 porção de tomates cortados em cubos",
+                            "1 cebola picada",
+                            "Sal a gosto",
+                            "Suco de limão a gosto",
+                            "Pimenta-do-reino a gosto",
+                            "1 xícara (chá) de fubá para abrir a massa",
+                            "1 ovo para pincelar"
+                        ],
+        "ingredientGroups":  [
+                                 {
+                                     "name":  "Massa",
+                                     "ingredients":  [
+                                                         "1 envelope de fermento biológico seco instantâneo",
+                                                         "1 colher (chá) de açúcar",
+                                                         "1 xícara (chá) de leite morno",
+                                                         "2 colheres (sopa) de manteiga",
+                                                         "½ colher (sopa) de sal",
+                                                         "2 ovos",
+                                                         "500 g de farinha de trigo"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Recheio",
+                                     "ingredients":  [
+                                                         "250 g de carne moída",
+                                                         "1 porção de tomates cortados em cubos",
+                                                         "1 cebola picada",
+                                                         "Sal a gosto",
+                                                         "Suco de limão a gosto",
+                                                         "Pimenta-do-reino a gosto"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Finalização",
+                                     "ingredients":  [
+                                                         "1 xícara (chá) de fubá para abrir a massa",
+                                                         "1 ovo para pincelar"
+                                                     ]
+                                 }
+                             ],
+        "utensils":  [
+                         "Vasilha",
+                         "Assadeira",
+                         "Pincel de silicone"
+                     ],
+        "instructions":  [
+                             "Em uma vasilha, misture o fermento biológico, o açúcar e o leite morno.",
+                             "Acrescente a manteiga, os ovos, o sal e a farinha de trigo. Misture até formar uma massa macia.",
+                             "Cubra a vasilha com um pano e deixe a massa descansar por 1 hora em um local aquecido.",
+                             "Em outra vasilha, misture a carne moída, os tomates, a cebola, o suco de limão, o sal e a pimenta-do-reino.",
+                             "Divida a massa em 10 porções e modele bolinhas.",
+                             "Polvilhe fubá sobre a bancada e abra cada bolinha em formato de disco.",
+                             "Dobre as bordas para formar as esfihas, deixando espaço no centro para colocar o recheio.",
+                             "Distribua o recheio de carne no centro de cada esfiha.",
+                             "Bata o ovo e pincele as laterais da massa para ajudar a dourar.",
+                             "Disponha as esfihas em uma assadeira e leve ao forno preaquecido a 200 °C por aproximadamente 20 minutos, ou até ficarem douradas."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Deixe a massa descansar em um local protegido de correntes de ar.",
+                     "Distribua o recheio sem exagerar na quantidade para facilitar o fechamento.",
+                     "Use o fubá na bancada para ajudar a abrir e modelar a massa.",
+                     "Pincele apenas as bordas com ovo para obter um acabamento dourado."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT60M"
+    },
+    {
+        "id":  "bolo-de-caneca",
+        "title":  "Bolo de caneca",
+        "category":  "Bolos",
+        "time":  "60 min",
+        "yield":  "4 porções",
+        "difficulty":  "Fácil",
+        "description":  "Bolo de caneca preparado com achocolatado, farinha de trigo, leite e ovo, com massa fofinha e preparo rápido no micro-ondas.",
+        "keywords":  [
+                         "Bolo de caneca",
+                         "Bolos"
+                     ],
+        "tags":  [
+                     "Bolos"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/bolo-de-caneca.webp",
+        "ingredients":  [
+                            "2 colheres (sopa) de achocolatado",
+                            "3 colheres (sopa) de farinha de trigo",
+                            "3 colheres (sopa) de açúcar",
+                            "½ colher (chá) de fermento em pó",
+                            "3 colheres (sopa) de leite integral",
+                            "2 colheres (sopa) de óleo",
+                            "1 ovo"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Caneca",
+                         "Prato de sobremesa"
+                     ],
+        "instructions":  [
+                             "Em uma caneca com capacidade superior a 350 ml, misture o achocolatado, a farinha de trigo, o açúcar e o fermento.",
+                             "Acrescente o leite, o óleo e o ovo. Misture delicadamente até obter uma massa homogênea.",
+                             "Coloque a caneca sobre um prato de sobremesa e leve ao micro-ondas, em potência alta, por aproximadamente 3 minutos.",
+                             "Retire com cuidado e sirva em seguida."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Utilize medidas rasas dos ingredientes para reduzir o risco de a massa transbordar.",
+                     "Prefira um ovo pequeno para evitar excesso de massa.",
+                     "Se o bolo não estiver completamente assado após 3 minutos, aqueça em intervalos adicionais de 30 segundos.",
+                     "Para preparar porções menores, divida a massa entre 4 canecas.",
+                     "Coloque sempre a caneca sobre um prato para aparar possíveis excessos durante o cozimento."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT60M"
+    },
+    {
+        "id":  "pacoca-caseira",
+        "title":  "Paçoca caseira",
+        "category":  "Doces",
+        "time":  "30 min",
+        "yield":  "22 porções",
+        "difficulty":  "Fácil",
+        "description":  "Paçoca caseira preparada com amendoim torrado, leite condensado e biscoito maisena, formando um doce cremoso e fácil de cortar em pedaços.",
+        "keywords":  [
+                         "Paçoca caseira",
+                         "Doces"
+                     ],
+        "tags":  [
+                     "Doces"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/pacoca-caseira.webp",
+        "ingredients":  [
+                            "500 g de amendoim torrado e moído ou paçoca moída",
+                            "1 lata de leite condensado",
+                            "1 pacote de biscoito maisena (aproximadamente 150 g)"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Vasilha",
+                         "Colher",
+                         "Forma"
+                     ],
+        "instructions":  [
+                             "Triture os biscoitos maisena no liquidificador até formar uma farofa fina.",
+                             "Transfira a farofa para uma vasilha e acrescente o leite condensado e o amendoim moído.",
+                             "Misture bem até obter um creme homogêneo.",
+                             "Espalhe a mistura em uma forma, pressionando para nivelar a superfície.",
+                             "Leve à geladeira por alguns minutos, até ficar mais firme.",
+                             "Corte em pedaços e sirva."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Triture bem os biscoitos para deixar a textura uniforme.",
+                     "Pressione a mistura na forma para facilitar o corte.",
+                     "Utilize amendoim torrado e sem casca para um sabor mais intenso.",
+                     "Deixe gelar até atingir a firmeza desejada antes de cortar."
+                 ],
+        "quick":  true,
+        "totalTime":  "PT30M"
+    },
+    {
+        "id":  "fricasse-de-frango-cremoso",
+        "title":  "Fricassê de frango cremoso",
+        "category":  "Almoço e Janta",
+        "time":  "30 min",
+        "yield":  "4 porções",
+        "difficulty":  "Fácil",
+        "description":  "Fricassê cremoso preparado com frango desfiado, milho, requeijão e creme de leite, finalizado com batata palha crocante.",
+        "keywords":  [
+                         "Fricassê de frango cremoso",
+                         "Almoço e Janta"
+                     ],
+        "tags":  [
+                     "Almoço e Janta"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/fricasse-de-frango-cremoso.webp",
+        "ingredients":  [
+                            "400 g de peito de frango cozido e desfiado",
+                            "200 g de milho",
+                            "200 g de requeijão",
+                            "200 g de creme de leite",
+                            "Azeite a gosto",
+                            "1 cebola picada",
+                            "2 dentes de alho picados",
+                            "Sal a gosto",
+                            "90 g de batata palha"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Frigideira",
+                         "Colher",
+                         "Refratário"
+                     ],
+        "instructions":  [
+                             "No liquidificador, bata o milho, o requeijão e o creme de leite até formar um creme homogêneo. Reserve.",
+                             "Aqueça um fio de azeite em uma frigideira e refogue a cebola e o alho até ficarem macios.",
+                             "Acrescente o frango desfiado e misture bem.",
+                             "Adicione o creme reservado, tempere com sal e mexa até incorporar todos os ingredientes.",
+                             "Transfira a mistura para uma Refratário e espalhe a batata palha por cima.",
+                             "Leve ao forno preaquecido a 180 °C por aproximadamente 20 minutos.",
+                             "Retire do forno e sirva em seguida."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Escorra bem o milho antes de bater para evitar excesso de líquido no creme.",
+                     "Desfie o frango em pedaços menores para distribuir melhor pela receita.",
+                     "Espalhe a batata palha por cima somente antes de levar ao forno para preservar a crocância.",
+                     "Sirva assim que sair do forno, acompanhado de arroz branco."
+                 ],
+        "quick":  true,
+        "totalTime":  "PT30M"
+    },
+    {
+        "id":  "arroz-de-forno",
+        "title":  "Arroz de forno",
+        "category":  "Almoço e Janta",
+        "time":  "45 min",
+        "yield":  "8 porções",
+        "difficulty":  "Fácil",
+        "description":  "Arroz de forno preparado com frango desfiado, seleta de legumes, requeijão e queijo mussarela, formando um prato cremoso e saboroso.",
+        "keywords":  [
+                         "Arroz de forno",
+                         "Almoço e Janta"
+                     ],
+        "tags":  [
+                     "Almoço e Janta"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/arroz-de-forno.webp",
+        "ingredients":  [
+                            "3xícaras de arroz cozido",
+                            "1 lata de seleta de legumes (milho, ervilha, batata, cenoura etc.)",
+                            "1 peito de frango cozido e desfiado",
+                            "2 tomates picados em cubos",
+                            "1 cebola média cortada em rodelas",
+                            "1 copo de requeijão",
+                            "½ xícara de batata palha",
+                            "½ xícara de queijo mussarela ralado",
+                            "2 colheres (sopa) de molho de tomate",
+                            "1 colher (sopa) de óleo",
+                            "Sal a gosto",
+                            "Pimenta-do-reino a gosto"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Panela",
+                         "Vasilha",
+                         "Colher",
+                         "Refratário"
+                     ],
+        "instructions":  [
+                             "Em uma vasilha, misture o arroz cozido com a seleta de legumes escorrida. Reserve.",
+                             "Aqueça o óleo em uma panela e refogue a cebola.",
+                             "Acrescente os tomates picados, o frango desfiado e o molho de tomate. Misture bem.",
+                             "Tempere com sal e pimenta-do-reino a gosto e deixe refogar por alguns minutos.",
+                             "Em uma travessa refratária, monte as camadas na seguinte ordem: arroz, requeijão e molho de frango.",
+                             "Repita a sequência e finalize com uma camada de arroz.",
+                             "Espalhe a batata palha e o queijo mussarela ralado por cima.",
+                             "Leve ao forno médio por até 15 minutos, ou ao micro-ondas em potência alta por até 6 minutos, até aquecer bem e derreter o queijo.",
+                             "Retire com cuidado e sirva."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Escorra bem a seleta de legumes antes de misturar ao arroz.",
+                     "Utilize arroz já cozido e frio para facilitar a montagem das camadas.",
+                     "Distribua o requeijão uniformemente para deixar o prato cremoso.",
+                     "Coloque a batata palha próximo ao momento de levar ao forno para preservar a crocância."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT45M"
+    },
+    {
+        "id":  "massa-de-pizza",
+        "title":  "Massa de pizza",
+        "category":  "Massas",
+        "time":  "60 min",
+        "yield":  "5 porções",
+        "difficulty":  "Fácil",
+        "description":  "Massa de pizza caseira preparada com farinha de trigo, fermento biológico, água morna, óleo e cachaça, ficando macia e fácil de abrir.",
+        "keywords":  [
+                         "Massa de pizza",
+                         "Massas"
+                     ],
+        "tags":  [
+                     "Massas"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/massa-de-pizza.webp",
+        "ingredients":  [
+                            "1 kg de farinha de trigo",
+                            "30 g de fermento biológico",
+                            "3 xícaras de água morna",
+                            "¾ de xícara de óleo",
+                            "1 colher (chá) de sal",
+                            "1 colher (chá) de açúcar",
+                            "1 colher (sopa) de cachaça"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Vasilha",
+                         "Colher",
+                         "Rolo de massa",
+                         "Garfo",
+                         "Forma"
+                     ],
+        "instructions":  [
+                             "Em uma vasilha, misture o fermento biológico, o sal e o açúcar com uma parte da água morna. Mexa até dissolver completamente.",
+                             "Acrescente metade da farinha de trigo e o óleo. Misture até formar uma massa pastosa.",
+                             "Adicione o restante da farinha, a cachaça e a água morna aos poucos, misturando bem.",
+                             "Sove até obter uma massa que desgrude das mãos.",
+                             "Cubra a massa e deixe descansar por 30 minutos para crescer.",
+                             "Divida a massa e abra os discos com um rolo.",
+                             "Fure a superfície com um garfo e pincele o molho de tomate.",
+                             "Coloque os discos em uma assadeira e leve ao forno preaquecido a 180 °C por aproximadamente 15 minutos."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Acrescente a água aos poucos para controlar a consistência da massa.",
+                     "Sove até que a massa fique macia e homogênea.",
+                     "Deixe descansar em local protegido de correntes de ar.",
+                     "Fure toda a superfície com um garfo para evitar que a massa estufe durante o pré-assamento."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT60M"
+    },
+    {
+        "id":  "salpicao-de-frango",
+        "title":  "Salpicão de frango",
+        "category":  "Almoço e Janta",
+        "time":  "20 min",
+        "yield":  "8 porções",
+        "difficulty":  "Fácil",
+        "description":  "Salpicão de frango preparado com cenoura, maçã, milho, ervilha, uvas-passas e maionese, finalizado com batata palha crocante.",
+        "keywords":  [
+                         "Salpicão de frango",
+                         "Almoço e Janta"
+                     ],
+        "tags":  [
+                     "Almoço e Janta"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/salpicao-de-frango.webp",
+        "ingredients":  [
+                            "500 g de peito de frango cozido e desfiado",
+                            "2 cenouras grandes raladas",
+                            "1 lata de ervilha",
+                            "1 lata de milho-verde",
+                            "200 g de uvas-passas",
+                            "1 maçã picada",
+                            "Maionese a gosto",
+                            "Cheiro-verde a gosto",
+                            "Batata palha a gosto"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Refratário",
+                         "Colher"
+                     ],
+        "instructions":  [
+                             "Em uma vasilha grande, coloque o frango desfiado, a cenoura ralada, a ervilha, o milho-verde, as uvas-passas e a maçã picada.",
+                             "Acrescente a maionese e o cheiro-verde a gosto.",
+                             "Misture bem até que todos os ingredientes fiquem envolvidos pela maionese.",
+                             "Transfira para uma travessa e espalhe a batata palha por cima.",
+                             "Sirva em seguida."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Escorra bem o milho e a ervilha antes de misturar.",
+                     "Corte a maçã em cubinhos pequenos para distribuir melhor na receita.",
+                     "Adicione a batata palha somente na hora de servir para manter a crocância.",
+                     "Se preferir servir gelado, deixe o salpicão na geladeira antes de acrescentar a batata palha."
+                 ],
+        "quick":  true,
+        "totalTime":  "PT20M"
+    },
+    {
+        "id":  "cookie-de-chocolate",
+        "title":  "Cookie de chocolate",
+        "category":  "Lanche",
+        "time":  "40 min",
+        "yield":  "22 porções",
+        "difficulty":  "Fácil",
+        "description":  "Cookies americanos preparados com manteiga, açúcar mascavo e pedaços de chocolate meio-amargo, com exterior crocante e interior macio.",
+        "keywords":  [
+                         "Cookie de chocolate",
+                         "Lanche"
+                     ],
+        "tags":  [
+                     "Lanche"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/cookie-de-chocolate.webp",
+        "ingredients":  [
+                            "125 g de manteiga sem sal em temperatura ambiente",
+                            "¾ de xícara de açúcar",
+                            "½ xícara de açúcar mascavo",
+                            "1 ovo",
+                            "1¾ de xícara de farinha de trigo",
+                            "1 colher (chá) de fermento químico em pó",
+                            "300 g de chocolate meio-amargo picado",
+                            "1 colher (chá) de essência de baunilha",
+                            "¼ de xícara de chocolate em pó (opcional, para a versão de chocolate)"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Vasilha",
+                         "Espátula",
+                         "Assadeira",
+                         "Papel manteiga",
+                         "Batedeira"
+                     ],
+        "instructions":  [
+                             "Em uma vasilha, misture a manteiga, o açúcar, o açúcar mascavo e a essência de baunilha. Se desejar preparar a versão de chocolate, acrescente também o chocolate em pó.",
+                             "Bata o ovo separadamente e adicione aos poucos à mistura, mexendo bem.",
+                             "Acrescente a farinha de trigo gradualmente e misture até formar uma massa uniforme. Você pode fazer esse processo à mão ou utilizar uma batedeira planetária.",
+                             "Adicione o fermento e misture delicadamente, apenas até incorporá-lo.",
+                             "Coloque o chocolate picado na massa e misture para distribuir os pedaços.",
+                             "Modele pequenas bolinhas e disponha em uma assadeira forrada com papel-manteiga, deixando espaço entre elas.",
+                             "Leve ao forno preaquecido a 250 °C por aproximadamente 15 a 20 minutos.",
+                             "Retire do forno e deixe os cookies esfriarem antes de servir."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Utilize a manteiga em temperatura ambiente para facilitar a mistura.",
+                     "Acrescente a farinha aos poucos para controlar a consistência da massa.",
+                     "Deixe espaço entre as bolinhas, pois os cookies se espalham durante o forno.",
+                     "Não espere que fiquem completamente firmes dentro do forno; eles ganham consistência ao esfriar."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT40M"
+    },
+    {
+        "id":  "morango-do-amor",
+        "title":  "Morango do Amor",
+        "category":  "Doces",
+        "time":  "60 min",
+        "yield":  "15 unidades",
+        "difficulty":  "Média",
+        "description":  "Morangos frescos envolvidos em brigadeiro branco cremoso e cobertos com uma calda vermelha crocante e brilhante.",
+        "keywords":  [
+                         "Morango do Amor",
+                         "Doces"
+                     ],
+        "tags":  [
+                     "Doces"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/morango-do-amor.webp",
+        "ingredients":  [
+                            "1 lata de leite condensado",
+                            "2 colheres (sopa) de leite em pó",
+                            "1 colher (sopa) de manteiga",
+                            "100 g de creme de leite",
+                            "12 a 15 morangos higienizados e secos",
+                            "2½ xícaras (chá) de açúcar",
+                            "1½ xícara (chá) de água",
+                            "2 colheres (sopa) de vinagre",
+                            "10 gotas de corante alimentício em gel vermelho"
+                        ],
+        "ingredientGroups":  [
+                                 {
+                                     "name":  "Brigadeiro",
+                                     "ingredients":  [
+                                                         "1 lata de leite condensado",
+                                                         "2 colheres (sopa) de leite em pó",
+                                                         "1 colher (sopa) de manteiga",
+                                                         "100 g de creme de leite"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Montagem dos morangos",
+                                     "ingredients":  [
+                                                         "12 a 15 morangos higienizados e secos"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Calda de açúcar",
+                                     "ingredients":  [
+                                                         "2½ xícaras (chá) de açúcar",
+                                                         "1½ xícara (chá) de água",
+                                                         "2 colheres (sopa) de vinagre",
+                                                         "10 gotas de corante alimentício em gel vermelho"
+                                                     ]
+                                 }
+                             ],
+        "utensils":  [
+                         "Panela",
+                         "tigela",
+                         "Papel toalha",
+                         "Copo",
+                         "Papel manteiga",
+                         "Prato"
+                     ],
+        "instructions":  [
+                             "Em uma panela, coloque o leite condensado, o creme de leite, o leite em pó e a manteiga. Misture bem.",
+                             "Leve ao fogo baixo, mexendo continuamente até começar a ferver.",
+                             "Depois da fervura, cozinhe por mais 8 minutos, ou até atingir o ponto de brigadeiro mole.",
+                             "Transfira para um refratário e deixe descansar por pelo menos 4 horas, até esfriar completamente.",
+                             "Lave e higienize os morangos. Seque muito bem com papel-toalha.",
+                             "Com as mãos limpas e levemente untadas, envolva cada morango com uma camada de brigadeiro, cobrindo toda a superfície.",
+                             "Espete um palito em cada morango e coloque-os em um prato untado ou forrado com papel-manteiga.",
+                             "Leve ao freezer por aproximadamente 30 minutos, até ficarem firmes.",
+                             "Em uma panela, coloque o açúcar, a água, o vinagre e o corante vermelho. Misture apenas no início.",
+                             "Leve ao fogo baixo e deixe ferver por aproximadamente 20 minutos, sem mexer, até atingir o ponto de bala dura.",
+                             "Para verificar o ponto, pingue um pouco da calda em um copo com água gelada. Se endurecer imediatamente, está pronta.",
+                             "Retire os morangos do freezer e mergulhe cada um cuidadosamente na calda.",
+                             "Coloque-os sobre um tapete de silicone ou uma forma bem untada.",
+                             "Deixe secar naturalmente até a cobertura endurecer completamente."
+                         ],
+        "preparationGroups":  [
+                                  {
+                                      "name":  "Brigadeiro",
+                                      "instructions":  [
+                                                           "Em uma panela, coloque o leite condensado, o creme de leite, o leite em pó e a manteiga. Misture bem.",
+                                                           "Leve ao fogo baixo, mexendo continuamente até começar a ferver.",
+                                                           "Depois da fervura, cozinhe por mais 8 minutos, ou até atingir o ponto de brigadeiro mole.",
+                                                           "Transfira para um refratário e deixe descansar por pelo menos 4 horas, até esfriar completamente."
+                                                       ]
+                                  },
+                                  {
+                                      "name":  "Montagem dos morangos 5.",
+                                      "instructions":  [
+                                                           "Lave e higienize os morangos. Seque muito bem com papel-toalha.",
+                                                           "Com as mãos limpas e levemente untadas, envolva cada morango com uma camada de brigadeiro, cobrindo toda a superfície.",
+                                                           "Espete um palito em cada morango e coloque-os em um prato untado ou forrado com papel-manteiga.",
+                                                           "Leve ao freezer por aproximadamente 30 minutos, até ficarem firmes."
+                                                       ]
+                                  },
+                                  {
+                                      "name":  "Calda de açúcar",
+                                      "instructions":  [
+                                                           "Em uma panela, coloque o açúcar, a água, o vinagre e o corante vermelho. Misture apenas no início.",
+                                                           "Leve ao fogo baixo e deixe ferver por aproximadamente 20 minutos, sem mexer, até atingir o ponto de bala dura.",
+                                                           "Para verificar o ponto, pingue um pouco da calda em um copo com água gelada. Se endurecer imediatamente, está pronta.",
+                                                           "Retire os morangos do freezer e mergulhe cada um cuidadosamente na calda.",
+                                                           "Coloque-os sobre um tapete de silicone ou uma forma bem untada.",
+                                                           "Deixe secar naturalmente até a cobertura endurecer completamente."
+                                                       ]
+                                  }
+                              ],
+        "tips":  [
+                     "Escolha morangos firmes, frescos e sem machucados.",
+                     "Seque muito bem as frutas antes de envolvê-las com o brigadeiro.",
+                     "Não mexa a calda durante a fervura para evitar a cristalização do açúcar.",
+                     "Utilize fogo baixo para controlar melhor o cozimento da calda.",
+                     "Trabalhe com cuidado ao mergulhar os morangos, pois a calda quente pode causar queimaduras."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT60M"
+    },
+    {
+        "id":  "sequilhos",
+        "title":  "Sequilhos",
+        "category":  "Lanche",
+        "time":  "40 min",
+        "yield":  "70 unidades",
+        "difficulty":  "Fácil",
+        "description":  "Sequilhos preparados com leite condensado, manteiga e amido de milho, resultando em biscoitinhos leves, delicados e que desmancham na boca.",
+        "keywords":  [
+                         "Sequilhos",
+                         "Lanche"
+                     ],
+        "tags":  [
+                     "Lanche"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/sequilhos.webp",
+        "ingredients":  [
+                            "½ lata de leite condensado (195 g)",
+                            "4 colheres (sopa) de manteiga ou margarina",
+                            "2 xícaras (chá) de amido de milho"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Vasilha",
+                         "Colher",
+                         "Assadeira",
+                         "Garfo"
+                     ],
+        "instructions":  [
+                             "Separe todos os ingredientes antes de começar.",
+                             "Em uma vasilha, misture a manteiga com o leite condensado até incorporar bem.",
+                             "Acrescente o amido de milho aos poucos, mexendo continuamente.",
+                             "Quando a massa ficar mais consistente, misture com as mãos até obter uma textura uniforme que desgrude delas.",
+                             "Modele pequenas bolinhas e achate levemente cada uma.",
+                             "Distribua os sequilhos em uma assadeira e pressione delicadamente com um garfo para fazer a decoração.",
+                             "Leve ao forno preaquecido a 200 °C por aproximadamente 15 minutos.",
+                             "Retire do forno, espere esfriar e sirva."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Acrescente o amido de milho gradualmente para facilitar o preparo da massa.",
+                     "Evite deixar os biscoitos dourarem demais; eles devem ficar clarinhos.",
+                     "Faça bolinhas de tamanho semelhante para assarem por igual.",
+                     "Espere esfriar antes de retirar da assadeira, pois os sequilhos ficam delicados quando estão quentes."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT40M"
+    },
+    {
+        "id":  "maionese-de-natal",
+        "title":  "Maionese de Natal",
+        "category":  "Almoço e Janta",
+        "time":  "60 min",
+        "yield":  "8 porções",
+        "difficulty":  "Fácil",
+        "description":  "Maionese natalina preparada com batata, cenoura, vagem, presunto, maçã-verde e uvas-passas, formando uma salada cremosa e colorida.",
+        "keywords":  [
+                         "Maionese de Natal",
+                         "Almoço e Janta"
+                     ],
+        "tags":  [
+                     "Almoço e Janta"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/maionese-de-natal.webp",
+        "ingredients":  [
+                            "2 batatas pequenas cozidas e cortadas em cubinhos (250 g)",
+                            "2 xícaras (chá) de cenoura cozida em cubinhos (240 g)",
+                            "1 xícara (chá) de vagem cozida e picada (100 g)",
+                            "1 xícara (chá) de presunto cortado em cubos médios (130 g)",
+                            "4 colheres (sopa) de uvas-passas escuras sem sementes",
+                            "1 maçã-verde picada (200 g)",
+                            "1 vidro de maionese (250 g)",
+                            "1 sachê de tempero para aves e legumes"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Panela",
+                         "Vasilha",
+                         "Faca",
+                         "Tábua de corte",
+                         "Colher",
+                         "Refratário"
+                     ],
+        "instructions":  [
+                             "Cozinhe as batatas, as cenouras e a vagem até ficarem macias, mas sem desmanchar. Escorra e deixe esfriar.",
+                             "Corte as batatas e as cenouras em cubinhos e pique a vagem.",
+                             "Em uma vasilha grande, coloque os legumes cozidos, o presunto, as uvas-passas e a maçã-verde.",
+                             "Acrescente a maionese e o tempero para aves e legumes.",
+                             "Misture delicadamente até envolver todos os ingredientes.",
+                             "Transfira para um Refratário, cubra e leve à geladeira por aproximadamente 40 minutos antes de servir."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Se preferir, substitua a maçã-verde por outra variedade de sua preferência.",
+                     "Deixe os legumes esfriarem completamente antes de adicionar a maionese.",
+                     "Corte os ingredientes em tamanhos semelhantes para deixar a apresentação mais bonita.",
+                     "Mantenha a maionese refrigerada até o momento de servir."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT60M"
+    },
+    {
+        "id":  "bolo-de-iogurte-na-air-fryer",
+        "title":  "Bolo de Iogurte na Air Fryer",
+        "category":  "Bolos",
+        "time":  "45 min",
+        "yield":  "8 porções",
+        "difficulty":  "Fácil",
+        "description":  "Bolo fofinho preparado com iogurte natural, farinha de trigo, ovos e baunilha, assado na air fryer e finalizado com coco ralado.",
+        "keywords":  [
+                         "Bolo de Iogurte na Air Fryer",
+                         "Bolos"
+                     ],
+        "tags":  [
+                     "Bolos"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/bolo-de-iogurte-na-air-fryer.webp",
+        "ingredients":  [
+                            "120 g de farinha de trigo",
+                            "180 g de açúcar branco",
+                            "1 colher de chá de fermento em pó",
+                            "3 ovos",
+                            "55 g de manteiga derretida",
+                            "125 g de iogurte natural",
+                            "1 colher de chá de extrato de baunilha",
+                            "Coco ralado a gosto"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Air fryer",
+                         "Tijelas",
+                         "Colher",
+                         "Forma"
+                     ],
+        "instructions":  [
+                             "Em uma vasilha, misture a farinha de trigo, o açúcar e o fermento. Reserve.",
+                             "Em outra vasilha, bata os ovos e acrescente a manteiga derretida, o iogurte natural e o extrato de baunilha. Misture bem.",
+                             "Despeje os ingredientes líquidos sobre os secos e mexa até formar uma massa homogênea.",
+                             "Unte uma forma redonda que caiba na air fryer e despeje a massa.",
+                             "Leve à air fryer preaquecida a 180 °C por aproximadamente 20 minutos, ou até que um palito inserido no centro saia limpo. Se o bolo começar a dourar demais, cubra com papel vegetal.",
+                             "Retire a forma da air fryer e espere o bolo esfriar antes de desenformar.",
+                             "Finalize polvilhando coco ralado e sirva."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Utilize os ingredientes em temperatura ambiente para deixar a massa mais uniforme.",
+                     "Não abra a air fryer nos primeiros minutos para evitar que o bolo murche.",
+                     "Verifique o cozimento com um palito, pois o tempo pode variar conforme o modelo da air fryer.",
+                     "Espere o bolo esfriar antes de desenformar para evitar que quebre.",
+                     "Acrescente o coco ralado somente depois de desenformar, para preservar sua textura."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT45M"
+    },
+    {
+        "id":  "pave-de-limao",
+        "title":  "Pavê de limão",
+        "category":  "Sobremesas",
+        "time":  "15 min",
+        "yield":  "10 porções",
+        "difficulty":  "Fácil",
+        "description":  "Pavê cremoso preparado com leite condensado, creme de leite e suco de 4 limões espremidos, intercalado com camadas de biscoito maisena umedecido no leite.",
+        "keywords":  [
+                         "Pavê de limão",
+                         "Sobremesas"
+                     ],
+        "tags":  [
+                     "Sobremesas"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/pave-de-limao.webp",
+        "ingredients":  [
+                            "1 lata de leite condensado",
+                            "1 e 1/2 lata de creme de leite",
+                            "1/2 xícara de suco de limão",
+                            "1 pacote de biscoito maisena",
+                            "1 copo de leite"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Colher",
+                         "Refratário"
+                     ],
+        "instructions":  [
+                             "Coloque no liquidificador o leite condensado, o creme de leite e o suco de limão. Bata até formar um creme homogêneo e consistente.",
+                             "Umedeça rapidamente os biscoitos no leite, sem deixá-los encharcados.",
+                             "Forre o fundo de uma travessa de vidro com uma camada de biscoitos.",
+                             "Espalhe uma parte do creme sobre os biscoitos.",
+                             "Faça novas camadas, alternando biscoitos umedecidos e creme, até utilizar todos os ingredientes.",
+                             "Leve à geladeira por aproximadamente 5 horas, ou até o pavê ficar bem firme."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Umedeça os biscoitos rapidamente para que não desmanchem durante a montagem.",
+                     "Utilize limões frescos para obter um sabor mais natural.",
+                     "Se desejar, finalize com raspas de limão por cima.",
+                     "Deixe gelar pelo tempo indicado para conseguir cortar e servir com mais facilidade."
+                 ],
+        "quick":  true,
+        "totalTime":  "PT15M"
+    },
+    {
+        "id":  "pao-de-leite",
+        "title":  "Pão de leite",
+        "category":  "Lanche",
+        "time":  "1 h 30 min",
+        "yield":  "10 porções",
+        "difficulty":  "Média",
+        "description":  "Pão caseiro macio e fofinho, preparado com leite morno, ovos, margarina e farinha de trigo, perfeito para o café da manhã ou da tarde.",
+        "keywords":  [
+                         "Pão de leite",
+                         "Lanche"
+                     ],
+        "tags":  [
+                     "Lanche"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/pao-de-leite.webp",
+        "ingredients":  [
+                            "2 ovos",
+                            "250 ml de leite morno",
+                            "3 colheres de sopa de óleo",
+                            "1 colher de sopa de margarina",
+                            "4 colheres de sopa de açúcar",
+                            "1/2 colher de sopa de sal",
+                            "500 g de farinha de trigo (aproximadamente)",
+                            "15 g de fermento biológico fresco ou 5 g de fermento biológico seco",
+                            "Gemas para pincelar"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Vasilha",
+                         "Forma",
+                         "Plástico filme",
+                         "Pincel de silicone"
+                     ],
+        "instructions":  [
+                             "No liquidificador, bata os ovos, o leite morno, o óleo, a margarina, o açúcar e o sal por aproximadamente 3 minutos.",
+                             "Acrescente o fermento biológico e utilize a função pulsar em dois intervalos de 30 segundos, para misturá-lo bem.",
+                             "Transfira a mistura para uma vasilha e adicione a farinha de trigo aos poucos, mexendo até formar uma massa que desgrude das mãos.",
+                             "Continue trabalhando a massa até que fique macia e úmida, sem grudar nas mãos.",
+                             "Sove bem até atingir o ponto de véu: ao esticar um pedaço da massa, ela deve ficar fina e elástica, sem rasgar facilmente.",
+                             "Coloque a massa novamente na vasilha e espalhe uma fina camada de óleo sobre sua superfície para evitar que resseque.",
+                             "Cubra com plástico e deixe descansar até dobrar de volume.",
+                             "Retire a massa da vasilha e sove levemente para eliminar o excesso de ar.",
+                             "Divida e modele os pãezinhos. Coloque-os em uma forma untada e enfarinhada.",
+                             "Pincele um pouco de óleo sobre os pães e deixe crescer novamente até dobrarem de tamanho.",
+                             "Pincele as gemas sobre os pães e leve ao forno preaquecido a 180 °C por aproximadamente 35 minutos, ou até dourarem.",
+                             "Retire do forno, espere amornar e sirva."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Utilize o leite morno, em torno de 40 °C. Se estiver muito quente, poderá prejudicar a ação do fermento.",
+                     "Acrescente a farinha aos poucos para evitar que a massa fique pesada.",
+                     "Sove bem para desenvolver o glúten e conseguir pães mais macios e elásticos.",
+                     "Respeite o tempo de crescimento da massa, aguardando até dobrar de volume.",
+                     "Para conservar a maciez, guarde os pães depois de frios em um recipiente bem fechado."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT90M"
+    },
+    {
+        "id":  "brigadeiro",
+        "title":  "Brigadeiro",
+        "category":  "Doces",
+        "time":  "20 min",
+        "yield":  "4 porções",
+        "difficulty":  "Fácil",
+        "description":  "Brigadeiro cremoso feito na panela com leite condensado, creme de leite, chocolate em pó e margarina, ideal para servir diretamente no prato e comer de colher.",
+        "keywords":  [
+                         "Brigadeiro",
+                         "Doces"
+                     ],
+        "tags":  [
+                     "Doces"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/brigadeiro.webp",
+        "ingredients":  [
+                            "1 lata de leite condensado",
+                            "1 caixinha de creme de leite",
+                            "4 colheres de sopa de chocolate em pó",
+                            "1 colher de sopa de margarina",
+                            "Chocolate granulado para decorar (opcional)"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Panela",
+                         "Colher de pau",
+                         "Prato"
+                     ],
+        "instructions":  [
+                             "Coloque o leite condensado, o chocolate em pó e a margarina em uma panela.",
+                             "Misture bem antes de levar ao fogo, para dissolver o chocolate.",
+                             "Cozinhe em fogo baixo, mexendo sempre para não grudar ou queimar.",
+                             "Quando a mistura começar a engrossar, acrescente o creme de leite e mexa até incorporar completamente.",
+                             "Continue cozinhando em fogo baixo até atingir uma consistência cremosa e encorpada, mas ainda fácil de comer com colher. Não deixe chegar ao ponto de enrolar.",
+                             "Desligue o fogo e despeje o brigadeiro diretamente em um prato ou travessa.",
+                             "Se desejar, espalhe chocolate granulado por cima. Espere amornar ou leve à geladeira antes de servir."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Mexa sem parar para evitar que o brigadeiro grude no fundo da panela.",
+                     "Não cozinhe demais: o ponto ideal é cremoso, sem ficar firme como brigadeiro de enrolar.",
+                     "Para um brigadeiro mais molinho, desligue o fogo assim que atingir a consistência desejada.",
+                     "Espere esfriar um pouco antes de servir para aproveitar melhor a cremosidade."
+                 ],
+        "quick":  true,
+        "totalTime":  "PT20M"
+    },
+    {
+        "id":  "pure-de-batata-simples-e-facil",
+        "title":  "Purê de Batata simples e fácil",
+        "category":  "Almoço e Janta",
+        "time":  "1 h",
+        "yield":  "5 porções",
+        "difficulty":  "Fácil",
+        "description":  "Purê de batata cremoso preparado com batatas cozidas, leite, margarina e alho, perfeito para acompanhar carnes e diversas refeições.",
+        "keywords":  [
+                         "Purê de Batata simples e fácil",
+                         "Almoço e Janta"
+                     ],
+        "tags":  [
+                     "Almoço e Janta"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/pure-de-batata-simples-e-facil.webp",
+        "ingredients":  [
+                            "1 kg de batatas",
+                            "1/2 xícara de leite",
+                            "2 colheres de sopa de margarina",
+                            "Sal a gosto",
+                            "1 dente de alho espremido"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Panela",
+                         "Vasilha",
+                         "Descascador de legumes",
+                         "Colher",
+                         "Espremedor de batatas"
+                     ],
+        "instructions":  [
+                             "Lave as batatas e cozinhe em uma panela com água até ficarem bem macias.",
+                             "Descasque as batatas ainda quentes, com cuidado para não se queimar.",
+                             "Passe as batatas pelo espremedor e coloque o purê em uma vasilha.",
+                             "Acrescente a margarina, o sal e o alho espremido. Misture até a margarina derreter completamente.",
+                             "Adicione o leite aos poucos, mexendo continuamente até atingir uma consistência cremosa e uniforme.",
+                             "Prove e, se necessário, ajuste o sal. Sirva ainda quente."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Escolha batatas próprias para purê, de preferência mais farinhentas.",
+                     "Esprema as batatas enquanto ainda estiverem quentes para facilitar o preparo.",
+                     "Acrescente o leite aos poucos para controlar a consistência.",
+                     "Para um purê mais cremoso, utilize leite morno.",
+                     "Mexa bem para evitar que fiquem pedaços de batata na mistura."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT60M"
+    },
+    {
+        "id":  "torta-de-frango-de-liquidificador",
+        "title":  "Torta de frango de liquidificador",
+        "category":  "Lanche",
+        "time":  "40 min",
+        "yield":  "15 porções",
+        "difficulty":  "Média",
+        "description":  "Torta de frango com massa fofinha de liquidificador e recheio suculento de frango desfiado, tomate, cebola e ervilha, finalizada com queijo ralado.",
+        "keywords":  [
+                         "Torta de frango de liquidificador",
+                         "Lanche"
+                     ],
+        "tags":  [
+                     "Lanche"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/torta-de-frango-de-liquidificador.webp",
+        "ingredients":  [
+                            "500 g de peito de frango sem pele",
+                            "1/2 litro de caldo de galinha",
+                            "4 colheres de sopa de óleo",
+                            "1 dente de alho amassado",
+                            "1 cebola picada",
+                            "3 tomates sem pele e sem sementes",
+                            "1 xícara de chá de ervilhas",
+                            "Sal a gosto",
+                            "Pimenta-do-reino a gosto",
+                            "250 ml de leite",
+                            "3/4 de xícara de chá de óleo",
+                            "2 ovos",
+                            "1 e 1/2 xícara de chá de farinha de trigo",
+                            "Sal a gosto",
+                            "1 colher de sopa de fermento químico em pó",
+                            "Queijo ralado a gosto"
+                        ],
+        "ingredientGroups":  [
+                                 {
+                                     "name":  "Recheio",
+                                     "ingredients":  [
+                                                         "500 g de peito de frango sem pele",
+                                                         "1/2 litro de caldo de galinha",
+                                                         "4 colheres de sopa de óleo",
+                                                         "1 dente de alho amassado",
+                                                         "1 cebola picada",
+                                                         "3 tomates sem pele e sem sementes",
+                                                         "1 xícara de chá de ervilhas",
+                                                         "Sal a gosto",
+                                                         "Pimenta-do-reino a gosto"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Massa",
+                                     "ingredients":  [
+                                                         "250 ml de leite",
+                                                         "3/4 de xícara de chá de óleo",
+                                                         "2 ovos",
+                                                         "1 e 1/2 xícara de chá de farinha de trigo",
+                                                         "Sal a gosto",
+                                                         "1 colher de sopa de fermento químico em pó",
+                                                         "Queijo ralado a gosto"
+                                                     ]
+                                 }
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Panela",
+                         "Vasilha",
+                         "Espátula",
+                         "Forma",
+                         "Espátula de silicone"
+                     ],
+        "instructions":  [
+                             "Coloque o peito de frango em uma panela com o caldo de galinha e cozinhe até ficar macio.",
+                             "Retire o frango e reserve 1 xícara de chá do caldo do cozimento.",
+                             "Em outra panela, aqueça o óleo e refogue o alho, a cebola e os tomates.",
+                             "Acrescente as ervilhas por último e misture.",
+                             "Desfie o frango e junte ao refogado.",
+                             "Adicione a xícara de caldo reservada e cozinhe até o líquido secar. Reserve o recheio.",
+                             "No liquidificador, bata o leite, o óleo e os ovos em velocidade baixa.",
+                             "Acrescente aos poucos a farinha de trigo, o sal e o fermento, batendo até formar uma massa homogênea.",
+                             "Despeje metade da massa em uma forma untada.",
+                             "Espalhe o recheio de frango por cima e cubra com o restante da massa.",
+                             "Finalize com queijo ralado a gosto.",
+                             "Leve ao forno preaquecido a 180 °C e asse até a torta ficar dourada.",
+                             "Retire do forno, espere amornar e sirva."
+                         ],
+        "preparationGroups":  [
+                                  {
+                                      "name":  "Recheio",
+                                      "instructions":  [
+                                                           "Coloque o peito de frango em uma panela com o caldo de galinha e cozinhe até ficar macio.",
+                                                           "Retire o frango e reserve 1 xícara de chá do caldo do cozimento.",
+                                                           "Em outra panela, aqueça o óleo e refogue o alho, a cebola e os tomates.",
+                                                           "Acrescente as ervilhas por último e misture.",
+                                                           "Desfie o frango e junte ao refogado.",
+                                                           "Adicione a xícara de caldo reservada e cozinhe até o líquido secar. Reserve o recheio."
+                                                       ]
+                                  },
+                                  {
+                                      "name":  "Massa e Montagem",
+                                      "instructions":  [
+                                                           "No liquidificador, bata o leite, o óleo e os ovos em velocidade baixa.",
+                                                           "Acrescente aos poucos a farinha de trigo, o sal e o fermento, batendo até formar uma massa homogênea.",
+                                                           "Despeje metade da massa em uma forma untada.",
+                                                           "Espalhe o recheio de frango por cima e cubra com o restante da massa.",
+                                                           "Finalize com queijo ralado a gosto.",
+                                                           "Leve ao forno preaquecido a 180 °C e asse até a torta ficar dourada.",
+                                                           "Retire do forno, espere amornar e sirva."
+                                                       ]
+                                  }
+                              ],
+        "tips":  [
+                     "Deixe o recheio esfriar um pouco antes de montar a torta.",
+                     "Desfie bem o frango para distribuir melhor o recheio.",
+                     "Evite deixar o recheio muito úmido para não prejudicar a textura da massa.",
+                     "Acrescente queijo ralado por cima para formar uma cobertura gratinada.",
+                     "Faça o teste do palito na parte da massa para verificar se está assada."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT40M"
+    },
+    {
+        "id":  "beijinho",
+        "title":  "Beijinho",
+        "category":  "Doces",
+        "time":  "15 min",
+        "yield":  "15 porções",
+        "difficulty":  "Fácil",
+        "description":  "Beijinho cremoso preparado com leite condensado, coco ralado, manteiga e creme de leite, perfeito para servir em tacinhas e comer de colher.",
+        "keywords":  [
+                         "Beijinho",
+                         "Doces"
+                     ],
+        "tags":  [
+                     "Doces"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/beijinho.webp",
+        "ingredients":  [
+                            "1 lata de leite condensado",
+                            "1 pacote de coco ralado",
+                            "1/2 colher de sopa de manteiga",
+                            "1/2 caixinha de creme de leite"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Panela",
+                         "Colher de pau",
+                         "Prato"
+                     ],
+        "instructions":  [
+                             "Coloque o leite condensado, o coco ralado e a manteiga em uma panela.",
+                             "Misture bem e leve ao fogo baixo, mexendo constantemente para não grudar no fundo.",
+                             "Quando a mistura começar a engrossar e desgrudar do fundo da panela, acrescente o creme de leite.",
+                             "Mexa até incorporar completamente e atingir uma consistência cremosa.",
+                             "Desligue o fogo e distribua o beijinho em tacinhas ou em um prato.",
+                             "Deixe amornar e sirva de colher."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Utilize fogo baixo para evitar que o beijinho queime.",
+                     "Mexa constantemente para manter a textura uniforme.",
+                     "Não cozinhe demais, pois o doce ficará mais firme depois de esfriar.",
+                     "Se desejar, finalize com um pouco de coco ralado por cima."
+                 ],
+        "quick":  true,
+        "totalTime":  "PT15M"
+    },
+    {
+        "id":  "manjar-de-coco",
+        "title":  "Manjar de coco",
+        "category":  "Sobremesas",
+        "time":  "1 h 55 min",
+        "yield":  "20 porções",
+        "difficulty":  "Fácil",
+        "description":  "Manjar cremoso preparado com leite, leite condensado, leite de coco e amido de milho, acompanhado de uma deliciosa calda caramelizada com ameixas pretas.",
+        "keywords":  [
+                         "Manjar de coco",
+                         "Sobremesas"
+                     ],
+        "tags":  [
+                     "Sobremesas"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/manjar-de-coco.webp",
+        "ingredients":  [
+                            "1 litro de leite integral",
+                            "1 caixinha de leite condensado (395 g)",
+                            "1 garrafinha de leite de coco",
+                            "1 caixinha de creme de leite (250 g)",
+                            "1 xícara de chá de amido de milho (110 g)",
+                            "2 colheres de sopa de coco ralado (opcional)",
+                            "1 xícara de chá de açúcar (180 g)",
+                            "2 xícaras de chá de água (480 ml)",
+                            "30 ameixas pretas (170 g)"
+                        ],
+        "ingredientGroups":  [
+                                 {
+                                     "name":  "Manjar",
+                                     "ingredients":  [
+                                                         "1 litro de leite integral",
+                                                         "1 caixinha de leite condensado (395 g)",
+                                                         "1 garrafinha de leite de coco",
+                                                         "1 caixinha de creme de leite (250 g)",
+                                                         "1 xícara de chá de amido de milho (110 g)",
+                                                         "2 colheres de sopa de coco ralado (opcional)"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Calda de ameixa",
+                                     "ingredients":  [
+                                                         "1 xícara de chá de açúcar (180 g)",
+                                                         "2 xícaras de chá de água (480 ml)",
+                                                         "30 ameixas pretas (170 g)"
+                                                     ]
+                                 }
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Panela",
+                         "Forma",
+                         "Espátula de silicone",
+                         "Fouet",
+                         "Espátula"
+                     ],
+        "instructions":  [
+                             "Coloque no liquidificador o leite, o leite condensado, o leite de coco, o creme de leite e o amido de milho.",
+                             "Bata até obter uma mistura homogênea.",
+                             "Transfira para uma panela e leve ao fogo médio, mexendo constantemente por aproximadamente 20 minutos, ou até engrossar e formar um creme consistente.",
+                             "Se desejar, acrescente o coco ralado e misture bem.",
+                             "Molhe uma forma de pudim com água e despeje o creme.",
+                             "Deixe esfriar em temperatura ambiente por aproximadamente 30 minutos.",
+                             "Leve à geladeira por 1 hora ou até o manjar ficar bem firme.",
+                             "Coloque o açúcar em uma panela e leve ao fogo até derreter e formar um caramelo.",
+                             "Acrescente cuidadosamente a água e as ameixas pretas.",
+                             "Deixe ferver por aproximadamente 20 minutos, até formar uma calda levemente encorpada.",
+                             "Desligue o fogo e espere a calda esfriar completamente.",
+                             "Desenforme o manjar já frio e cubra com a calda de ameixa."
+                         ],
+        "preparationGroups":  [
+                                  {
+                                      "name":  "Manjar",
+                                      "instructions":  [
+                                                           "Coloque no liquidificador o leite, o leite condensado, o leite de coco, o creme de leite e o amido de milho.",
+                                                           "Bata até obter uma mistura homogênea.",
+                                                           "Transfira para uma panela e leve ao fogo médio, mexendo constantemente por aproximadamente 20 minutos, ou até engrossar e formar um creme consistente.",
+                                                           "Se desejar, acrescente o coco ralado e misture bem.",
+                                                           "Molhe uma forma de pudim com água e despeje o creme.",
+                                                           "Deixe esfriar em temperatura ambiente por aproximadamente 30 minutos.",
+                                                           "Leve à geladeira por 1 hora ou até o manjar ficar bem firme."
+                                                       ]
+                                  },
+                                  {
+                                      "name":  "Calda de ameixa",
+                                      "instructions":  [
+                                                           "Coloque o açúcar em uma panela e leve ao fogo até derreter e formar um caramelo.",
+                                                           "Acrescente cuidadosamente a água e as ameixas pretas.",
+                                                           "Deixe ferver por aproximadamente 20 minutos, até formar uma calda levemente encorpada.",
+                                                           "Desligue o fogo e espere a calda esfriar completamente.",
+                                                           "Desenforme o manjar já frio e cubra com a calda de ameixa."
+                                                       ]
+                                  }
+                              ],
+        "tips":  [
+                     "Dissolva bem o amido de milho no liquidificador para evitar gruminhos.",
+                     "Mexa o creme sem parar durante o cozimento para não grudar no fundo da panela.",
+                     "Molhe a forma antes de colocar o manjar para facilitar na hora de desenformar.",
+                     "Espere a calda esfriar antes de colocar sobre o manjar.",
+                     "Prepare a sobremesa com antecedência para garantir que fique bem firme e geladinha na hora de servir."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT115M"
+    },
+    {
+        "id":  "bolo-de-churros",
+        "title":  "Bolo de churros",
+        "category":  "Bolos",
+        "time":  "1 h",
+        "yield":  "8 porções",
+        "difficulty":  "Fácil",
+        "description":  "Bolo fofinho de canela preparado no liquidificador e finalizado com uma cobertura cremosa de doce de leite, lembrando o sabor clássico dos churros.",
+        "keywords":  [
+                         "Bolo de churros",
+                         "Bolos"
+                     ],
+        "tags":  [
+                     "Bolos"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/bolo-de-churros.webp",
+        "ingredients":  [
+                            "3 ovos",
+                            "1 xícara de chá de leite (240 ml)",
+                            "1/2 xícara de chá de óleo (120 ml)",
+                            "1 e 1/2 xícara de chá de açúcar (270 g)",
+                            "2 xícaras de chá de farinha de trigo (240 g)",
+                            "1 colher de sopa rasa de canela em pó",
+                            "1 colher de sopa de fermento químico em pó",
+                            "1 e 1/4 de xícara de doce de leite (400 g)",
+                            "1/2 caixinha de creme de leite (100 g)"
+                        ],
+        "ingredientGroups":  [
+                                 {
+                                     "name":  "Massa",
+                                     "ingredients":  [
+                                                         "3 ovos",
+                                                         "1 xícara de chá de leite (240 ml)",
+                                                         "1/2 xícara de chá de óleo (120 ml)",
+                                                         "1 e 1/2 xícara de chá de açúcar (270 g)",
+                                                         "2 xícaras de chá de farinha de trigo (240 g)",
+                                                         "1 colher de sopa rasa de canela em pó",
+                                                         "1 colher de sopa de fermento químico em pó"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Cobertura",
+                                     "ingredients":  [
+                                                         "1 e 1/4 de xícara de doce de leite (400 g)",
+                                                         "1/2 caixinha de creme de leite (100 g)"
+                                                     ]
+                                 }
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Vasilha",
+                         "Forma de bolo",
+                         "Colher",
+                         "Saco de confeitar"
+                     ],
+        "instructions":  [
+                             "Separe todos os ingredientes e preaqueça o forno a 180 °C.",
+                             "No liquidificador, coloque os ovos, o leite, o óleo e o açúcar. Bata até obter uma mistura homogênea.",
+                             "Em uma vasilha, misture a farinha de trigo com a canela em pó.",
+                             "Acrescente aos poucos a mistura do liquidificador, mexendo até incorporar os ingredientes.",
+                             "Adicione o fermento e misture delicadamente.",
+                             "Despeje a massa em uma forma redonda de 20 cm com furo central, untada e enfarinhada.",
+                             "Leve ao forno preaquecido a 180 °C por aproximadamente 45 minutos, ou até que um palito espetado no bolo saia limpo.",
+                             "Enquanto o bolo assa, misture o doce de leite com o creme de leite até formar um creme liso e mais fluido.",
+                             "Retire o bolo do forno e espere amornar antes de desenformar.",
+                             "Com um palito, faça vários furinhos na superfície do bolo.",
+                             "Coloque parte da cobertura em um saco de confeitar ou utilize uma colher para preencher os furinhos com o creme.",
+                             "Espalhe o restante da cobertura por cima do bolo e sirva."
+                         ],
+        "preparationGroups":  [
+                                  {
+                                      "name":  "Massa",
+                                      "instructions":  [
+                                                           "Separe todos os ingredientes e preaqueça o forno a 180 °C.",
+                                                           "No liquidificador, coloque os ovos, o leite, o óleo e o açúcar. Bata até obter uma mistura homogênea.",
+                                                           "Em uma vasilha, misture a farinha de trigo com a canela em pó.",
+                                                           "Acrescente aos poucos a mistura do liquidificador, mexendo até incorporar os ingredientes.",
+                                                           "Adicione o fermento e misture delicadamente.",
+                                                           "Despeje a massa em uma forma redonda de 20 cm com furo central, untada e enfarinhada.",
+                                                           "Leve ao forno preaquecido a 180 °C por aproximadamente 45 minutos, ou até que um palito espetado no bolo saia limpo."
+                                                       ]
+                                  },
+                                  {
+                                      "name":  "Cobertura e Finalização",
+                                      "instructions":  [
+                                                           "Enquanto o bolo assa, misture o doce de leite com o creme de leite até formar um creme liso e mais fluido.",
+                                                           "Retire o bolo do forno e espere amornar antes de desenformar.",
+                                                           "Com um palito, faça vários furinhos na superfície do bolo.",
+                                                           "Coloque parte da cobertura em um saco de confeitar ou utilize uma colher para preencher os furinhos com o creme.",
+                                                           "Espalhe o restante da cobertura por cima do bolo e sirva."
+                                                       ]
+                                  }
+                              ],
+        "tips":  [
+                     "Não bata demais a massa depois de acrescentar a farinha para manter o bolo fofinho.",
+                     "Misture o fermento delicadamente para preservar a leveza da massa.",
+                     "Espere o bolo amornar antes de desenformar para evitar que quebre.",
+                     "Faça bastante furinhos para que a cobertura penetre no bolo.",
+                     "Polvilhe um pouco de canela em pó por cima para deixar a apresentação ainda mais bonita."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT60M"
+    },
+    {
+        "id":  "bolo-de-leite",
+        "title":  "Bolo de leite",
+        "category":  "Bolos",
+        "time":  "75 min",
+        "yield":  "8 porções",
+        "difficulty":  "Fácil",
+        "description":  "Bolo de leite preparado com leite condensado, leite de coco, ovos e manteiga, com textura macia, cremosa e molhadinha.",
+        "keywords":  [
+                         "Bolo de leite",
+                         "Bolos"
+                     ],
+        "tags":  [
+                     "Bolos"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/bolo-de-leite.webp",
+        "ingredients":  [
+                            "1 caixinha de leite condensado",
+                            "1 caixinha de leite (use a caixinha de leite condensado como medida)",
+                            "1 caixinha de leite de coco (use a caixinha de leite condensado como medida)",
+                            "1 caixinha de farinha de trigo (use a caixinha de leite condensado como medida)",
+                            "1/2 caixinha de açúcar (use a caixinha de leite condensado como medida)",
+                            "3 ovos",
+                            "1/2 xícara de chá de manteiga"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Assadeira",
+                         "Vasilha",
+                         "Colher"
+                     ],
+        "instructions":  [
+                             "Separe todos os ingredientes. Utilize a caixinha de leite condensado como medida para os demais ingredientes.",
+                             "Coloque o leite condensado no liquidificador e acrescente o leite, o leite de coco, a farinha de trigo, o açúcar, os ovos e a manteiga.",
+                             "Bata até obter uma mistura homogênea. A massa ficará mais líquida do que a de um bolo tradicional, o que é normal nessa receita.",
+                             "Despeje a massa em uma assadeira untada com manteiga e enfarinhada.",
+                             "Leve ao forno preaquecido a 180 °C por aproximadamente 45 a 50 minutos. Faça o teste do palito: ele deve sair levemente úmido.",
+                             "Retire do forno e espere esfriar completamente antes de desenformar e cortar. Durante o resfriamento, o bolo ficará mais firme e ganhará sua textura característica.",
+                             "Sirva em temperatura ambiente."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Não acrescente fermento: essa receita não precisa dele.",
+                     "Não se preocupe se a massa ficar bem líquida antes de assar.",
+                     "Evite desenformar o bolo ainda quente, pois ele precisa esfriar para firmar.",
+                     "O tempo de forno pode variar conforme a potência do equipamento."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT75M"
+    },
+    {
+        "id":  "broa-de-fuba",
+        "title":  "Broa de fubá",
+        "category":  "Café Da Manhã",
+        "time":  "1 h 30 min",
+        "yield":  "24 porções",
+        "difficulty":  "Fácil",
+        "description":  "Broa de fubá preparada com farinha de trigo, leite, ovos e açúcar, com massa macia, úmida e textura rústica.",
+        "keywords":  [
+                         "Broa de fubá",
+                         "Café Da Manhã"
+                     ],
+        "tags":  [
+                     "Café Da Manhã"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/broa-de-fuba.webp",
+        "ingredients":  [
+                            "3 ovos",
+                            "1 copo de açúcar",
+                            "1 copo de fubá",
+                            "1 e 1/2 copo de farinha de trigo",
+                            "1/2 copo de óleo",
+                            "2 colheres de margarina",
+                            "1 pitada de sal",
+                            "2 copos de leite",
+                            "1 colher rasa de fermento químico em pó"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Copo medidor",
+                         "Vasilha",
+                         "Colher",
+                         "Forma"
+                     ],
+        "instructions":  [
+                             "Coloque no liquidificador os ovos, o açúcar, o fubá, o óleo, a margarina, o sal e o leite.",
+                             "Bata até obter uma mistura homogênea.",
+                             "Transfira a massa para uma vasilha e acrescente a farinha de trigo e o fermento.",
+                             "Misture delicadamente com uma colher até incorporar todos os ingredientes.",
+                             "Unte uma forma com óleo e farinha de trigo.",
+                             "Despeje a massa na forma e leve ao forno preaquecido em temperatura média por aproximadamente 30 minutos, ou até assar.",
+                             "Retire do forno e espere amornar antes de servir."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Use o copo medidor para manter as proporções da receita.",
+                     "Não bata a farinha e o fermento no liquidificador; misture-os à mão para incorporar melhor.",
+                     "Faça o teste do palito para verificar se a broa está assada.",
+                     "Espere amornar antes de cortar para evitar que a massa se despedace."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT90M"
+    },
+    {
+        "id":  "caldo-de-mandioca",
+        "title":  "Caldo de mandioca",
+        "category":  "Almoço e Janta",
+        "time":  "1 h",
+        "yield":  "10 porções",
+        "difficulty":  "Fácil",
+        "description":  "Caldinho cremoso de mandioca amarela com calabresa, bacon, tomate e temperos, ideal para uma refeição saborosa e reconfortante.",
+        "keywords":  [
+                         "Caldo de mandioca",
+                         "Almoço e Janta"
+                     ],
+        "tags":  [
+                     "Almoço e Janta"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/caldo-de-mandioca.webp",
+        "ingredients":  [
+                            "2 kg de mandioca amarela",
+                            "2 linguiças calabresas grandes picadas em cubinhos",
+                            "2 pedaços grandes de bacon picados em cubinhos",
+                            "3 dentes de alho grandes triturados ou picados",
+                            "1 cebola grande triturada ou picada",
+                            "3 tomates sem sementes picados",
+                            "Cebolinha a gosto",
+                            "2 tabletes de caldo de costela",
+                            "Sal a gosto"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Panela",
+                         "Liquidificador",
+                         "Colher",
+                         "Concha"
+                     ],
+        "instructions":  [
+                             "Descasque a mandioca, corte em pedaços e cozinhe em uma panela com água até ficar bem macia. Acrescente 2 tabletes de caldo de costela durante o cozimento.",
+                             "Em outra panela, frite a calabresa e o bacon com um pouco de óleo até começarem a dourar.",
+                             "Adicione a cebola e refogue até ficar macia.",
+                             "Acrescente o alho e o tablete restante de caldo de costela, misturando bem.",
+                             "Bata a mandioca no liquidificador com parte da água do cozimento até formar um creme homogêneo.",
+                             "Despeje o creme de mandioca na panela com a calabresa e o bacon. Cozinhe em fogo baixo, mexendo sempre para não grudar no fundo.",
+                             "Adicione os tomates e a cebolinha a gosto.",
+                             "Prove e ajuste o sal, acrescentando aos poucos, se necessário.",
+                             "Cozinhe até o caldo ficar bem quente e encorpado. Sirva em seguida."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Cozinhe bem a mandioca para facilitar na hora de bater.",
+                     "Acrescente a água do cozimento aos poucos para controlar a consistência do caldo.",
+                     "Mexa o caldo durante o aquecimento para evitar que grude no fundo da panela.",
+                     "Experimente antes de adicionar sal, pois o bacon e os caldos de costela já são salgados."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT60M"
+    },
+    {
+        "id":  "cheesecake-de-morango",
+        "title":  "Cheesecake de morango",
+        "category":  "Sobremesas",
+        "time":  "1 h",
+        "yield":  "10 porções",
+        "difficulty":  "Fácil",
+        "description":  "Cheesecake de morango com base crocante de biscoito, recheio cremoso de cream cheese e cobertura de geleia de morango.",
+        "keywords":  [
+                         "Cheesecake de morango",
+                         "Sobremesas"
+                     ],
+        "tags":  [
+                     "Sobremesas"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/cheesecake-de-morango.webp",
+        "ingredients":  [
+                            "1 pacote de biscoito maisena",
+                            "100 g de manteiga ou margarina derretida",
+                            "450 g de cream cheese",
+                            "1 lata de leite condensado",
+                            "3 ovos",
+                            "250 g de geleia de morango",
+                            "Morangos a gosto para decorar (opcional)"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Liquidificador",
+                         "Vasilha",
+                         "Forma",
+                         "Colher"
+                     ],
+        "instructions":  [
+                             "Triture os biscoitos maisena no processador até formar uma farofa fina.",
+                             "Acrescente a manteiga ou margarina derretida e misture até obter uma massa úmida.",
+                             "Espalhe a mistura no fundo de uma forma untada com fundo removível, pressionando para formar uma base uniforme. Reserve.",
+                             "No liquidificador, bata o cream cheese, o leite condensado e os ovos até formar um creme homogêneo.",
+                             "Despeje o recheio sobre a base de biscoitos.",
+                             "Leve ao forno preaquecido a 180 °C por aproximadamente 30 minutos.",
+                             "Retire do forno e espere esfriar completamente.",
+                             "Espalhe a geleia de morango sobre a superfície do cheesecake.",
+                             "Se desejar, decore com morangos e leve à geladeira por pelo menos 3 horas.",
+                             "Desenforme cuidadosamente e sirva gelado."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Triture bem os biscoitos para que a base fique firme e uniforme.",
+                     "Utilize o cream cheese em temperatura ambiente para facilitar na hora de bater.",
+                     "Espere o cheesecake esfriar antes de colocar a geleia.",
+                     "Respeite o tempo de geladeira para que a sobremesa fique mais firme.",
+                     "Para desenformar com facilidade, passe uma faca fina nas laterais da forma antes de abrir o fundo removível."
+                 ],
+        "quick":  false,
+        "totalTime":  "PT60M"
+    },
+    {
+        "id":  "baiao-de-dois",
+        "title":  "Baião de dois",
+        "category":  "Almoço e Janta",
+        "time":  "30 min",
+        "yield":  "6 porções",
+        "difficulty":  "Média",
+        "description":  "Baião de dois preparado com feijão verde, arroz, paio e queijo coalho, formando um prato nordestino cremoso e cheio de sabor.",
+        "keywords":  [
+                         "Baião de dois",
+                         "Almoço e Janta"
+                     ],
+        "tags":  [
+                     "Almoço e Janta"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/baiao-de-dois.webp",
+        "ingredients":  [
+                            "1/2 kg de feijão verde",
+                            "1 paio cortado em rodelas",
+                            "2 tabletes de caldo de carne",
+                            "1 cebola ralada",
+                            "1 dente de alho amassado",
+                            "3 colheres (sopa) de óleo",
+                            "1/2 colher (sopa) de coentro picado",
+                            "2 xícaras e 1/2 (chá) de arroz lavado e escorrido",
+                            "150 g de queijo coalho cortado em fatias finas",
+                            "2,5 litros de água"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Panela de pressão",
+                         "Panela",
+                         "Colher de pau",
+                         "Copo medidor"
+                     ],
+        "instructions":  [
+                             "Deixe o feijão de molho de um dia para o outro.",
+                             "No dia seguinte, escorra o feijão e coloque-o na panela de pressão com os tabletes de caldo de carne e 2,5 litros de água.",
+                             "Tampe a panela e cozinhe em fogo baixo por aproximadamente 1 hora, ou até o feijão ficar macio. Siga as orientações de segurança da panela de pressão.",
+                             "Em outra panela, aqueça o óleo e doure o paio com a cebola e o alho.",
+                             "Acrescente o coentro e o arroz, misturando bem para refogar.",
+                             "Adicione o feijão cozido junto com o caldo do cozimento e misture.",
+                             "Tampe a panela e cozinhe até o arroz ficar macio, úmido e com consistência cremosa.",
+                             "Distribua as fatias de queijo coalho por cima do arroz, tampe novamente e deixe o vapor derretê-las.",
+                             "Sirva quente. Se desejar, acompanhe com carne de sol frita ou assada."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Deixe o feijão de molho para facilitar o cozimento.",
+                     "Aproveite o caldo do feijão, pois ele dá sabor e ajuda a deixar o arroz cremoso.",
+                     "Se o arroz secar antes de cozinhar completamente, acrescente um pouco de água quente.",
+                     "Coloque o queijo coalho somente no final para que derreta sem desmanchar.",
+                     "Sirva logo após o preparo para aproveitar a cremosidade do prato."
+                 ],
+        "quick":  true,
+        "totalTime":  "PT30M"
+    },
+    {
+        "id":  "bolo-de-coco",
+        "title":  "Bolo de coco",
+        "category":  "Bolos",
+        "time":  "30 min",
+        "yield":  "10 porções",
+        "difficulty":  "Fácil",
+        "description":  "Bolo de coco preparado com farinha de trigo, coco ralado, leite e claras em neve, resultando em uma massa leve, macia e fofinha.",
+        "keywords":  [
+                         "Bolo de coco",
+                         "Bolos"
+                     ],
+        "tags":  [
+                     "Bolos"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/bolo-de-coco.webp",
+        "ingredients":  [
+                            "2 e 1/2 xícaras de farinha de trigo",
+                            "2 xícaras de açúcar refinado",
+                            "1 pacote de coco ralado",
+                            "3 colheres de margarina",
+                            "200 ml de leite",
+                            "4 ovos",
+                            "1 colher (sopa) de fermento químico em pó",
+                            "1 pitada de sal"
+                        ],
+        "ingredientGroups":  [
+
+                             ],
+        "utensils":  [
+                         "Batedeira",
+                         "Vasilha",
+                         "Espátula",
+                         "Forma de bolo"
+                     ],
+        "instructions":  [
+                             "Separe as claras das gemas. Bata as claras em neve e reserve.",
+                             "Na batedeira, coloque o açúcar, as gemas e a margarina. Bata por aproximadamente 3 minutos, até formar um creme.",
+                             "Acrescente o leite, a farinha de trigo, o coco ralado e o sal. Continue batendo até obter uma massa uniforme.",
+                             "Desligue a batedeira e adicione as claras em neve e o fermento.",
+                             "Misture delicadamente com uma espátula, fazendo movimentos de baixo para cima para preservar a leveza da massa.",
+                             "Despeje em uma forma untada com manteiga.",
+                             "Leve ao forno preaquecido a 210 °C por aproximadamente 30 minutos, ou até dourar e passar no teste do palito.",
+                             "Retire do forno, espere amornar e sirva."
+                         ],
+        "preparationGroups":  [
+
+                              ],
+        "tips":  [
+                     "Bata as claras em neve até ficarem firmes para deixar o bolo mais aerado.",
+                     "Incorpore as claras delicadamente para não perder o ar da mistura.",
+                     "Evite abrir o forno antes dos primeiros 20 minutos.",
+                     "Para um bolo ainda mais saboroso, utilize coco ralado sem açúcar."
+                 ],
+        "quick":  true,
+        "totalTime":  "PT30M"
+    },
+    {
+        "id":  "sonho-de-padaria",
+        "title":  "Sonho de padaria",
+        "category":  "Lanche",
+        "time":  "1 h 10 min",
+        "yield":  "35 porções",
+        "difficulty":  "Fácil",
+        "description":  "Sonho de padaria feito com massa fofinha e frita, recheado com um creme doce de limão, perfeito para acompanhar um café.",
+        "keywords":  [
+                         "Sonho de padaria",
+                         "Lanche"
+                     ],
+        "tags":  [
+                     "Lanche"
+                 ],
+        "prepTime":  null,
+        "cookTime":  null,
+        "cuisine":  null,
+        "image":  "assets/images/receitas/sonho-de-padaria.webp",
+        "ingredients":  [
+                            "500 g de farinha de trigo",
+                            "2 gemas",
+                            "2 colheres (chá) de açúcar",
+                            "2 pacotinhos de fermento biológico para pão (30 g)",
+                            "3 colheres (sopa) de óleo",
+                            "1 pitada de sal",
+                            "1 xícara e 1/2 de água",
+                            "Óleo suficiente para fritar",
+                            "1/2 copo de açúcar",
+                            "1/4 de copo de amido de milho",
+                            "1/4 de colher (chá) de sal",
+                            "2 gemas",
+                            "3/4 de copo de água fria",
+                            "1/3 de copo de suco de limão",
+                            "2 colheres (sopa) de margarina"
+                        ],
+        "ingredientGroups":  [
+                                 {
+                                     "name":  "Massa",
+                                     "ingredients":  [
+                                                         "500 g de farinha de trigo",
+                                                         "2 gemas",
+                                                         "2 colheres (chá) de açúcar",
+                                                         "2 pacotinhos de fermento biológico para pão (30 g)",
+                                                         "3 colheres (sopa) de óleo",
+                                                         "1 pitada de sal",
+                                                         "1 xícara e 1/2 de água",
+                                                         "Óleo suficiente para fritar"
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Recheio",
+                                     "ingredients":  [
+                                                         "1/2 copo de açúcar",
+                                                         "1/4 de copo de amido de milho",
+                                                         "1/4 de colher (chá) de sal",
+                                                         "2 gemas",
+                                                         "3/4 de copo de água fria",
+                                                         "1/3 de copo de suco de limão",
+                                                         "2 colheres (sopa) de margarina"
+                                                     ]
+                                 }
+                             ],
+        "utensils":  [
+                         "Vasilha",
+                         "Panela",
+                         "Colher de pau",
+                         "Fouet",
+                         "Rolo de massa",
+                         "Copo",
+                         "Plástico filme"
+                     ],
+        "instructions":  [
+                             "Dissolva o fermento na água e deixe descansar por 15 minutos.",
+                             "Em uma vasilha grande, coloque a farinha de trigo, as gemas, o açúcar, o óleo e o sal. Acrescente a mistura de fermento.",
+                             "Amasse bem até formar uma massa macia e uniforme.",
+                             "Cubra a vasilha e deixe a massa crescer por aproximadamente 2 horas em um local protegido.",
+                             "Após o crescimento, amasse levemente para retirar o excesso de ar.",
+                             "Abra a massa sobre uma superfície enfarinhada, deixando cerca de 2 cm de espessura.",
+                             "Corte os discos usando a borda de um copo.",
+                             "Disponha os discos em uma superfície, cubra com um pano limpo e deixe crescer por mais 30 minutos.",
+                             "Aqueça bastante óleo em uma panela e frite os sonhos até ficarem dourados dos dois lados.",
+                             "Retire e coloque sobre papel absorvente para eliminar o excesso de óleo.",
+                             "Em uma panela, misture o açúcar, o amido de milho e o sal.",
+                             "Em uma vasilha, bata as gemas com a água fria usando um fouet.",
+                             "Despeje essa mistura na panela e leve ao fogo médio, mexendo constantemente com uma colher de pau.",
+                             "Quando começar a ferver, continue mexendo por aproximadamente 1 minuto, até engrossar e formar um creme.",
+                             "Retire do fogo e acrescente o suco de limão e a margarina. Misture até incorporar.",
+                             "Transfira o creme para uma vasilha de vidro e cubra com plástico-filme em contato com a superfície.",
+                             "Espere esfriar completamente antes de utilizar.",
+                             "Faça uma abertura nos sonhos e recheie com o creme preparado."
+                         ],
+        "preparationGroups":  [
+                                  {
+                                      "name":  "Massa",
+                                      "instructions":  [
+                                                           "Dissolva o fermento na água e deixe descansar por 15 minutos.",
+                                                           "Em uma vasilha grande, coloque a farinha de trigo, as gemas, o açúcar, o óleo e o sal. Acrescente a mistura de fermento.",
+                                                           "Amasse bem até formar uma massa macia e uniforme.",
+                                                           "Cubra a vasilha e deixe a massa crescer por aproximadamente 2 horas em um local protegido.",
+                                                           "Após o crescimento, amasse levemente para retirar o excesso de ar.",
+                                                           "Abra a massa sobre uma superfície enfarinhada, deixando cerca de 2 cm de espessura.",
+                                                           "Corte os discos usando a borda de um copo.",
+                                                           "Disponha os discos em uma superfície, cubra com um pano limpo e deixe crescer por mais 30 minutos.",
+                                                           "Aqueça bastante óleo em uma panela e frite os sonhos até ficarem dourados dos dois lados.",
+                                                           "Retire e coloque sobre papel absorvente para eliminar o excesso de óleo."
+                                                       ]
+                                  },
+                                  {
+                                      "name":  "Recheio",
+                                      "instructions":  [
+                                                           "Em uma panela, misture o açúcar, o amido de milho e o sal.",
+                                                           "Em uma vasilha, bata as gemas com a água fria usando um fouet.",
+                                                           "Despeje essa mistura na panela e leve ao fogo médio, mexendo constantemente com uma colher de pau.",
+                                                           "Quando começar a ferver, continue mexendo por aproximadamente 1 minuto, até engrossar e formar um creme.",
+                                                           "Retire do fogo e acrescente o suco de limão e a margarina. Misture até incorporar.",
+                                                           "Transfira o creme para uma vasilha de vidro e cubra com plástico-filme em contato com a superfície.",
+                                                           "Espere esfriar completamente antes de utilizar.",
+                                                           "Faça uma abertura nos sonhos e recheie com o creme preparado."
+                                                       ]
+                                  }
+                              ],
+        "tips":  [
+                     "Respeite os tempos de crescimento para obter uma massa leve e fofinha.",
+                     "Mantenha o óleo em temperatura média para que os sonhos cozinhem por dentro sem dourar rápido demais.",
+                     "Frite poucos sonhos por vez para evitar que a temperatura do óleo diminua.",
+                     "Deixe o recheio esfriar completamente antes de colocar nos sonhos.",
+                     "Se preferir, finalize com açúcar polvilhado antes de servir."
                  ],
         "quick":  false,
         "totalTime":  "PT70M"

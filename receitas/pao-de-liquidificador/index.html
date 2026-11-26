@@ -19,13 +19,16 @@
     <meta name="twitter:description" content="P&#227;o caseiro preparado no liquidificador com leite, ovos e farinha de trigo, resultando em uma massa macia e fofinha." />
     <meta name="twitter:image" content="https://devhenzo.github.io/Bora-na-cozinha/assets/images/receitas/pao-de-liquidificador.webp" />
     <link rel="canonical" href="https://devhenzo.github.io/Bora-na-cozinha/receitas/pao-de-liquidificador/" />
-
     <title>P&#227;o de liquidificador | Bora na Cozinha!</title>
+
+    <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/icons/ico.ico" /> <!-- Ícone do site -->
+    <!-- CSS Links -->
     <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body class="recipe-page" data-static-recipe-page>
-    <!-- HEADER -->
+<!-- HEADER -->
     <header class="site-header" id="top">
       <div class="container header-inner">
         <a class="brand" href="index.html" aria-label="Voltar para a página inicial">
@@ -34,7 +37,7 @@
         </a>
 
         <nav class="site-nav" aria-label="Navegação principal">
-          <form class="header-search header-search--desktop" role="search" aria-label="Pesquisar receitas" action="index.html#featured" method="get" data-recipe-search-form>
+          <form class="header-search header-search--desktop" role="search" aria-label="Pesquisar receitas e produtos" action="index.html#featured" method="get" data-recipe-search-form>
             <div class="recipe-search__controls">
               <svg class="recipe-search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <circle cx="11" cy="11" r="7"></circle>
@@ -44,8 +47,8 @@
                 class="recipe-search__input"
                 type="search"
                 name="q"
-                placeholder="Buscar receitas..."
-                aria-label="Buscar receitas"
+                placeholder="Buscar receitas ou produtos..."
+                aria-label="Buscar receitas ou produtos"
                 autocomplete="off"
                 data-recipe-search-input
               />
@@ -57,6 +60,7 @@
           <a class="nav-link" href="index.html#categories">Categorias</a>
           <a class="nav-link" href="index.html#quick">Rápidas</a>
           <a class="nav-link" href="index.html#journal">Editorial</a>
+          <a class="nav-link" href="utensilios.html">Loja</a>
         </nav>
 
         <a class="btn btn-primary header-cta" href="index.html#featured">Explorar receitas</a>
@@ -75,7 +79,7 @@
         </button>
       </div>
       <div class="header-search-panel" id="mobile-recipe-search" data-mobile-search-panel hidden>
-        <form class="header-search header-search--mobile" role="search" aria-label="Pesquisar receitas" action="index.html#featured" method="get" data-recipe-search-form>
+        <form class="header-search header-search--mobile" role="search" aria-label="Pesquisar receitas e produtos" action="index.html#featured" method="get" data-recipe-search-form>
           <div class="recipe-search__controls">
             <svg class="recipe-search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <circle cx="11" cy="11" r="7"></circle>
@@ -85,8 +89,8 @@
               class="recipe-search__input"
               type="search"
               name="q"
-              placeholder="Buscar receitas..."
-              aria-label="Buscar receitas"
+              placeholder="Buscar receitas ou produtos..."
+              aria-label="Buscar receitas ou produtos"
               autocomplete="off"
               data-recipe-search-input
             />
@@ -157,8 +161,9 @@
           </section>
 
           <section class="recipe-panel" aria-labelledby="utensils-title" data-utensils-panel>
-            <div class="panel-heading">
+            <div class="panel-heading utensils-panel-heading">
               <h2 id="utensils-title">Utensílios necessários</h2>
+              <a class="btn btn-primary" href="utensilios.html">Comprar na Loja</a>
             </div>
             <div class="utensils-list" data-utensils>            <ul class="utensils-items">
               <li class="utensil-card">
@@ -179,7 +184,7 @@
               </li>
               <li class="utensil-card">
                 <span class="utensil-card__image" aria-hidden="true"></span>
-                <span>Pincel culin&#225;rio</span>
+                <span>Pincel de silicone</span>
               </li>
             </ul></div>
           </section>
@@ -219,6 +224,23 @@
             <a class="text-link" href="index.html#featured">Ver tudo</a>
           </div>
           <div class="recipe-grid recipe-grid--compact" data-related-recipes>          <article class="recipe-card">
+            <a href="receitas/broa-de-fuba/" class="recipe-card__link" aria-label="Abrir receita de Broa de fub&#225;">
+              <div class="recipe-card__media">
+                <img src="assets/images/receitas/broa-de-fuba.webp" alt="Broa de fub&#225;" loading="lazy" />
+              </div>
+              <div class="recipe-card__body">
+                <div class="recipe-card__topline"><span class="recipe-card__category">Caf&#233; Da Manh&#227;</span><span class="recipe-card__time">1 h 30 min</span></div>
+                <h3>Broa de fub&#225;</h3>
+                <p>Broa de fub&#225; preparada com farinha de trigo, leite, ovos e a&#231;&#250;car, com massa macia, &#250;mida e textura r&#250;stica.</p>
+                <div class="recipe-card__meta">
+                  <span>24 por&#231;&#245;es</span>
+                  <span>F&#225;cil</span>
+                  <span class="recipe-card__cta" aria-hidden="true">&#8594;</span>
+                </div>
+              </div>
+            </a>
+          </article>
+          <article class="recipe-card">
             <a href="receitas/bolo-de-cenoura-com-cobertura-de-chocolate/" class="recipe-card__link" aria-label="Abrir receita de Bolo de cenoura com cobertura de chocolate">
               <div class="recipe-card__media">
                 <img src="assets/images/receitas/bolo-de-cenoura-com-cobertura-de-chocolate.webp" alt="Bolo de cenoura com cobertura de chocolate" loading="lazy" />
@@ -251,23 +273,6 @@
                 </div>
               </div>
             </a>
-          </article>
-          <article class="recipe-card">
-            <a href="receitas/lasanha-a-bolonhesa/" class="recipe-card__link" aria-label="Abrir receita de Lasanha &#224; bolonhesa">
-              <div class="recipe-card__media">
-                <img src="assets/images/receitas/lasanha-a-bolonhesa.webp" alt="Lasanha &#224; bolonhesa" loading="lazy" />
-              </div>
-              <div class="recipe-card__body">
-                <div class="recipe-card__topline"><span class="recipe-card__category">Massas</span><span class="recipe-card__time">50 min</span></div>
-                <h3>Lasanha &#224; bolonhesa</h3>
-                <p>Camadas de massa com molho bolonhesa, queijo e molho bechamel, muito saborosa e reconfortante.</p>
-                <div class="recipe-card__meta">
-                  <span>15 por&#231;&#245;es</span>
-                  <span>M&#233;dia</span>
-                  <span class="recipe-card__cta" aria-hidden="true">&#8594;</span>
-                </div>
-              </div>
-            </a>
           </article></div>
         </div>
       </section>
@@ -293,6 +298,7 @@
             <li><a href="index.html#categories">Categorias</a></li>
             <li><a href="index.html#quick">Rápidas</a></li>
             <li><a href="index.html#journal">Editorial</a></li>
+            <li><a href="utensilios.html">Loja</a></li>
           </ul>
         </div>
 
@@ -330,7 +336,7 @@
     </footer>
 
     <script type="application/ld+json" data-recipe-json-ld>{"@context":"https://schema.org","@type":"Recipe","name":"Pão de liquidificador","description":"Pão caseiro preparado no liquidificador com leite, ovos e farinha de trigo, resultando em uma massa macia e fofinha.","image":"https://devhenzo.github.io/Bora-na-cozinha/receitas/pao-de-liquidificador/assets/images/receitas/pao-de-liquidificador.webp","recipeCategory":"Café Da Manhã","recipeYield":"8 porções","recipeIngredient":["2 ovos","3 colheres (sopa) de açúcar","3 colheres (sopa) de óleo","1 colher (café) de sal","1 e 1/2 xícara de leite morno","3 e 1/2 xícaras de farinha de trigo","1 sachê de fermento biológico seco (10 g)","1 gema para pincelar"],"recipeInstructions":[{"@type":"HowToStep","position":1,"text":"No liquidificador, coloque os ovos, o óleo, o sal, o leite morno e um pouco da farinha de trigo."},{"@type":"HowToStep","position":2,"text":"Bata até obter uma mistura homogênea."},{"@type":"HowToStep","position":3,"text":"Em uma vasilha, coloque o fermento biológico seco, o açúcar e o restante da farinha de trigo. Misture bem."},{"@type":"HowToStep","position":4,"text":"Acrescente a mistura do liquidificador aos ingredientes secos e mexa até incorporar tudo. A massa deve ficar mais mole."},{"@type":"HowToStep","position":5,"text":"Despeje a massa em uma forma untada."},{"@type":"HowToStep","position":6,"text":"Cubra e deixe descansar por aproximadamente 40 minutos."},{"@type":"HowToStep","position":7,"text":"Pincele a gema sobre a massa."},{"@type":"HowToStep","position":8,"text":"Leve ao forno preaquecido a 180 °C por aproximadamente 40 minutos ou até dourar."}],"totalTime":"PT105M","keywords":"Pão de liquidificador, Café Da Manhã, Café Da Manhã"}</script>
-    <script type="application/json" data-static-recipe-data>{"id":"pao-de-liquidificador","title":"Pão de liquidificador","category":"Café Da Manhã","time":"1 h 45 min","yield":"8 porções","difficulty":"Fácil","description":"Pão caseiro preparado no liquidificador com leite, ovos e farinha de trigo, resultando em uma massa macia e fofinha.","keywords":["Pão de liquidificador","Café Da Manhã"],"tags":["Café Da Manhã"],"prepTime":null,"cookTime":null,"cuisine":null,"image":"assets/images/receitas/pao-de-liquidificador.webp","ingredients":["2 ovos","3 colheres (sopa) de açúcar","3 colheres (sopa) de óleo","1 colher (café) de sal","1 e 1/2 xícara de leite morno","3 e 1/2 xícaras de farinha de trigo","1 sachê de fermento biológico seco (10 g)","1 gema para pincelar"],"ingredientGroups":[],"utensils":["Liquidificador","Vasilha","Forma","Colher","Pincel culinário"],"instructions":["No liquidificador, coloque os ovos, o óleo, o sal, o leite morno e um pouco da farinha de trigo.","Bata até obter uma mistura homogênea.","Em uma vasilha, coloque o fermento biológico seco, o açúcar e o restante da farinha de trigo. Misture bem.","Acrescente a mistura do liquidificador aos ingredientes secos e mexa até incorporar tudo. A massa deve ficar mais mole.","Despeje a massa em uma forma untada.","Cubra e deixe descansar por aproximadamente 40 minutos.","Pincele a gema sobre a massa.","Leve ao forno preaquecido a 180 °C por aproximadamente 40 minutos ou até dourar."],"preparationGroups":[],"tips":["Utilize o leite morno, não quente, para não prejudicar a ação do fermento.","Como a massa fica mais mole, não é necessário sovar.","Espere alguns minutos antes de desenformar para facilitar o manuseio."],"quick":false,"totalTime":"PT105M"}</script>
+    <script type="application/json" data-static-recipe-data>{"id":"pao-de-liquidificador","title":"Pão de liquidificador","category":"Café Da Manhã","time":"1 h 45 min","yield":"8 porções","difficulty":"Fácil","description":"Pão caseiro preparado no liquidificador com leite, ovos e farinha de trigo, resultando em uma massa macia e fofinha.","keywords":["Pão de liquidificador","Café Da Manhã"],"tags":["Café Da Manhã"],"prepTime":null,"cookTime":null,"cuisine":null,"image":"assets/images/receitas/pao-de-liquidificador.webp","ingredients":["2 ovos","3 colheres (sopa) de açúcar","3 colheres (sopa) de óleo","1 colher (café) de sal","1 e 1/2 xícara de leite morno","3 e 1/2 xícaras de farinha de trigo","1 sachê de fermento biológico seco (10 g)","1 gema para pincelar"],"ingredientGroups":[],"utensils":["Liquidificador","Vasilha","Forma","Colher","Pincel de silicone"],"instructions":["No liquidificador, coloque os ovos, o óleo, o sal, o leite morno e um pouco da farinha de trigo.","Bata até obter uma mistura homogênea.","Em uma vasilha, coloque o fermento biológico seco, o açúcar e o restante da farinha de trigo. Misture bem.","Acrescente a mistura do liquidificador aos ingredientes secos e mexa até incorporar tudo. A massa deve ficar mais mole.","Despeje a massa em uma forma untada.","Cubra e deixe descansar por aproximadamente 40 minutos.","Pincele a gema sobre a massa.","Leve ao forno preaquecido a 180 °C por aproximadamente 40 minutos ou até dourar."],"preparationGroups":[],"tips":["Utilize o leite morno, não quente, para não prejudicar a ação do fermento.","Como a massa fica mais mole, não é necessário sovar.","Espere alguns minutos antes de desenformar para facilitar o manuseio."],"quick":false,"totalTime":"PT105M"}</script>
     <script src="js/script.js"></script>
   </body>
 </html>

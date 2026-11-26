@@ -21,13 +21,16 @@
     <meta name="twitter:description" content="Receita detalhada com ingredientes, passos de preparo, dicas e receitas relacionadas." />
     <meta name="twitter:image" content="assets/images/logo.png" />
     <!-- STATIC_RECIPE_CANONICAL -->
-
     <title>Bora na Cozinha!</title>
+
+    <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/icons/ico.ico" /> <!-- Ícone do site -->
+    <!-- CSS Links -->
     <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body class="recipe-page">
-    <!-- HEADER -->
+<!-- HEADER -->
     <header class="site-header" id="top">
       <div class="container header-inner">
         <a class="brand" href="index.html" aria-label="Voltar para a página inicial">
@@ -36,7 +39,7 @@
         </a>
 
         <nav class="site-nav" aria-label="Navegação principal">
-          <form class="header-search header-search--desktop" role="search" aria-label="Pesquisar receitas" action="index.html#featured" method="get" data-recipe-search-form>
+          <form class="header-search header-search--desktop" role="search" aria-label="Pesquisar receitas e produtos" action="index.html#featured" method="get" data-recipe-search-form>
             <div class="recipe-search__controls">
               <svg class="recipe-search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <circle cx="11" cy="11" r="7"></circle>
@@ -46,8 +49,8 @@
                 class="recipe-search__input"
                 type="search"
                 name="q"
-                placeholder="Buscar receitas..."
-                aria-label="Buscar receitas"
+                placeholder="Buscar receitas ou produtos..."
+                aria-label="Buscar receitas ou produtos"
                 autocomplete="off"
                 data-recipe-search-input
               />
@@ -59,6 +62,7 @@
           <a class="nav-link" href="index.html#categories">Categorias</a>
           <a class="nav-link" href="index.html#quick">Rápidas</a>
           <a class="nav-link" href="index.html#journal">Editorial</a>
+          <a class="nav-link" href="utensilios.html">Loja</a>
         </nav>
 
         <a class="btn btn-primary header-cta" href="index.html#featured">Explorar receitas</a>
@@ -77,7 +81,7 @@
         </button>
       </div>
       <div class="header-search-panel" id="mobile-recipe-search" data-mobile-search-panel hidden>
-        <form class="header-search header-search--mobile" role="search" aria-label="Pesquisar receitas" action="index.html#featured" method="get" data-recipe-search-form>
+        <form class="header-search header-search--mobile" role="search" aria-label="Pesquisar receitas e produtos" action="index.html#featured" method="get" data-recipe-search-form>
           <div class="recipe-search__controls">
             <svg class="recipe-search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <circle cx="11" cy="11" r="7"></circle>
@@ -87,8 +91,8 @@
               class="recipe-search__input"
               type="search"
               name="q"
-              placeholder="Buscar receitas..."
-              aria-label="Buscar receitas"
+              placeholder="Buscar receitas ou produtos..."
+              aria-label="Buscar receitas ou produtos"
               autocomplete="off"
               data-recipe-search-input
             />
@@ -157,8 +161,9 @@
           </section>
 
           <section class="recipe-panel" aria-labelledby="utensils-title" data-utensils-panel hidden>
-            <div class="panel-heading">
+            <div class="panel-heading utensils-panel-heading">
               <h2 id="utensils-title">Utensílios necessários</h2>
+              <a class="btn btn-primary" href="utensilios.html">Comprar na Loja</a>
             </div>
             <div class="utensils-list" data-utensils><!-- STATIC_RECIPE_UTENSILS --></div>
           </section>
@@ -213,6 +218,7 @@
             <li><a href="index.html#categories">Categorias</a></li>
             <li><a href="index.html#quick">Rápidas</a></li>
             <li><a href="index.html#journal">Editorial</a></li>
+            <li><a href="utensilios.html">Loja</a></li>
           </ul>
         </div>
 

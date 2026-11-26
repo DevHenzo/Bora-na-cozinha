@@ -19,13 +19,16 @@
     <meta name="twitter:description" content="Bolinhos preparados com arroz cozido, ovos, farinha de trigo e queijo parmes&#227;o, temperados e fritos at&#233; ficarem douradinhos e crocantes." />
     <meta name="twitter:image" content="https://devhenzo.github.io/Bora-na-cozinha/assets/images/receitas/bolinho-de-arroz.webp" />
     <link rel="canonical" href="https://devhenzo.github.io/Bora-na-cozinha/receitas/bolinho-de-arroz/" />
-
     <title>Bolinho de arroz | Bora na Cozinha!</title>
+
+    <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/icons/ico.ico" /> <!-- Ícone do site -->
+    <!-- CSS Links -->
     <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body class="recipe-page" data-static-recipe-page>
-    <!-- HEADER -->
+<!-- HEADER -->
     <header class="site-header" id="top">
       <div class="container header-inner">
         <a class="brand" href="index.html" aria-label="Voltar para a página inicial">
@@ -34,7 +37,7 @@
         </a>
 
         <nav class="site-nav" aria-label="Navegação principal">
-          <form class="header-search header-search--desktop" role="search" aria-label="Pesquisar receitas" action="index.html#featured" method="get" data-recipe-search-form>
+          <form class="header-search header-search--desktop" role="search" aria-label="Pesquisar receitas e produtos" action="index.html#featured" method="get" data-recipe-search-form>
             <div class="recipe-search__controls">
               <svg class="recipe-search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <circle cx="11" cy="11" r="7"></circle>
@@ -44,8 +47,8 @@
                 class="recipe-search__input"
                 type="search"
                 name="q"
-                placeholder="Buscar receitas..."
-                aria-label="Buscar receitas"
+                placeholder="Buscar receitas ou produtos..."
+                aria-label="Buscar receitas ou produtos"
                 autocomplete="off"
                 data-recipe-search-input
               />
@@ -57,6 +60,7 @@
           <a class="nav-link" href="index.html#categories">Categorias</a>
           <a class="nav-link" href="index.html#quick">Rápidas</a>
           <a class="nav-link" href="index.html#journal">Editorial</a>
+          <a class="nav-link" href="utensilios.html">Loja</a>
         </nav>
 
         <a class="btn btn-primary header-cta" href="index.html#featured">Explorar receitas</a>
@@ -75,7 +79,7 @@
         </button>
       </div>
       <div class="header-search-panel" id="mobile-recipe-search" data-mobile-search-panel hidden>
-        <form class="header-search header-search--mobile" role="search" aria-label="Pesquisar receitas" action="index.html#featured" method="get" data-recipe-search-form>
+        <form class="header-search header-search--mobile" role="search" aria-label="Pesquisar receitas e produtos" action="index.html#featured" method="get" data-recipe-search-form>
           <div class="recipe-search__controls">
             <svg class="recipe-search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <circle cx="11" cy="11" r="7"></circle>
@@ -85,8 +89,8 @@
               class="recipe-search__input"
               type="search"
               name="q"
-              placeholder="Buscar receitas..."
-              aria-label="Buscar receitas"
+              placeholder="Buscar receitas ou produtos..."
+              aria-label="Buscar receitas ou produtos"
               autocomplete="off"
               data-recipe-search-input
             />
@@ -158,8 +162,9 @@
           </section>
 
           <section class="recipe-panel" aria-labelledby="utensils-title" data-utensils-panel>
-            <div class="panel-heading">
+            <div class="panel-heading utensils-panel-heading">
               <h2 id="utensils-title">Utensílios necessários</h2>
+              <a class="btn btn-primary" href="utensilios.html">Comprar na Loja</a>
             </div>
             <div class="utensils-list" data-utensils>            <ul class="utensils-items">
               <li class="utensil-card">
@@ -171,8 +176,8 @@
                 <span>Colheres de sopa</span>
               </li>
               <li class="utensil-card">
-                <span class="utensil-card__image" aria-hidden="true"></span>
-                <span>Panela funda</span>
+                <img class="utensil-card__image" src="assets/images/utensilios/panela.webp" alt="" loading="lazy" decoding="async" aria-hidden="true" />
+                <span>Panela</span>
               </li>
               <li class="utensil-card">
                 <span class="utensil-card__image" aria-hidden="true"></span>
@@ -180,7 +185,7 @@
               </li>
               <li class="utensil-card">
                 <span class="utensil-card__image" aria-hidden="true"></span>
-                <span>Papel-toalha</span>
+                <span>Papel toalha</span>
               </li>
             </ul></div>
           </section>
@@ -294,6 +299,7 @@
             <li><a href="index.html#categories">Categorias</a></li>
             <li><a href="index.html#quick">Rápidas</a></li>
             <li><a href="index.html#journal">Editorial</a></li>
+            <li><a href="utensilios.html">Loja</a></li>
           </ul>
         </div>
 
@@ -331,7 +337,7 @@
     </footer>
 
     <script type="application/ld+json" data-recipe-json-ld>{"@context":"https://schema.org","@type":"Recipe","name":"Bolinho de arroz","description":"Bolinhos preparados com arroz cozido, ovos, farinha de trigo e queijo parmesão, temperados e fritos até ficarem douradinhos e crocantes.","image":"https://devhenzo.github.io/Bora-na-cozinha/receitas/bolinho-de-arroz/assets/images/receitas/bolinho-de-arroz.webp","recipeCategory":"Lanche","recipeYield":"10 porções","recipeIngredient":["3 xícaras (chá) de arroz cozido (450 g)","3 ovos batidos","1 e ½ xícara (chá) de farinha de trigo (165 g)","½ xícara (chá) de leite (100 ml)","1 e ½ colher (chá) de fermento em pó (5 g)","2 colheres (sopa) de queijo parmesão ralado (opcional)","2 sachês de tempero SAZÓN® Branco","½ colher (chá) de sal","Óleo para fritar"],"recipeInstructions":[{"@type":"HowToStep","position":1,"text":"Em uma tigela, coloque o arroz cozido, os ovos batidos, a farinha de trigo e o leite."},{"@type":"HowToStep","position":2,"text":"Acrescente o fermento, o queijo parmesão, o tempero SAZÓN® e o sal. Misture delicadamente até formar uma massa bem incorporada."},{"@type":"HowToStep","position":3,"text":"Com a ajuda de duas colheres de sopa, modele pequenas porções da massa, formando os bolinhos."},{"@type":"HowToStep","position":4,"text":"Aqueça o óleo em uma panela funda, mantendo a temperatura moderada para que os bolinhos fritem por dentro sem dourar rápido demais."},{"@type":"HowToStep","position":5,"text":"Coloque os bolinhos no óleo quente, aos poucos, e frite por aproximadamente 3 minutos ou até ficarem dourados."},{"@type":"HowToStep","position":6,"text":"Retire com uma escumadeira e coloque sobre papel-toalha para eliminar o excesso de óleo."},{"@type":"HowToStep","position":7,"text":"Sirva em seguida."}],"totalTime":"PT15M","keywords":"Bolinho de arroz, Lanche, Lanche"}</script>
-    <script type="application/json" data-static-recipe-data>{"id":"bolinho-de-arroz","title":"Bolinho de arroz","category":"Lanche","time":"15 minutos","yield":"10 porções","difficulty":"Média","description":"Bolinhos preparados com arroz cozido, ovos, farinha de trigo e queijo parmesão, temperados e fritos até ficarem douradinhos e crocantes.","keywords":["Bolinho de arroz","Lanche"],"tags":["Lanche"],"prepTime":null,"cookTime":null,"cuisine":null,"image":"assets/images/receitas/bolinho-de-arroz.webp","ingredients":["3 xícaras (chá) de arroz cozido (450 g)","3 ovos batidos","1 e ½ xícara (chá) de farinha de trigo (165 g)","½ xícara (chá) de leite (100 ml)","1 e ½ colher (chá) de fermento em pó (5 g)","2 colheres (sopa) de queijo parmesão ralado (opcional)","2 sachês de tempero SAZÓN® Branco","½ colher (chá) de sal","Óleo para fritar"],"ingredientGroups":[],"utensils":["Tigela","Colheres de sopa","Panela funda","Escumadeira","Papel-toalha"],"instructions":["Em uma tigela, coloque o arroz cozido, os ovos batidos, a farinha de trigo e o leite.","Acrescente o fermento, o queijo parmesão, o tempero SAZÓN® e o sal. Misture delicadamente até formar uma massa bem incorporada.","Com a ajuda de duas colheres de sopa, modele pequenas porções da massa, formando os bolinhos.","Aqueça o óleo em uma panela funda, mantendo a temperatura moderada para que os bolinhos fritem por dentro sem dourar rápido demais.","Coloque os bolinhos no óleo quente, aos poucos, e frite por aproximadamente 3 minutos ou até ficarem dourados.","Retire com uma escumadeira e coloque sobre papel-toalha para eliminar o excesso de óleo.","Sirva em seguida."],"preparationGroups":[],"tips":["Utilize arroz cozido que esteja frio para facilitar a mistura dos ingredientes.","Evite deixar o óleo quente demais, pois os bolinhos podem dourar por fora antes de cozinhar por dentro.","Frite pequenas quantidades por vez para manter a temperatura do óleo.","O queijo parmesão é opcional, mas acrescenta um toque especial de sabor."],"quick":true,"totalTime":"PT15M"}</script>
+    <script type="application/json" data-static-recipe-data>{"id":"bolinho-de-arroz","title":"Bolinho de arroz","category":"Lanche","time":"15 minutos","yield":"10 porções","difficulty":"Média","description":"Bolinhos preparados com arroz cozido, ovos, farinha de trigo e queijo parmesão, temperados e fritos até ficarem douradinhos e crocantes.","keywords":["Bolinho de arroz","Lanche"],"tags":["Lanche"],"prepTime":null,"cookTime":null,"cuisine":null,"image":"assets/images/receitas/bolinho-de-arroz.webp","ingredients":["3 xícaras (chá) de arroz cozido (450 g)","3 ovos batidos","1 e ½ xícara (chá) de farinha de trigo (165 g)","½ xícara (chá) de leite (100 ml)","1 e ½ colher (chá) de fermento em pó (5 g)","2 colheres (sopa) de queijo parmesão ralado (opcional)","2 sachês de tempero SAZÓN® Branco","½ colher (chá) de sal","Óleo para fritar"],"ingredientGroups":[],"utensils":["Tigela","Colheres de sopa","Panela grande","Escumadeira","Papel toalha"],"instructions":["Em uma tigela, coloque o arroz cozido, os ovos batidos, a farinha de trigo e o leite.","Acrescente o fermento, o queijo parmesão, o tempero SAZÓN® e o sal. Misture delicadamente até formar uma massa bem incorporada.","Com a ajuda de duas colheres de sopa, modele pequenas porções da massa, formando os bolinhos.","Aqueça o óleo em uma panela funda, mantendo a temperatura moderada para que os bolinhos fritem por dentro sem dourar rápido demais.","Coloque os bolinhos no óleo quente, aos poucos, e frite por aproximadamente 3 minutos ou até ficarem dourados.","Retire com uma escumadeira e coloque sobre papel-toalha para eliminar o excesso de óleo.","Sirva em seguida."],"preparationGroups":[],"tips":["Utilize arroz cozido que esteja frio para facilitar a mistura dos ingredientes.","Evite deixar o óleo quente demais, pois os bolinhos podem dourar por fora antes de cozinhar por dentro.","Frite pequenas quantidades por vez para manter a temperatura do óleo.","O queijo parmesão é opcional, mas acrescenta um toque especial de sabor."],"quick":true,"totalTime":"PT15M"}</script>
     <script src="js/script.js"></script>
   </body>
 </html>

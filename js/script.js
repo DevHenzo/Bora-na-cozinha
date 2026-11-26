@@ -15,62 +15,92 @@ const utensilDisplayNames = Object.freeze({
   'forma para brownie': 'Forma',
   'forma de pudim': 'Forma',
   formas: 'Formas',
-  'panela grande': 'Panela',
   'panela para refogado': 'Panela',
   'panela para banho-maria': 'Panela',
   'batedor de arame': 'Fouet',
   'refratario para torta': 'Refratário',
-  'assadeira para banho-maria': 'Assadeira'
+  'assadeira para banho-maria': 'Assadeira',
+  'prato raso': 'Prato raso',
+  tijelas: 'Tigelas',
 });
+
 const utensilImageAliases = Object.freeze({
   'tacas ou recipiente': 'recipiente',
   taca: 'taca',
   'colher para sobremesa': 'colher',
-  'panela com cabo': 'panela',
-  'panela grande': 'panela',
+  'colheres de sopa': 'colher',
   'panela de pressao': 'panela de pressao',
   'travessa de vidro': 'refratario',
   'bowl (tigela)': 'tigela',
-  'espatula para bolo': 'espatula'
+  'espatula para bolo': 'espatula',
+  'prato raso': 'prato',
+  'peneira fina': 'peneira',
+  'espremedor de batatas': 'espemedor de batatas',
 });
+
 const utensilImages = Object.freeze({
-  assadeira: 'assets/images/utensilios/assadeira.webp',
-  'colher de pau': 'assets/images/utensilios/colher-de-pau.webp',
+// TALHERES & PRATOS //
   colher: 'assets/images/utensilios/colher.webp',
-  'colher de silicone': 'assets/images/utensilios/colher-de-silicone.webp',
-  espatula: 'assets/images/utensilios/espatula.webp',
+  garfo: 'assets/images/utensilios/garfo.webp',
   faca: 'assets/images/utensilios/faca.webp',
+  prato: 'assets/images/utensilios/prato.webp',
+  'prato fundo': 'assets/images/utensilios/prato-fundo.webp',
+  'prato de sobremesa': 'assets/images/utensilios/prato.webp',
+  copo: 'assets/images/utensilios/copo.webp',
+  caneca: 'assets/images/utensilios/caneca.webp',
+  
+// UTENSÍLIOS //
+  'colher de pau': 'assets/images/utensilios/colher-de-pau.webp',
+  'colher de silicone': 'assets/images/utensilios/colher-de-silicone.webp',
+  concha: 'assets/images/utensilios/concha.webp',
+  espatula: 'assets/images/utensilios/espatula.webp',
+  escumadeira: 'assets/images/utensilios/escumadeira.webp',
+  'pincel de silicone': 'assets/images/utensilios/pincel-de-silicone.webp',
+  fouet: 'assets/images/utensilios/fouet.webp',
+  'tabua de corte': 'assets/images/utensilios/tabua-de-corte.webp',
+  'rolo de massa': 'assets/images/utensilios/rolo-de-massa.webp',
+  peneira: 'assets/images/utensilios/peneira.webp',
+  'espemedor de batatas': 'assets/images/utensilios/espremedor-de-batatas.webp',
+  'espatula de silicone': 'assets/images/utensilios/espatula-de-silicone.webp',
+  'descascador de legumes': 'assets/images/utensilios/descascador-de-legumes.webp',
+
+// FORMAS //
   forma: 'assets/images/utensilios/forma.webp',
   formas: 'assets/images/utensilios/Formas.webp',
-  fouet: 'assets/images/utensilios/fouet.webp',
-  frigideira: 'assets/images/utensilios/frigideira.webp',
+  'forma de bolo': 'assets/images/utensilios/forma-de-bolo.webp',
+  assadeira: 'assets/images/utensilios/assadeira.webp',
+  
+// ELETRODOMÉSTICOS //
   liquidificador: 'assets/images/utensilios/liquidificador.webp',
+  batedeira: 'assets/images/utensilios/batedeira.webp',
+  'air fryer': 'assets/images/utensilios/air-fryer.webp',
+  
+// PANELAS //
   panela: 'assets/images/utensilios/panela.webp',
   panelas: 'assets/images/utensilios/panelas.webp',
   'panela grande': 'assets/images/utensilios/panela-grande.webp',
   'panela de pressao': 'assets/images/utensilios/panela-de-pressao.webp',
+  frigideira: 'assets/images/utensilios/frigideira.webp',
+  'escorredor de macarrao': 'assets/images/utensilios/escorredor-de-macarrao.webp',
+
+// RECEPIENTES //
   recipiente: 'assets/images/utensilios/recipiente.webp',
   refratario: 'assets/images/utensilios/refratario.webp',
-  'travessa de vidro': 'assets/images/utensilios/travessa-de-vidro.webp',
-  'tabua de corte': 'assets/images/utensilios/tabua-de-corte.webp',
+  'travessa de vidro': 'assets/images/utensilios/refratario.webp',
   tigela: 'assets/images/utensilios/tigela.webp',
   tigelas: 'assets/images/utensilios/tigelas.webp',
   taca: 'assets/images/utensilios/taca.webp',
-  concha: 'assets/images/utensilios/concha.webp',
-  garfo: 'assets/images/utensilios/garfo.webp',
-  batedeira: 'assets/images/utensilios/batedeira.webp',
-  prato: 'assets/images/utensilios/prato.webp',
-  'prato fundo': 'assets/images/utensilios/prato-fundo.webp',
-  'prato de sobremesa': 'assets/images/utensilios/prato-de-sobremesa.webp',
-  'forma de bolo': 'assets/images/utensilios/forma-de-bolo.webp',
-  'pincel de silicone': 'assets/images/utensilios/pincel-de-silicone.webp',
   bowl: 'assets/images/utensilios/bowl.webp',
   'copo medidor': 'assets/images/utensilios/copo-medidor.webp',
-  'rolo de massa': 'assets/images/utensilios/rolo-de-massa.webp',
-  'papel manteiga': 'assets/images/utensilios/papel-manteiga.webp',
-  'papel alumínio': 'assets/images/utensilios/papel-aluminio.webp',
   vasilha: 'assets/images/utensilios/vasilha.webp',
-  escumadeira: 'assets/images/utensilios/escumadeira.webp',
+  'potes': 'assets/images/utensilios/potes.webp',
+
+// PAPEIS //
+  'papel manteiga': 'assets/images/utensilios/papel-manteiga.webp',
+  'papel aluminio': 'assets/images/utensilios/papel-aluminio.webp',
+  'papel toalha': 'assets/images/utensilios/papel-toalha.webp',
+  'plastico filme': 'assets/images/utensilios/plastico-filme.webp',
+  'saco de confeitar': 'assets/images/utensilios/saco-confeitar.webp',
 });
 
 let recipeData = [];
@@ -154,6 +184,104 @@ function renderRecipeCards(container, recipes) {
     .join('');
 }
 
+function getUtensiliosUrl() {
+  const script = document.querySelector('script[src$="/js/script.js"], script[src="js/script.js"]');
+  const scriptUrl = script?.src
+    ? new URL(script.src, document.baseURI)
+    : new URL('js/script.js', document.baseURI);
+  return new URL('../utensilios.html', scriptUrl).href;
+}
+
+async function loadSearchProducts() {
+  try {
+    const utensilsUrl = getUtensiliosUrl();
+    const response = await fetch(utensilsUrl);
+    if (!response.ok) {
+      throw new Error(`Falha ao carregar os produtos (${response.status}).`);
+    }
+
+    const html = await response.text();
+    const documentFragment = new DOMParser().parseFromString(html, 'text/html');
+    return Array.from(documentFragment.querySelectorAll('.product-card')).map((card, index) => {
+      const name = card.querySelector('h3')?.textContent.trim() || '';
+      const description = card.querySelector('.product-card__body p')?.textContent.trim() || '';
+      const image = card.querySelector('.product-card__media img');
+      const affiliateLink = card.querySelector('.product-card__body a[href]');
+      const categoryHeading = card.closest('.product-category')?.querySelector('h2')?.textContent.trim() || '';
+
+      if (!name || !affiliateLink) {
+        return null;
+      }
+
+      return {
+        id: `product-${index + 1}`,
+        name,
+        description,
+        image: image?.getAttribute('src')
+          ? new URL(image.getAttribute('src'), utensilsUrl).href
+          : '',
+        imageAlt: image?.getAttribute('alt')?.trim() || name,
+        affiliateUrl: new URL(affiliateLink.getAttribute('href'), utensilsUrl).href,
+        category: categoryHeading,
+        terms: normalizeSearchText([name, description, categoryHeading, image?.getAttribute('alt') || ''].join(' '))
+          .split(/\s+/)
+          .filter(Boolean)
+      };
+    }).filter(Boolean);
+  } catch (error) {
+    console.error('Não foi possível carregar os produtos para a busca.', error);
+    return [];
+  }
+}
+
+function renderSearchResults(container, combinedResults) {
+  container.innerHTML = combinedResults.map(({ type, item }) => {
+    if (type === 'recipe') {
+      const recipeTime = getRecipeTimeDisplay(item);
+      return `
+        <article class="recipe-card" aria-label="${escapeHtml(item.title)}" data-recipe-card="${escapeHtml(item.id)}">
+          <a href="${getRecipePageUrl(item.id)}" class="recipe-card__link" aria-label="Abrir receita de ${escapeHtml(item.title)}">
+            <div class="recipe-card__media">
+              <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy" />
+            </div>
+            <div class="recipe-card__body">
+              <div class="recipe-card__topline">
+                <span class="recipe-card__category">${escapeHtml(item.category)}</span>
+                ${recipeTime ? `<span class="recipe-card__time">${escapeHtml(recipeTime)}</span>` : ''}
+              </div>
+              <h3>${escapeHtml(item.title)}</h3>
+              <p>${escapeHtml(item.description)}</p>
+              <div class="recipe-card__meta">
+                <span>${escapeHtml(item.yield)}</span>
+                <span>${escapeHtml(item.difficulty)}</span>
+                <span class="recipe-card__cta" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+        </article>
+      `;
+    }
+
+    return `
+      <article class="recipe-card search-product-card" aria-label="${escapeHtml(item.name)}" data-product-card="${escapeHtml(item.id)}">
+        <div class="recipe-card__media">
+          ${item.image ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.imageAlt)}" loading="lazy" />` : ''}
+        </div>
+        <div class="recipe-card__body">
+          <div class="recipe-card__topline">
+            <span class="recipe-card__category">${escapeHtml(item.category || 'Loja')}</span>
+          </div>
+          <h3>${escapeHtml(item.name)}</h3>
+          <p>${escapeHtml(item.description)}</p>
+          <div class="recipe-card__meta">
+            <a class="btn btn-primary search-product-card__button" href="${escapeHtml(item.affiliateUrl)}" target="_blank" rel="sponsored noopener noreferrer">Ver produto</a>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join('');
+}
+
 function normalizeSearchText(value) {
   return value
     .normalize('NFD')
@@ -180,6 +308,7 @@ function setupRecipeSearch() {
   const mobileSearchToggle = document.querySelector('.header-search-toggle');
   const mobileSearchClose = document.querySelector('[data-mobile-search-close]');
   const queryParam = new URLSearchParams(window.location.search).get('q') || '';
+  let searchableProducts = [];
 
   inputs.forEach((input) => {
     input.value = recipeGrid ? queryParam : '';
@@ -239,6 +368,16 @@ function setupRecipeSearch() {
         input?.focus();
       });
     });
+    forms.forEach((form) => {
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const sourceInput = form.querySelector('[data-recipe-search-input]');
+        const searchUrl = new URL('index.html', getUtensiliosUrl().replace(/utensilios\.html$/, ''));
+        searchUrl.searchParams.set('q', sourceInput?.value || '');
+        searchUrl.hash = 'featured';
+        window.location.href = searchUrl.href;
+      });
+    });
     return;
   }
 
@@ -267,6 +406,10 @@ function setupRecipeSearch() {
   let visibleCount = RECIPE_PAGE_SIZE;
   let hasScrolledForSearch = false;
 
+  const loadProducts = async () => {
+    searchableProducts = await loadSearchProducts();
+  };
+
   const scrollToFeatured = () => {
     recipeGrid.closest('#featured')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
@@ -287,21 +430,34 @@ function setupRecipeSearch() {
       })
       .map(({ recipe }) => recipe);
 
+    const filteredProducts = queryTerms.length === 0 || selectedCategory !== 'all'
+      ? []
+      : searchableProducts.filter(({ terms }) =>
+        queryTerms.every((term) => terms.some((productTerm) =>
+          productTerm === term || productTerm.startsWith(term)
+        ))
+      );
+
     if (resetVisibleCount) {
       visibleCount = RECIPE_PAGE_SIZE;
     }
-    renderRecipeCards(recipeGrid, filteredRecipes.slice(0, visibleCount));
-    const hasMoreRecipes = filteredRecipes.length > visibleCount;
-    if (loadMoreButton) loadMoreButton.hidden = !hasMoreRecipes;
-    if (loadMoreContainer) loadMoreContainer.hidden = !hasMoreRecipes;
+    const combinedResults = [
+      ...filteredRecipes.map((recipe) => ({ type: 'recipe', item: recipe })),
+      ...filteredProducts.map((product) => ({ type: 'product', item: product }))
+    ];
+    const visibleResults = combinedResults.slice(0, visibleCount);
+    renderSearchResults(recipeGrid, visibleResults);
+    const hasMoreResults = combinedResults.length > visibleCount;
+    if (loadMoreButton) loadMoreButton.hidden = !hasMoreResults;
+    if (loadMoreContainer) loadMoreContainer.hidden = !hasMoreResults;
 
     clearButtons.forEach((button) => {
       button.hidden = query.length === 0;
     });
     emptyMessage.textContent = selectedCategory !== 'all' && filteredRecipes.length === 0 && query.length === 0
       ? 'Novas receitas serão adicionadas a esta categoria em breve.'
-      : 'Nenhuma receita encontrada. Tente outra busca.';
-    emptyMessage.hidden = filteredRecipes.length !== 0;
+      : 'Nenhuma receita ou produto encontrado. Tente outra busca.';
+    emptyMessage.hidden = combinedResults.length !== 0;
   };
 
   loadMoreButton?.addEventListener('click', () => {
@@ -321,7 +477,7 @@ function setupRecipeSearch() {
       clearButtons.forEach((button) => {
         button.hidden = true;
       });
-      updateSearchResults();
+      loadProducts().finally(updateSearchResults);
     });
   });
   inputs.forEach((input) => {
@@ -360,6 +516,7 @@ function setupRecipeSearch() {
   });
 
   updateSearchResults();
+  loadProducts().finally(updateSearchResults);
 
   if (queryParam.trim()) {
     hasScrolledForSearch = true;
@@ -454,12 +611,31 @@ function normalizeUtensilName(name) {
     .replace(/\s+/g, ' ');
 }
 
-function getRecipeUtensils(recipe) {
-  const utensils = Array.isArray(recipe.stages)
-    ? recipe.stages.flatMap((stage) => Array.isArray(stage.utensils) ? stage.utensils : [])
-    : Array.isArray(recipe.utensils)
+//function getRecipeUtensils(recipe) {
+//  const utensils = Array.isArray(recipe.stages)
+//    ? recipe.stages.flatMap((stage) => Array.isArray(stage.utensils) ? stage.utensils : [])
+//    : Array.isArray(recipe.utensils)
+//      ? recipe.utensils
+//      : [];
+
+  function getRecipeUtensils(recipe) {
+    const rootUtensils = Array.isArray(recipe.utensils)
       ? recipe.utensils
+        : [];
+
+    const stageUtensils = Array.isArray(recipe.stages)
+      ? recipe.stages.flatMap((stage) =>
+        Array.isArray(stage.utensils)
+          ? stage.utensils
+          : []
+        )
       : [];
+
+    const utensils = [
+      ...rootUtensils,
+      ...stageUtensils
+    ];
+
   const cleanedUtensils = utensils
     .filter((utensil) => typeof utensil === 'string')
     .map((utensil) => utensil.trim().replace(/\s+/g, ' '))
@@ -927,9 +1103,210 @@ function showRecipeCatalogError() {
   }
 }
 
+function getPurchaseOptionLabel(link) {
+  const storeName = link.dataset.store?.trim();
+  if (storeName) {
+    return storeName;
+  }
+
+  const hostname = new URL(link.href, document.baseURI).hostname.toLowerCase().replace(/^www\./, '');
+  if (hostname === 'meli.la' || hostname === 'mercadolivre.com.br' || hostname.endsWith('.mercadolivre.com.br')) {
+    return 'Mercado Livre';
+  }
+
+  return hostname || 'Loja parceira';
+}
+
+function setupProductPurchaseMenus() {
+  const cards = Array.from(document.querySelectorAll('.product-card'));
+  const menus = [];
+
+  cards.forEach((card, cardIndex) => {
+    const body = card.querySelector('.product-card__body');
+    const links = body
+      ? Array.from(body.children).filter((child) => child.matches('a.btn[href]'))
+      : [];
+
+    if (!body || links.length === 0 || card.dataset.purchaseMenuReady === 'true') {
+      return;
+    }
+
+    const purchaseMenu = document.createElement('div');
+    purchaseMenu.className = 'product-purchase';
+    purchaseMenu.dataset.purchaseMenu = '';
+
+    const menuId = `product-purchase-options-${cardIndex + 1}`;
+    const toggle = document.createElement('button');
+    toggle.className = 'btn btn-primary product-purchase__toggle';
+    toggle.type = 'button';
+    toggle.textContent = 'Compra';
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-haspopup', 'true');
+    toggle.setAttribute('aria-controls', menuId);
+    toggle.dataset.purchaseToggle = '';
+
+    const panel = document.createElement('div');
+    panel.className = 'product-purchase__menu';
+    panel.id = menuId;
+    panel.setAttribute('role', 'group');
+    panel.setAttribute('aria-label', 'Opções de compra');
+    panel.setAttribute('aria-hidden', 'true');
+
+    const header = document.createElement('div');
+    header.className = 'product-purchase__menu-header';
+
+    const heading = document.createElement('span');
+    heading.textContent = 'Escolha um Link';
+
+    const closeButton = document.createElement('button');
+    closeButton.className = 'product-purchase__close';
+    closeButton.type = 'button';
+    closeButton.textContent = '×';
+    closeButton.setAttribute('aria-label', 'Fechar opções de compra');
+    closeButton.dataset.purchaseClose = '';
+
+    header.append(heading, closeButton);
+
+    const options = document.createElement('div');
+    options.className = 'product-purchase__options';
+
+    links.forEach((link) => {
+      const option = document.createElement('a');
+      option.className = 'product-purchase__option';
+      option.setAttribute('href', link.getAttribute('href'));
+      option.target = '_blank';
+      option.rel = Array.from(new Set([
+        ...(link.rel || '').split(/\s+/),
+        'sponsored',
+        'noopener',
+        'noreferrer'
+      ].filter(Boolean))).join(' ');
+      option.dataset.purchaseOption = '';
+
+      const store = document.createElement('span');
+      store.className = 'product-purchase__store';
+
+      const storeIconUrl = link.dataset.storeIcon?.trim();
+      if (storeIconUrl) {
+        const storeIcon = document.createElement('img');
+        storeIcon.className = 'product-purchase__store-icon';
+        storeIcon.src = storeIconUrl;
+        storeIcon.alt = '';
+        storeIcon.loading = 'lazy';
+        storeIcon.setAttribute('aria-hidden', 'true');
+        storeIcon.addEventListener('error', () => storeIcon.remove(), { once: true });
+        store.append(storeIcon);
+      }
+
+      const storeName = document.createElement('span');
+      storeName.className = 'product-purchase__store-name';
+      storeName.textContent = getPurchaseOptionLabel(link);
+      store.append(storeName);
+
+      const externalIcon = document.createElement('span');
+      externalIcon.className = 'product-purchase__external-icon';
+      externalIcon.setAttribute('aria-hidden', 'true');
+      externalIcon.textContent = '↗';
+      option.append(store, externalIcon);
+      options.append(option);
+    });
+
+    panel.append(header, options);
+    purchaseMenu.append(toggle, panel);
+    body.insertBefore(purchaseMenu, links[0]);
+    links.forEach((link) => link.remove());
+    card.dataset.purchaseMenuReady = 'true';
+    menus.push(purchaseMenu);
+  });
+
+  if (menus.length === 0) {
+    return;
+  }
+
+  let openMenu = null;
+
+  const closeMenu = (menu, restoreFocus = false) => {
+    if (!menu) {
+      return;
+    }
+
+    menu.classList.remove('is-open');
+    menu.querySelector('[data-purchase-toggle]')?.setAttribute('aria-expanded', 'false');
+    menu.querySelector('.product-purchase__menu')?.setAttribute('aria-hidden', 'true');
+    menu.closest('.product-card')?.classList.remove('is-purchase-open');
+
+    if (openMenu === menu) {
+      openMenu = null;
+    }
+
+    if (restoreFocus) {
+      menu.querySelector('[data-purchase-toggle]')?.focus();
+    }
+  };
+
+  document.addEventListener('click', (event) => {
+    const target = event.target instanceof Element ? event.target : null;
+    if (!target) {
+      return;
+    }
+
+    const closeButton = target.closest('[data-purchase-close]');
+    if (closeButton) {
+      closeMenu(closeButton.closest('[data-purchase-menu]'), true);
+      return;
+    }
+
+    const toggle = target.closest('[data-purchase-toggle]');
+    if (toggle) {
+      const menu = toggle.closest('[data-purchase-menu]');
+      if (!menu) {
+        return;
+      }
+
+      if (openMenu === menu) {
+        closeMenu(menu);
+        return;
+      }
+
+      closeMenu(openMenu);
+      const panel = menu.querySelector('.product-purchase__menu');
+      const toggleBounds = toggle.getBoundingClientRect();
+      const spaceBelow = window.innerHeight - toggleBounds.bottom;
+      const spaceAbove = toggleBounds.top;
+      const shouldOpenAbove = spaceBelow < panel.offsetHeight + 8 && spaceAbove > spaceBelow;
+
+      menu.classList.toggle('is-above', shouldOpenAbove);
+      openMenu = menu;
+      menu.classList.add('is-open');
+      menu.querySelector('[data-purchase-toggle]')?.setAttribute('aria-expanded', 'true');
+      menu.querySelector('.product-purchase__menu')?.setAttribute('aria-hidden', 'false');
+      menu.closest('.product-card')?.classList.add('is-purchase-open');
+      return;
+    }
+
+    const option = target.closest('[data-purchase-option]');
+    if (option) {
+      closeMenu(option.closest('[data-purchase-menu]'));
+      return;
+    }
+
+    if (openMenu && !openMenu.contains(target)) {
+      closeMenu(openMenu);
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && openMenu) {
+      event.preventDefault();
+      closeMenu(openMenu, true);
+    }
+  });
+}
+
 async function initPage() {
   setupNavigation();
   setupSmoothScroll();
+  setupProductPurchaseMenus();
 
   try {
     const staticRecipeData = document.querySelector('[data-static-recipe-data]');

@@ -21,14 +21,16 @@
     <meta name="twitter:description" content="Descubra receitas inspiradas, elegantes e práticas para transformar ingredientes simples em momentos especiais." />
     <meta name="twitter:image" content="https://devhenzo.github.io/Bora-na-cozinha/assets/images/logo.png" />
     <title>Bora na Cozinha!</title>
-    <link rel="icon" type="image/png" href="assets/icons/ico.ico"> <!-- Ícone do site -->
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/icons/ico.ico">
+    <!-- CSS Links -->
     <link rel="stylesheet" href="css/style.css" />
     
   </head>
   <body>
 
 <!-- HEADER --> 
-
     <header class="site-header" id="top">
       <div class="container header-inner">
         <a class="brand" href="index.html" aria-label="Início do site Bora na Cozinha!">
@@ -37,7 +39,7 @@
         </a>
 
         <nav class="site-nav" aria-label="Navegação principal">
-          <form class="header-search header-search--desktop" role="search" aria-label="Pesquisar receitas" action="index.html#featured" method="get" data-recipe-search-form>
+          <form class="header-search header-search--desktop" role="search" aria-label="Pesquisar receitas e produtos" action="index.html#featured" method="get" data-recipe-search-form>
             <div class="recipe-search__controls">
               <svg class="recipe-search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <circle cx="11" cy="11" r="7"></circle>
@@ -47,8 +49,8 @@
                 class="recipe-search__input"
                 type="search"
                 name="q"
-                placeholder="Buscar receitas..."
-                aria-label="Buscar receitas"
+                placeholder="Buscar receitas ou produtos..."
+                aria-label="Buscar receitas ou produtos"
                 autocomplete="off"
                 data-recipe-search-input
               />
@@ -60,6 +62,7 @@
           <a class="nav-link" href="#categories">Categorias</a>
           <a class="nav-link" href="#quick">Rápidas</a>
           <a class="nav-link" href="#journal">Editorial</a>
+          <a class="nav-link" href="utensilios.html">Loja</a>
         </nav>
 
         <a class="btn btn-primary header-cta" href="#featured">Explorar receitas</a>
@@ -78,7 +81,7 @@
         </button>
       </div>
       <div class="header-search-panel" id="mobile-recipe-search" data-mobile-search-panel hidden>
-        <form class="header-search header-search--mobile" role="search" aria-label="Pesquisar receitas" action="index.html#featured" method="get" data-recipe-search-form>
+        <form class="header-search header-search--mobile" role="search" aria-label="Pesquisar receitas e produtos" action="index.html#featured" method="get" data-recipe-search-form>
           <div class="recipe-search__controls">
             <svg class="recipe-search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <circle cx="11" cy="11" r="7"></circle>
@@ -88,8 +91,8 @@
               class="recipe-search__input"
               type="search"
               name="q"
-              placeholder="Buscar receitas..."
-              aria-label="Buscar receitas"
+              placeholder="Buscar receitas ou produtos..."
+              aria-label="Buscar receitas ou produtos"
               autocomplete="off"
               data-recipe-search-input
             />
@@ -132,9 +135,9 @@
               <a class="btn btn-secondary" href="#journal">Ver inspiração</a>
             </div>
             <ul class="hero-meta" aria-label="Recursos do site">
-              <li><strong>4.9/5⭐</strong><span>Avaliações</span></li>
-              <li><strong>500+ 🌮</strong><span>Receitas</span></li>
-              <li><strong>Desde 📅</strong><span>20 De Outubro</span></li>
+              <li><strong>100+ 🌮</strong><span>Receitas</span></li>
+              <li><strong>Desde 📅</strong><span>20 De Novembro</span></li>
+              <li><strong>Novas Receitas</strong><span>Toda as semanas!</span></li>
             </ul>
           </div>
 
@@ -287,7 +290,7 @@
         <div class="container editorial-grid">
           <div class="editorial-visual">
             <img
-              src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80"
+              src="assets/images/receitas/bolo-de-cenoura-com-cobertura-de-chocolate.webp"
               alt="Mesa com comida e flores em estilo editorial"
               loading="lazy"
             />
@@ -302,12 +305,8 @@
 
             <div class="mini-metrics" aria-label="Recursos do site">
               <div>
-                <strong>500+</strong>
+                <strong>100+</strong>
                 <span>Receitas 🌮</span>
-              </div>
-              <div>
-                <strong>4.9/5</strong>
-                <span>Avaliações⭐</span>
               </div>
               <div>
                 <strong>Desde</strong>
@@ -348,6 +347,7 @@
             <li><a href="#categories">Categorias</a></li>
             <li><a href="#quick">Rápidas</a></li>
             <li><a href="#journal">Editorial</a></li>
+            <li><a href="utensilios.html">Loja</a></li>
           </ul>
         </div>
 
