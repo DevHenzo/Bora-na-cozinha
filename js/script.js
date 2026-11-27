@@ -10,6 +10,12 @@ const recipeCategories = [
   { name: 'Lanche', description: 'Lanches rápidos, salgados e gostosuras para qualquer hora.' }
 ];
 
+const featuredProductNames = [
+  'Panela de Pressão Alumínio Craqueado 4,5L',
+  'Forma de Pudim e Bolo em Alumínio 24cm ou 26cm 2500ml',
+  'Kit 3 Colheres de Pau e Concha em Madeira Natural Utensílios de Cozinha'
+];
+
 const utensilDisplayNames = Object.freeze({
   'forma para bolo': 'Forma',
   'forma para brownie': 'Forma',
@@ -202,84 +208,31 @@ async function loadSearchProducts() {
 
     const html = await response.text();
     const documentFragment = new DOMParser().parseFromString(html, 'text/html');
-    return Array.from(documentFragment.querySelectorAll('.product-card')).map((card, index) => {
-      const name = card.querySelector('h3')?.textContent.trim() || '';
-      const description = card.querySelector('.product-card__body p')?.textContent.trim() || '';
-      const image = card.querySelector('.product-card__media img');
-      const affiliateLink = card.querySelector('.product-card__body a[href]');
-      const categoryHeading = card.closest('.product-category')?.querySelector('h2')?.textContent.trim() || '';
+    return Array.from(documentFragment.querySelectorAll('.product-card')).map((sourceCard) => {
+      const name = sourceCard.querySelector('h3')?.textContent.trim() || '';
+      const description = sourceCard.querySelector('.product-card__body p')?.textContent.trim() || '';
+      const image = sourceCard.querySelector('.product-card__media img');
+      const categoryHeading = sourceCard.closest('.product-category')?.querySelector('h2')?.textContent.trim() || '';
 
-      if (!name || !affiliateLink) {
+      if (!name || !sourceCard.querySelector('.product-card__body a[href]')) {
         return null;
       }
 
+      const card = sourceCard.cloneNode(true);
+      const terms = normalizeSearchText([name, description, categoryHeading, image?.getAttribute('alt') || ''].join(' '))
+        .split(/\s+/)
+        .filter(Boolean);
+
       return {
-        id: `product-${index + 1}`,
+        card,
         name,
-        description,
-        image: image?.getAttribute('src')
-          ? new URL(image.getAttribute('src'), utensilsUrl).href
-          : '',
-        imageAlt: image?.getAttribute('alt')?.trim() || name,
-        affiliateUrl: new URL(affiliateLink.getAttribute('href'), utensilsUrl).href,
-        category: categoryHeading,
-        terms: normalizeSearchText([name, description, categoryHeading, image?.getAttribute('alt') || ''].join(' '))
-          .split(/\s+/)
-          .filter(Boolean)
+        terms
       };
     }).filter(Boolean);
   } catch (error) {
     console.error('Não foi possível carregar os produtos para a busca.', error);
     return [];
   }
-}
-
-function renderSearchResults(container, combinedResults) {
-  container.innerHTML = combinedResults.map(({ type, item }) => {
-    if (type === 'recipe') {
-      const recipeTime = getRecipeTimeDisplay(item);
-      return `
-        <article class="recipe-card" aria-label="${escapeHtml(item.title)}" data-recipe-card="${escapeHtml(item.id)}">
-          <a href="${getRecipePageUrl(item.id)}" class="recipe-card__link" aria-label="Abrir receita de ${escapeHtml(item.title)}">
-            <div class="recipe-card__media">
-              <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy" />
-            </div>
-            <div class="recipe-card__body">
-              <div class="recipe-card__topline">
-                <span class="recipe-card__category">${escapeHtml(item.category)}</span>
-                ${recipeTime ? `<span class="recipe-card__time">${escapeHtml(recipeTime)}</span>` : ''}
-              </div>
-              <h3>${escapeHtml(item.title)}</h3>
-              <p>${escapeHtml(item.description)}</p>
-              <div class="recipe-card__meta">
-                <span>${escapeHtml(item.yield)}</span>
-                <span>${escapeHtml(item.difficulty)}</span>
-                <span class="recipe-card__cta" aria-hidden="true">→</span>
-              </div>
-            </div>
-          </a>
-        </article>
-      `;
-    }
-
-    return `
-      <article class="recipe-card search-product-card" aria-label="${escapeHtml(item.name)}" data-product-card="${escapeHtml(item.id)}">
-        <div class="recipe-card__media">
-          ${item.image ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.imageAlt)}" loading="lazy" />` : ''}
-        </div>
-        <div class="recipe-card__body">
-          <div class="recipe-card__topline">
-            <span class="recipe-card__category">${escapeHtml(item.category || 'Loja')}</span>
-          </div>
-          <h3>${escapeHtml(item.name)}</h3>
-          <p>${escapeHtml(item.description)}</p>
-          <div class="recipe-card__meta">
-            <a class="btn btn-primary search-product-card__button" href="${escapeHtml(item.affiliateUrl)}" target="_blank" rel="sponsored noopener noreferrer">Ver produto</a>
-          </div>
-        </div>
-      </article>
-    `;
-  }).join('');
 }
 
 function normalizeSearchText(value) {
@@ -302,6 +255,11 @@ function setupRecipeSearch() {
   const clearButtons = Array.from(document.querySelectorAll('[data-recipe-search-clear]'));
   const emptyMessage = document.querySelector('[data-recipe-search-empty]');
   const recipeGrid = document.querySelector('[data-recipe-grid="featured"]');
+  const featuredSection = recipeGrid?.closest('#featured');
+  const featuredStoreSection = document.querySelector('#featured-store');
+  const featuredProductsGrid = document.querySelector('[data-featured-products-grid]');
+  const productsSection = document.querySelector('[data-search-products-section]');
+  const productsGrid = document.querySelector('[data-search-products-grid]');
   const loadMoreButton = document.querySelector('[data-load-more-recipes]');
   const loadMoreContainer = loadMoreButton?.closest('.recipe-load-more');
   const mobileSearchPanel = document.querySelector('[data-mobile-search-panel]');
@@ -309,6 +267,8 @@ function setupRecipeSearch() {
   const mobileSearchClose = document.querySelector('[data-mobile-search-close]');
   const queryParam = new URLSearchParams(window.location.search).get('q') || '';
   let searchableProducts = [];
+  let productsLoaded = false;
+  let productLoadingPromise = null;
 
   inputs.forEach((input) => {
     input.value = recipeGrid ? queryParam : '';
@@ -407,15 +367,40 @@ function setupRecipeSearch() {
   let hasScrolledForSearch = false;
 
   const loadProducts = async () => {
-    searchableProducts = await loadSearchProducts();
+    if (!productsGrid || !featuredProductsGrid || productsLoaded) {
+      return;
+    }
+
+    if (!productLoadingPromise) {
+      productLoadingPromise = loadSearchProducts().then((products) => {
+        searchableProducts = products;
+        const featuredProducts = featuredProductNames.map((name) =>
+          searchableProducts.find((product) => product.name === name)
+        );
+
+        if (featuredProducts.some((product) => !product)) {
+          console.error('Não foi possível encontrar todos os produtos selecionados para a vitrine.');
+        } else {
+          featuredProductsGrid.append(...featuredProducts.map(({ card }) => card.cloneNode(true)));
+        }
+
+        searchableProducts.forEach(({ card }) => productsGrid.append(card));
+        setupProductPurchaseMenus();
+        productsLoaded = true;
+      });
+    }
+
+    await productLoadingPromise;
   };
 
   const scrollToFeatured = () => {
-    recipeGrid.closest('#featured')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const target = featuredSection?.hidden ? productsSection : featuredSection;
+    target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
   const updateSearchResults = (resetVisibleCount = true) => {
     const query = normalizeSearchText(inputs[0]?.value || '');
+    const hasQuery = query.length > 0;
     const queryTerms = query.split(/\s+/).filter(Boolean);
     const hasExactMatch = queryTerms.length > 0 && searchableRecipes.some(({ termSet }) =>
       queryTerms.every((term) => termSet.has(term))
@@ -441,13 +426,23 @@ function setupRecipeSearch() {
     if (resetVisibleCount) {
       visibleCount = RECIPE_PAGE_SIZE;
     }
-    const combinedResults = [
-      ...filteredRecipes.map((recipe) => ({ type: 'recipe', item: recipe })),
-      ...filteredProducts.map((product) => ({ type: 'product', item: product }))
-    ];
-    const visibleResults = combinedResults.slice(0, visibleCount);
-    renderSearchResults(recipeGrid, visibleResults);
-    const hasMoreResults = combinedResults.length > visibleCount;
+    renderRecipeCards(recipeGrid, filteredRecipes.slice(0, visibleCount));
+    productsGrid?.replaceChildren(...filteredProducts.map(({ card }) => card));
+
+    const hasRecipeResults = filteredRecipes.length > 0;
+    const hasProductResults = filteredProducts.length > 0;
+    const hasResults = hasRecipeResults || hasProductResults;
+    if (featuredSection) {
+      featuredSection.hidden = hasQuery && !hasRecipeResults && hasProductResults;
+    }
+    if (productsSection) {
+      productsSection.hidden = !hasQuery || !hasProductResults;
+    }
+    if (featuredStoreSection) {
+      featuredStoreSection.hidden = hasQuery;
+    }
+
+    const hasMoreResults = filteredRecipes.length > visibleCount;
     if (loadMoreButton) loadMoreButton.hidden = !hasMoreResults;
     if (loadMoreContainer) loadMoreContainer.hidden = !hasMoreResults;
 
@@ -457,7 +452,7 @@ function setupRecipeSearch() {
     emptyMessage.textContent = selectedCategory !== 'all' && filteredRecipes.length === 0 && query.length === 0
       ? 'Novas receitas serão adicionadas a esta categoria em breve.'
       : 'Nenhuma receita ou produto encontrado. Tente outra busca.';
-    emptyMessage.hidden = combinedResults.length !== 0;
+    emptyMessage.hidden = hasResults;
   };
 
   loadMoreButton?.addEventListener('click', () => {
@@ -569,6 +564,34 @@ function setupSmoothScroll() {
       target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   });
+}
+
+function setupProductCategoryNavigation() {
+  const nav = document.querySelector('.product-category-nav');
+  if (!nav) {
+    return;
+  }
+
+  const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+  const updateCurrentCategory = (hash) => {
+    const currentLink = links.find((link) => link.hash === hash);
+    links.forEach((link) => {
+      if (link === currentLink) {
+        link.setAttribute('aria-current', 'location');
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    });
+  };
+
+  nav.addEventListener('click', (event) => {
+    const target = event.target instanceof Element ? event.target.closest('a[href^="#"]') : null;
+    if (target && nav.contains(target)) {
+      updateCurrentCategory(target.hash);
+    }
+  });
+  window.addEventListener('hashchange', () => updateCurrentCategory(window.location.hash));
+  updateCurrentCategory(window.location.hash);
 }
 
 function initHomePage() {
@@ -1306,6 +1329,7 @@ function setupProductPurchaseMenus() {
 async function initPage() {
   setupNavigation();
   setupSmoothScroll();
+  setupProductCategoryNavigation();
   setupProductPurchaseMenus();
 
   try {
