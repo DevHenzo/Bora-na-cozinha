@@ -561,6 +561,46 @@ function setupNavigation() {
   }
 }
 
+function setupCategoryCarousel() {
+  const grid = document.querySelector('#category-grid');
+  const nextButton = document.querySelector('[data-category-scroll-next]');
+  const previousButton = document.querySelector('[data-category-scroll-prev]');
+  const carousel = grid?.closest('.category-carousel');
+
+  if (!grid || !nextButton || !previousButton || !carousel) {
+    return;
+  }
+
+  const getScrollAmount = () => {
+    const firstCard = grid.querySelector('.category-card');
+    if (!firstCard) {
+      return 0;
+    }
+
+    const gap = Number.parseFloat(window.getComputedStyle(grid).columnGap) || 0;
+    return firstCard.getBoundingClientRect().width + gap;
+  };
+
+  const updateButtons = () => {
+    const maxScrollLeft = grid.scrollWidth - grid.clientWidth;
+    const hasScrolled = grid.scrollLeft > 1;
+    carousel.classList.toggle('has-scrolled', hasScrolled);
+    previousButton.disabled = !hasScrolled;
+    nextButton.disabled = maxScrollLeft <= 1 || grid.scrollLeft >= maxScrollLeft - 1;
+  };
+
+  nextButton.addEventListener('click', () => {
+    grid.scrollBy({ left: getScrollAmount(), behavior: 'smooth' });
+  });
+  previousButton.addEventListener('click', () => {
+    grid.scrollBy({ left: -getScrollAmount(), behavior: 'smooth' });
+  });
+
+  grid.addEventListener('scroll', updateButtons, { passive: true });
+  window.addEventListener('resize', updateButtons);
+  updateButtons();
+}
+
 function setupSmoothScroll() {
   document.querySelectorAll('a[href^="#"]').forEach((link) => {
     link.addEventListener('click', (event) => {
@@ -1337,6 +1377,7 @@ function setupProductPurchaseMenus() {
 
 async function initPage() {
   setupNavigation();
+  setupCategoryCarousel();
   setupSmoothScroll();
   setupProductCategoryNavigation();
   setupProductPurchaseMenus();

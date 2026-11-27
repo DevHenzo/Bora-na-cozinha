@@ -214,87 +214,111 @@
             <h2>Explore por categoria</h2>
           </div>
 
-          <div class="category-grid">
-            <a class="category-card" href="index.html#featured" data-category-link="Todos">
-              <img class="category-card__image" src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
-              <span class="category-card__overlay" aria-hidden="true"></span>
-              <div class="category-card__content">
-                <h3>Todos</h3>
-                <p>Explore todas as nossas receitas e encontre seu próximo prato favorito.</p>
-              </div>
-            </a>
-            <a class="category-card" href="index.html?categoria=bolos#featured" data-category-link="Bolos">
-              <img class="category-card__image" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
-              <span class="category-card__overlay" aria-hidden="true"></span>
-              <div class="category-card__content">
-                <h3>Bolos</h3>
-                <p>Bolos fofinhos, caseiros e deliciosos para qualquer ocasião.</p>
-              </div>
-            </a>
-            <a class="category-card" href="index.html?categoria=doces#featured" data-category-link="Doces">
-              <img class="category-card__image" src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
-              <span class="category-card__overlay" aria-hidden="true"></span>
-              <div class="category-card__content">
-                <h3>Doces</h3>
-                <p>Docinhos e guloseimas para adoçar o seu dia.</p>
-              </div>
-            </a>
-            <a class="category-card" href="index.html?categoria=sobremesas#featured" data-category-link="Sobremesas">
-              <img class="category-card__image" src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
-              <span class="category-card__overlay" aria-hidden="true"></span>
-              <div class="category-card__content">
-                <h3>Sobremesas</h3>
-                <p>Delícias para finalizar qualquer refeição com sabor.</p>
-              </div>
-            </a>
-            <a class="category-card" href="index.html?categoria=massas#featured" data-category-link="Massas">
-              <img class="category-card__image" src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
-              <span class="category-card__overlay" aria-hidden="true"></span>
-              <div class="category-card__content">
-                <h3>Massas</h3>
-                <p>Lasanhas, macarrões e massas para todos os gostos.</p>
-              </div>
-            </a>
-            <a class="category-card" href="index.html?categoria=carnes#featured" data-category-link="Carnes">
-              <img class="category-card__image" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
-              <span class="category-card__overlay" aria-hidden="true"></span>
-              <div class="category-card__content">
-                <h3>Carnes</h3>
-                <p>Receitas com carnes suculentas, assadas e bem temperadas.</p>
-              </div>
-            </a>
-            <a class="category-card" href="index.html?categoria=almoco-e-janta#featured" data-category-link="Almoço e Janta">
-              <img class="category-card__image" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
-              <span class="category-card__overlay" aria-hidden="true"></span>
-              <div class="category-card__content">
-                <h3>Almoço e Janta</h3>
-                <p>Pratos práticos e saborosos para as refeições do dia a dia.</p>
-              </div>
-            </a>
-            <a class="category-card" href="index.html?categoria=bebidas#featured" data-category-link="Bebidas">
-              <img class="category-card__image" src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
-              <span class="category-card__overlay" aria-hidden="true"></span>
-              <div class="category-card__content">
-                <h3>Bebidas</h3>
-                <p>Sucos, vitaminas e bebidas refrescantes para todos os momentos.</p>
-              </div>
-            </a>
-            <a class="category-card" href="index.html?categoria=cafe-da-manha#featured" data-category-link="Café da Manhã">
-              <img class="category-card__image" src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
-              <span class="category-card__overlay" aria-hidden="true"></span>
-              <div class="category-card__content">
-                <h3>Café da Manhã</h3>
-                <p>Receitas simples e gostosas para começar bem o dia.</p>
-              </div>
-            </a>
-            <a class="category-card" href="index.html?categoria=lanche#featured" data-category-link="Lanche">
-              <img class="category-card__image" src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
-              <span class="category-card__overlay" aria-hidden="true"></span>
-              <div class="category-card__content">
-                <h3>Lanche</h3>
-                <p>Lanches rápidos, salgados e gostosuras para qualquer hora.</p>
-              </div>
-            </a>
+          <div class="category-carousel">
+            <div class="category-grid" id="category-grid">
+              <a class="category-card" href="index.html#featured" data-category-link="Todos">
+                <img class="category-card__image" src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
+                <span class="category-card__overlay" aria-hidden="true"></span>
+                <div class="category-card__content">
+                  <h3>Todos</h3>
+                  <p>Explore todas as nossas receitas e encontre seu próximo prato favorito.</p>
+                </div>
+              </a>
+              <a class="category-card" href="index.html?categoria=bolos#featured" data-category-link="Bolos">
+                <img class="category-card__image" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
+                <span class="category-card__overlay" aria-hidden="true"></span>
+                <div class="category-card__content">
+                  <h3>Bolos</h3>
+                  <p>Bolos fofinhos, caseiros e deliciosos para qualquer ocasião.</p>
+                </div>
+              </a>
+              <a class="category-card" href="index.html?categoria=doces#featured" data-category-link="Doces">
+                <img class="category-card__image" src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
+                <span class="category-card__overlay" aria-hidden="true"></span>
+                <div class="category-card__content">
+                  <h3>Doces</h3>
+                  <p>Docinhos e guloseimas para adoçar o seu dia.</p>
+                </div>
+              </a>
+              <a class="category-card" href="index.html?categoria=sobremesas#featured" data-category-link="Sobremesas">
+                <img class="category-card__image" src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
+                <span class="category-card__overlay" aria-hidden="true"></span>
+                <div class="category-card__content">
+                  <h3>Sobremesas</h3>
+                  <p>Delícias para finalizar qualquer refeição com sabor.</p>
+                </div>
+              </a>
+              <a class="category-card" href="index.html?categoria=massas#featured" data-category-link="Massas">
+                <img class="category-card__image" src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
+                <span class="category-card__overlay" aria-hidden="true"></span>
+                <div class="category-card__content">
+                  <h3>Massas</h3>
+                  <p>Lasanhas, macarrões e massas para todos os gostos.</p>
+                </div>
+              </a>
+              <a class="category-card" href="index.html?categoria=carnes#featured" data-category-link="Carnes">
+                <img class="category-card__image" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
+                <span class="category-card__overlay" aria-hidden="true"></span>
+                <div class="category-card__content">
+                  <h3>Carnes</h3>
+                  <p>Receitas com carnes suculentas, assadas e bem temperadas.</p>
+                </div>
+              </a>
+              <a class="category-card" href="index.html?categoria=almoco-e-janta#featured" data-category-link="Almoço e Janta">
+                <img class="category-card__image" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
+                <span class="category-card__overlay" aria-hidden="true"></span>
+                <div class="category-card__content">
+                  <h3>Almoço e Janta</h3>
+                  <p>Pratos práticos e saborosos para as refeições do dia a dia.</p>
+                </div>
+              </a>
+              <a class="category-card" href="index.html?categoria=bebidas#featured" data-category-link="Bebidas">
+                <img class="category-card__image" src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
+                <span class="category-card__overlay" aria-hidden="true"></span>
+                <div class="category-card__content">
+                  <h3>Bebidas</h3>
+                  <p>Sucos, vitaminas e bebidas refrescantes para todos os momentos.</p>
+                </div>
+              </a>
+              <a class="category-card" href="index.html?categoria=cafe-da-manha#featured" data-category-link="Café da Manhã">
+                <img class="category-card__image" src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
+                <span class="category-card__overlay" aria-hidden="true"></span>
+                <div class="category-card__content">
+                  <h3>Café da Manhã</h3>
+                  <p>Receitas simples e gostosas para começar bem o dia.</p>
+                </div>
+              </a>
+              <a class="category-card" href="index.html?categoria=lanche#featured" data-category-link="Lanche">
+                <img class="category-card__image" src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=640&q=80" alt="" loading="lazy" />
+                <span class="category-card__overlay" aria-hidden="true"></span>
+                <div class="category-card__content">
+                  <h3>Lanche</h3>
+                  <p>Lanches rápidos, salgados e gostosuras para qualquer hora.</p>
+                </div>
+              </a>
+            </div>
+            <button
+              class="category-scroll-button category-scroll-button--back"
+              type="button"
+              aria-label="Categorias anteriores"
+              aria-controls="category-grid"
+              data-category-scroll-prev
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="m15 18-6-6 6-6"></path>
+              </svg>
+            </button>
+            <button
+              class="category-scroll-button"
+              type="button"
+              aria-label="Próximas categorias"
+              aria-controls="category-grid"
+              data-category-scroll-next
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="m9 18 6-6-6-6"></path>
+              </svg>
+            </button>
           </div>
         </div>
       </section>
