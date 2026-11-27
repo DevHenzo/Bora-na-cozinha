@@ -261,6 +261,7 @@ function setupRecipeSearch() {
   const productsSection = document.querySelector('[data-search-products-section]');
   const productsGrid = document.querySelector('[data-search-products-grid]');
   const loadMoreButton = document.querySelector('[data-load-more-recipes]');
+  const loadLessButton = document.querySelector('[data-load-less-recipes]');
   const loadMoreContainer = loadMoreButton?.closest('.recipe-load-more');
   const mobileSearchPanel = document.querySelector('[data-mobile-search-panel]');
   const mobileSearchToggle = document.querySelector('.header-search-toggle');
@@ -443,8 +444,10 @@ function setupRecipeSearch() {
     }
 
     const hasMoreResults = filteredRecipes.length > visibleCount;
+    const hasFewerResults = visibleCount > RECIPE_PAGE_SIZE;
     if (loadMoreButton) loadMoreButton.hidden = !hasMoreResults;
-    if (loadMoreContainer) loadMoreContainer.hidden = !hasMoreResults;
+    if (loadLessButton) loadLessButton.hidden = !hasFewerResults;
+    if (loadMoreContainer) loadMoreContainer.hidden = !hasMoreResults && !hasFewerResults;
 
     clearButtons.forEach((button) => {
       button.hidden = query.length === 0;
@@ -458,6 +461,12 @@ function setupRecipeSearch() {
   loadMoreButton?.addEventListener('click', () => {
     visibleCount += RECIPE_PAGE_SIZE;
     updateSearchResults(false);
+  });
+  loadLessButton?.addEventListener('click', () => {
+    visibleCount = Math.max(RECIPE_PAGE_SIZE, visibleCount - RECIPE_PAGE_SIZE);
+    updateSearchResults(false);
+    const scrollTarget = loadLessButton.hidden ? loadMoreButton : loadLessButton;
+    scrollTarget?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   });
   document.querySelectorAll('a[href$="#featured"]').forEach((link) => {
     link.addEventListener('click', () => {

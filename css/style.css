@@ -686,10 +686,15 @@ ol {
 .recipe-load-more {
   display: flex;
   justify-content: center;
+  gap: 1rem;
   margin-top: 2rem;
 }
 
 .recipe-load-more[hidden] {
+  display: none;
+}
+
+.recipe-load-more button[hidden] {
   display: none;
 }
 
@@ -1514,6 +1519,7 @@ ol {
 
 #products {
   scroll-margin-top: calc(var(--header-height) + 1rem);
+  padding-top: 2.5rem;
 }
 
 .product-category + .product-category {
@@ -1522,6 +1528,10 @@ ol {
 
 .product-category__heading {
   margin-bottom: 1.2rem;
+}
+
+.product-category__heading .eyebrow {
+  margin-bottom: 0.4rem;
 }
 
 .product-category__heading h2 {
@@ -2010,6 +2020,10 @@ ol {
 
   .nav-toggle {
     display: inline-flex;
+  }
+
+  .header-search-toggle {
+    margin-left: auto;
   }
 
   .header-inner {
